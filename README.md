@@ -9,7 +9,8 @@ committed to a durable store, indexed, and used to answer questions with verifie
 ```
 
 Design decisions and the module contract are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-The assessment brief is [docs/Requirements.pdf](docs/Requirements.pdf).
+The assessment brief (`docs/Requirements.pdf`) and the sample email (`samples/*.eml`) are kept
+local and are not part of this repository.
 
 ## Setup and run
 
