@@ -12,6 +12,32 @@ Design decisions and the module contract are in [docs/ARCHITECTURE.md](docs/ARCH
 The assessment brief (`docs/Requirements.pdf`) and the sample email (`samples/*.eml`) are kept
 local and are not part of this repository.
 
+## Demo video
+
+[![Demo video: the admin screen during the recorded run](docs/demo/poster.png)](docs/demo/demo.mp4)
+
+[docs/demo/demo.mp4](docs/demo/demo.mp4) (2 min 56 s, 9 MB, no sound) is a recording of the real web
+UI, driven by Playwright in headless Chromium, starting from an empty database. It shows:
+
+1. a test email (three-message thread, 7-page scanned PDF with no text layer, one page upside down)
+   uploaded and run through intake, scan, extraction, chunking, storage check and indexing;
+2. a second email carrying the anti-malware test file being quarantined, with the run held;
+3. the admin screen: the email beside the page-wise extraction, readback of the stored bytes,
+   the conversation split, the detected rotation, and tables joined across page breaks;
+4. the answer screen: the five questions in the email answered (four with cited, checked claims,
+   one declined because the document does not contain the answer), then a typed question.
+
+The test data is not real correspondence: the people are invented and the PDF is seven pages of the
+published HM Treasury report in `reference/source/`. Every model call in the video was made live
+(the cache was cleared first). The stretches where the page only waits are played at 3x to 10x and
+the caption says so; nothing else is cut. To record it again:
+
+```bash
+uv run playwright install chromium
+uv run python demo/make_demo_data.py      # writes the two test emails to data/demo/inputs
+uv run python demo/record_demo.py --cold  # needs ffmpeg; writes docs/demo/demo.mp4
+```
+
 ## Setup and run
 
 Requirements: macOS on Apple Silicon (Apple Vision is the primary OCR reader), [uv](https://docs.astral.sh/uv/),
