@@ -1,0 +1,27 @@
+      SOPS4 Amounts of income to the Consolidated Fund
+      SOPS4.1 Analysis of income payable to the Consolidated Fund (in £000’s)
+                                                              Outturn total      Prior Year, 2023-24
+                                                                          Cash                  Cash
+      Item                                           Note   Accruals     basis   Accruals       basis
+      Operating income outside the scope
+                                                            264,626    171,666    227,967    244,932
+      of the Estimate
+      Total amount payable to the
+                                                            264,626    171,666    227,967   244,932
+      Consolidated Fund
+
+      Operating income outside the scope of the Estimate includes the inter-company
+      income from Pool Re under the retrocession agreement, which eliminates at group
+      level, and the income received to the government as a gift to the nation. See also Note 3
+      – Other operating income.
+
+      SOPS4.2 Consolidated Fund income
+      Consolidated Fund income shown in the table above does not include any amounts
+      collected by the department where it was acting as agent of the Consolidated Fund
+      rather than as principal. Full details of income collected as agent for the Consolidated
+      Fund are in the department’s Trust Statement in this Annual Report and Accounts.
+
+
+
+
+116   HM Treasury Annual Report & Accounts 2024–25

@@ -1,0 +1,48 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 197
+17.2 Core Treasury and Agencies
+Financial Risks
+Risk disclosure relating to transactions within HM Treasury core department and
+agencies are included within relevant notes:
+Note 11 – Equity Investments
+Note 13 – Derivatives
+Note 15 – EU Financial Settlement
+Note 16 – Financial guarantees
+Note 22 – Commitments
+Insurance risk
+Insurance risk is a pre-existing risk transferred from the policyholder to the insurer.
+HM Treasury has a retrocession agreement in place with Pool Reinsurance Company Ltd
+(Pool Re), to provide funds if they didn’t have sufficient funds to service an insurance
+claim. HM Treasury has not made any payments under the retrocession agreements
+to date.
+The insurance risk associated with the retrocession agreements is considered very
+remote for three reasons: Firstly, Pool Re has not received a claim since 2017 and the
+claim was under £1m. Secondly, Pool Re has £7.3bn worth of funds, which are largely
+invested in high quality corporate and government bonds and a diversified portfolio
+of equities. Thirdly, Pool Re had a commercial retrocession agreement providing an
+additional £1.8bn worth of cover at the year end, which would be used before HM
+Treasury would provide any funds. Details of Pool Re’s investments and commercial
+agreements can be found in the Insurance risk – Pool Re section of Note 17.3 and in
+Pool Re’s 2024-25 annual report.
+Despite the risk being very remote, the retrocession agreement exposes HM Treasury to
+the possibility of funding very large losses incurred by Pool Re following a major terrorist
+event. While no payments have been required to date, rare but catastrophic scenarios,
+remain a real possibility. Such events have the potential to incur losses running into
+billions of pounds for Pool Re, which if they exceed Pool Re’s available reserves, could
+lead to a multi-billion pound claim being made to HM Treasury. HM Treasury does not
+hold any investments to fund claims under the retrocession agreement and is funded
+for any potential payments through the Consolidated Fund via the Supply process as set
+out in the Reinsurance (Acts of Terrorism) Act 1993.
+17.3 Group
+This section focuses on the risks that are associated with Pool Re, NWF and the credit
+risk for the remainder of the HM Treasury Group, which are not covered in other notes
+to the accounts.
+In addition to the below, the following note discusses risks arising from entities
+consolidated only at Group level: Note 16 – Financial guarantees.
+Pool Re financial risks
+Further information on the below financial risks of Pool Re are published in Pool Re’s
+annual report.
+Insurance risk – Pool Re
+Under the Prudential Regulation Authority capital regime, Pool Re has a capital resource
+requirement set equal to zero, due to the existence of support from HM Treasury via the
+Retrocession Agreement, which guarantees the funding of losses from claims.

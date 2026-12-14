@@ -1,0 +1,44 @@
+      Pensions
+        Accounting Policy: Pensions
+        The HM Treasury Group operates several retirement benefit plans for its employees,
+        including defined benefit plans, defined contribution plans and post-retirement
+        healthcare benefits.
+        Defined contribution schemes
+        A defined contribution plan is a pension arrangement where the employer pays
+        fixed contributions into a separate fund. UK Government Investments Ltd (UKGI),
+        Reclaim Fund Ltd (RFL), Pool Reinsurance Company Limited (Pool Re) and the Royal
+        Household operate defined contribution schemes.
+        Defined benefit schemes
+        UK Asset Resolution (UKAR), and the Royal Household operate defined benefit
+        schemes that are separate from the civil service pension schemes and accounted
+        for under IAS 19 Employee Benefits.
+        Core Treasury, its Executive Agencies, the Office for Budget Responsibility (OBR)
+        and the Royal Household (in addition to its funded defined benefit, and defined
+        contribution schemes) participate in unfunded defined benefit schemes which are
+        accounted for as defined contribution schemes. This is because the share of the
+        underlying assets and liabilities of the scheme attributable to employees funded
+        by the employer,85 on a consistent and reasonable basis, is not possible.
+        Pension benefits provided through civil service pension arrangements are detailed
+        in the Remuneration Report. HM Treasury recognises the expected cost of future
+        pension liabilities over the period during which it benefits from employees’ service,
+        by payment to civil service pension schemes of amounts calculated on an accruing
+        basis. Liability for payment of future benefits is a charge on the scheme.
+        The costs of defined contribution schemes are recognised as an expense
+        in the Statement of Comprehensive Net Expenditure (SoCNE) as incurred.
+        Prepaid contributions are recognised as an asset, to the extent that a cash
+        refund or a reduction in future payments is available.
+
+
+      Significant judgements and estimates
+        The pension costs and obligations of the Group’s defined benefit pension schemes
+        are calculated in accordance with IAS 19 Employee Benefits on a range of actuarial
+        assumptions including the discount rate, inflation rate and mortality. A small change
+        in assumptions can have a significant impact on the valuation of the liabilities.
+
+
+
+
+      85 Or its equivalent in previous years.
+
+
+162   HM Treasury Annual Report & Accounts 2024–25

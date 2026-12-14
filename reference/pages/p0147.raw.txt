@@ -1,0 +1,84 @@
+HM Treasury Annual Report & Accounts 2024–25 146
+Consolidated Statement of Cashflows (SoCF)
+For the period ended 31 March 2025
+In £m Note
+2024-25 2023-24
+Core
+Department &
+Agencies
+Departmental
+Group
+Core
+Department &
+Agencies
+Departmental
+Group
+Cash flows from
+operating activities
+Net operating income/
+(expenditure) before financing
+SoCNE (2,599) (2,641) 567 668
+Adjustments for
+non-cash transactions
+26 1,941 2,147 (786) (597)
+Changes in working capital 952 1,154 (661) (802)
+Corporation tax paid – (79) – (71)
+Use of provisions 19 (1,903) (2,073) (7,094) (7,208)
+Net cash flows from
+operating activities
+(1,609) (1,492) (7,974) (8,010)
+Cash flows from
+investing activities
+Proceeds/(payments): derivatives 13 (36,323) (36,271) (44,549) (44,395)
+Proceeds: sale of shares
+UK listed entities
+11 8,156 8,156 3,484 3,484
+Proceeds: sale of investment
+securities and other assets
+– 552 – 356
+Proceeds: interest, dividend
+and other finance income
+465 645 676 923
+Purchases: financial assets (1,589) (9,037) (968) (6,186)
+Proceeds: repayment
+of financial assets
+230 6,775 387 5,285
+Other investing activities (7) 42 (9) (18)
+Net cash inflow from investing (29,068) (29,138) (40,979) (40,551)
+Cash flows from financing
+activities
+Cash from the Consolidated Fund
+(non-supply)
+5 5 5 5
+Cash from the Consolidated Fund
+(supply) – current year
+34,950 34,950 50,350 50,350
+Advances from the
+Contingencies Fund
+753 753 – –
+Repayments to the
+Contingencies Fund
+(753) (753) – –
+Dividends paid – (97) – (33)
+Capital element of leases (6) (8) (8) (12)
+Net cash flows from financing 34,949 34,850 50,347 50,310
+Net increase in cash and cash
+equivalents before adjustments
+4,272 4,220 1,394 1,749
+Payments of receipts due to the
+Consolidated Fund
+SoCTE (172) (172) (245) (245)
+Supply returned to the
+Consolidated Fund
+SoCTE (516) (516) – –
+Net increase/(decrease)
+in cash and cash equivalents
+after adjustments
+8 3,584 3,532 1,149 1,504
+Cash and cash equivalents at the
+beginning of the period
+8 2,545 3,483 1,396 1,979
+Cash and cash equivalents at the
+end of the period
+8 6,129 7,015 2,545 3,483
+The notes on pages 147 to 215 and Annex C form part of these accounts.

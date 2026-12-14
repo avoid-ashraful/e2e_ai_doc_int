@@ -1,0 +1,44 @@
+HM Treasury Annual Report & Accounts 2024–25 208
+19. Provisions
+Significant judgements and estimates
+Recognition and valuation of provisions relies on the application of professional
+judgement to assess the likelihood of a liability crystallising and the associated
+cashflows. This includes a review of historical information, and consideration
+of other factors expected to influence future events.
+Provision balances which contain regular, similar transactions are often derived
+from financial models. Estimates and assumptions applied within these models
+are routinely evaluated and reviewed.
+Recognition criteria judgements and key aspects of valuations are set out
+in the descriptions of individual liabilities below and within Note 15 – EU
+Financial Settlement.
+Group
+In £m
+EU
+Financial
+Settlement ELPS
+Oil &
+Gas
+HTB
+ISA
+Reclaim
+Fund
+Ltd Other Total
+Balances at 1 April 10,554 171 227 460 317 5 11,734
+Provided in year 596 – – – 181 8 785
+Provisions not required – (1) (90) (11) – (2) (104)
+Exchange rate movement (252) – – – – – (252)
+Unwinding of discount
+and changes in the
+discount rate
+384 7 3 18 – – 412
+Provisions utilised in year (1,752) (24) (9) (118) (169) (1) (2,073)
+Balances at 31 March 9,530 153 131 349 329 10 10,502
+of which:
+Within 1 year 1,221 22 5 349 329 8 1,934
+Between 1 and 5 years 2,597 65 126 – – 1 2,789
+Later than 5 years 5,712 66 – – – 1 5,779
+of which:
+Core Department
+& Agencies
+9,530 153 131 349 – – 10,163
+ALBs and other bodies – – – – 329 10 339

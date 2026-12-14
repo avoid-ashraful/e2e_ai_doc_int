@@ -1,0 +1,53 @@
+        For loans and investment securities, the HM Treasury Group considers the probability
+        of future delinquency in contractual payments of principal and interest, or cash flow
+        difficulties experienced by the borrower. The likelihood of breach of loan covenants or
+        conditions or any future deterioration in the value of collateral are also considered.
+        Derecognition
+        Financial assets are derecognised when the rights to receive cash flows from the
+        financial assets have expired or the HM Treasury Group has transferred substantially
+        all the risks and rewards of ownership.
+
+
+
+      11.       Equity investments
+        Significant judgements and estimates
+        Under IFRS 9 Financial Instruments, strategic investments in equity instruments
+        which are not held for trading can be classified as held at Fair Value through Other
+        Comprehensive Income (FVOCI) and all changes in fair value are taken to the Fair
+        Value Reserve.88 All equity investments held by HM Treasury Core and Agencies are
+        classified in this category as these are held for the long term benefit of their
+        operational activity to HM Treasury group’s aims and objectives and therefore
+        changes in the fair value of these entities are not a measure of the entities
+        contribution to the performance of the department.89
+        The adjusted net asset value method has been used to measure fair value in the
+        valuation of HM Treasury’s unlisted equity investments. The fair value of the individual
+        assets and liabilities recognised in each investee’s statement of financial position,
+        adjusted where relevant for assets and liabilities whose carrying value differs from
+        fair value and for the fair value of any unrecognised assets and liabilities at the
+        measurement date, represent the fair value of the investee’s equity.
+        The Articles of Agreement of the European Bank for Reconstruction and
+        Development (EBRD) specifies that the net asset value is the value that HM Treasury
+        would receive on the dissolution of the EBRD, though if HM Treasury were to
+        unilaterally exit its involvement in the bank, this would be capped at the original
+        purchase price of the UK’s shareholding. HM Treasury considers that in absence
+        of a principal market, the net asset value provides the best information on the
+        performance of the asset and value to the department.
+        During 2024-25, HM Treasury’s shareholding in NatWest fell from 29.3% to 3.6%.
+        IAS 28 Investments in Associates and Joint Ventures could be applied when holdings
+        fall between 20-25%. HM Treasury has judged that the investment should continue to
+        be reported under the requirement of IFRS 9 Financial Instruments. This judgment
+        reflects that the shareholding is managed at an arm’s length basis without exerting
+        operational influence, as it has done throughout the lifetime of the holdings.
+        The treatment is compliant with IFRS as adapted by the Government Financial
+        Reporting Manual (FReM) and HM Treasury’s bespoke accounts direction (See Note
+        1.3 – Basis for Consolidation).
+
+
+
+
+      88 See Statement of Changes in Taxpayers’ Equity (SoCTE).
+      89 With the exception of £6m of public dividend capital held in the Royal Mint Trading Fund at historical cost, in line
+          with the Government Financial Reporting Manual (FReM)
+
+
+166   HM Treasury Annual Report & Accounts 2024–25

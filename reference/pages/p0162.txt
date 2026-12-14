@@ -1,0 +1,58 @@
+                                                                          Financial Statements
+
+
+
+9.      Trade and other payables
+                                        2024-25                   2023-24
+                                       Core                      Core
+                                Department & Departmental Department & Departmental
+In £m                               Agencies       Group      Agencies       Group
+Amounts falling due within
+one year:
+Trade payables                                1              7                 6                  12
+Accrued expenditure                         20             67                25                  62
+Unearned reinsurance
+                                            60             119               62                  125
+premiums
+The CFERs payable to
+                                           209            209                131                 131
+Consolidated Fund
+Corporation tax payable                      –              11                 –                  3
+EU Financial Settlement                    403            403              1,154             1,154
+Amounts issued from the
+Consolidated Fund for supply              6,129          6,129            2,545             2,545
+but not spent at year end
+Other                                        11           202                 11              276
+Total                                    6,833           7,147            3,934            4,308
+Amounts falling due after
+one year:
+The CFERs payable to
+                                           288            288               273               273
+Consolidated Fund
+Sukuk certificates                           –            500                  –              500
+Deferred tax                                 –             155                 –                 138
+EU Financial Settlement                    220            220               147                  147
+Other                                       10              19                10                 22
+Total                                      518           1,182             430              1,080
+Total Payables                            7,351         8,329            4,364             5,388
+
+
+
+        Amounts issued from the Consolidated Fund for supply but not spent at year
+        end represents the balance of the cash held in the department’s bank account
+        at year end that will become available for use on voted activities in the following
+        year when it becomes ‘Deemed Supply’.
+        The CFER payables to the Consolidated Fund mainly relate to insurance
+        premium income from Pool Re, for further detail on this and Sukuk certificates
+        – see Note 7 – Trade and other receivables
+
+        For details of the EU Financial Settlement related payables see Note 15 – EU
+        Financial Settlement
+
+        Other payables contains £133m Pool Re investment creditors and £53m Pool
+        Re reinsurance creditors.
+
+
+
+
+                                                       HM Treasury Annual Report & Accounts 2024–25    161

@@ -1,0 +1,25 @@
+HTTP/2 200 
+content-type: application/pdf
+server: nginx
+content-disposition: inline; filename="E03222296_HMT_Annual_Report__Accounts_2025_Accessible.pdf"
+cache-control: max-age=1800, public
+x-amz-server-side-encryption: AES256
+etag: "687e2737-6fbf33"
+last-modified: Mon, 21 Jul 2025 11:40:39 GMT
+link: <https://www.gov.uk/government/publications/hm-treasury-annual-report-and-accounts-2024-to-2025>; rel="up"
+strict-transport-security: max-age=31536000; preload
+permissions-policy: interest-cohort=()
+x-content-type-options: nosniff
+x-frame-options: DENY
+fastly-backend-name: awsorigin
+accept-ranges: bytes
+age: 2
+date: Mon, 14 Dec 2026 17:18:15 GMT
+via: 1.1 varnish
+x-served-by: cache-ccu830050-CCU
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1797268693.256798,VS0,VE2281
+alt-svc: h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
+content-length: 7323443
+

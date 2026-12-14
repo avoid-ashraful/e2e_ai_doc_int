@@ -1,0 +1,46 @@
+HM Treasury Annual Report & Accounts 2024–25 198
+The group reduces its sensitivity to insurance risk arising from activities of Pool Re
+through the purchase of commercial retrocessional reinsurance, placed across
+two programmes.
+The first is a three-year contract incepting 1 March 2022 covering terrorism losses
+triggered by damage. The cover is placed across four layers totalling £2,400m which
+trigger at £400m of losses.
+Pool Re entered into a new three-year agreement which incepted on 1 March 2025.
+The cover is placed across two layers totalling £2,750m attaching at £1,000m.
+Insurance risk sensitivity is also reduced using insurance linked security (ILS) bonds.
+On 8 March 2022, Pool Re placed a three-year (ILS) bond with a principal amount of
+£100m, issued through a special purpose vehicle (SPV), Baltic PCC Limited. The issue
+triggers at £725m of losses, recovering at a rate of 50p/£1 loss exceeding this amount,
+up to a maximum of £925m. The bond matured on 7 March 2025, with a new three-year
+ILS issuance undertaken on 1 April 2025.
+Controls are in place to ensure, to the extent possible, that liquid funds are available to
+meet claims or a series of claims as and when necessary.
+There have been no claim costs from 2019 through to 2025, and there were no claims
+outstanding at 31 March 2025. Due to the nature of the business, there is unlikely to be
+a significant delay between the occurrence of a claim and the claim being reported.
+Consideration is given at the end of the financial year on whether there is a need for
+a claims provision for the estimated cost of claims incurred (notified and not) which
+are not yet settled. Provisions are considered gross of any reinsurance recoveries, with
+a separate estimate for amounts that may be recoverable from reinsurers based upon
+the gross provisions and having due regard to collectability.
+Market risk – Pool Re
+Equity price risk – Pool Re
+Pool Re is exposed to equity price risk from changes in the value of its holdings in direct
+equity and equity derivative instruments.
+To mitigate its exposure to the risk of changes in the prices of individual equities, Pool Re
+has a broadly diversified portfolio of global equities managed on a passive basis against
+well-established market indices.
+The table below shows the profit/loss impact should equity market indices increase/
+decrease by 10%, with all other market variables held constant.
+In £m At 31 March 2025 At 31 March 2024
+Notional exposure to equity markets 941 731
+Sensitivity to 10% movement in value of equities 92 219
+Total equity market exposure 13.4% 10.7%
+Interest rate risk – Pool Re
+Pool Re is exposed to interest rate risk arising primarily from investments in fixed
+interest securities held at fair value reflecting that they are actively managed to ensure
+the portfolios overall market value is sufficient to settle claims as they fall due.
+Modified duration has been used as the measure of sensitivity of Pool Re’s fixed interest
+portfolio to changes in interest rates. Modified duration is the weighted average of the
+duration of each holding in the portfolio, considering the key characteristics of the
+coupon, maturity and cash flows.

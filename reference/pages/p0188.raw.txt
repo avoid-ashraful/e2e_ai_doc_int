@@ -1,0 +1,44 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 187
+The liabilities arising from Article 142 also include £143m (2023-24: £168m) shown
+within EU financial settlement payables. These relates to Article 142 (5), the UK’s
+share of liabilities for certain EU pension schemes as recognised by the EU as at
+31 December 2020.
+Article 143 – “Contingent financial liabilities related to loans for financial
+assistance, European Fund for Strategic Investments (EFSI), European
+Fund for Sustainable Development (EFSD) and the external lending
+mandate” and Article 144 – “Financial Instruments under direct or indirect
+implementation financed by the programmes of the 2014-20 Multiannual
+Financial Framework (MFF) or under earlier financial perspectives” known
+as ‘Loans’ and ‘Financial Instruments’
+Under Article 143, the UK is entitled to receive a return of cash which the EU has used to
+support guarantees for loans and investments that were originally funded through the
+UK’s former contributions as a Member State. Cash is returned when the guarantee is
+not called because the underlying loan or investment is repaid. Under Article 143, the UK
+is also liable for any cash required when guarantees are called and the funds held by the
+EU are not sufficient to cover these.
+There are three separate elements across two distinct categories:
+• Non-prefunded instruments, specifically loans to member states. As these are not
+prefunded, any under recovery results in a loss and cash outflow for the UK.
+• Prefunded instruments, specifically European Fund for Strategic Investment (EFSI),
+which provides access to finance for small companies and other external lending to
+third countries. As these are prefunded with associated guarantee funds, they only
+result in net cash outflows where defaults in the underlying instruments, exceed the
+prefunded provisioning for the instrument and associated revenue inflows.
+Where instruments are expected to result in net cash inflows, HM Treasury have
+recognised a receivable. Where net cash outflows are expected, we recognise a payable.
+HM Treasury estimate the fair value of Article 143 instrument asset is £657m
+(2023‑24: £772m).
+In addition to the UK’s entitlement to a share of receipts in relation to these instruments,
+the UK remains responsible for its share of the contingent financial liabilities made
+during the UK’s membership of the EU. HM Treasury’s best estimate of the forecast
+future cash outflows arising from these instruments is £2m (2023-24: £3m).
+HM Treasury’s estimate of the fair value of potential receipts under Article 144 is £304m
+(2023-24: £343m). Similar to Article 143, the UK is entitled to receive a return of cash
+provided to guarantee loans and investments. Where the guarantee is not called
+because the underlying loan or investment is repaid, HM Treasury will receive previously
+provided funding.
+HM Treasury’s best estimate of the forecast future cash flows arising from these
+instruments is based on financial modelling developed with the Government Actuary
+Department. This modelling considers a number of forecast activities in arriving at an
+overall value for each financial instrument.

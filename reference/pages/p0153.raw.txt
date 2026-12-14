@@ -1,0 +1,46 @@
+HM Treasury Annual Report & Accounts 2024–25 152
+£43m of interest income from the retrocession agreement is reclassified as Insurance
+revenue.
+£11 million of interest income from the retrocession premium has been recognised.
+Insurance income has increased by £60 million due to a change in the treatment of
+unearned premium balances and has decreased by £10 million as a result of the time
+value adjustment required.
+Consolidated Statement of Financial Position (SoFP) as at 31 March 2025
+Core
+In £m
+As stated
+under IFRS 4 Adjustments
+As restated
+under IFRS 17
+Pool Re accrued income 288 (288) –
+Insurance contract assets – 239 239
+Total non-current assets 288 (49) 239
+Pool Re accrued income 269 (269) –
+Insurance contract assets – 269 269
+Total current assets 269 – 269
+Total assets 557 (49) 508
+Unearned reinsurance premiums (60) 60 –
+The CFERs payable to Consolidated Fund (209) (60) (269)
+Total current liabilities (269) – (269)
+The CFERs payable to Consolidated Fund (288) 49 (239)
+Total non-current liabilities (288) 49 (239)
+General Fund – – –
+Total taxpayers' equity – – –
+Current and Non-current accrued income from Pool Re (£239m & £269m) is reclassified
+as reinsurance contract assets.
+Unearned premium reserves (£60m) reclassified as the CFERs payable to the
+consolidated fund.
+IFRS 17 requires insurance contract assets and liabilities to be measured on a discounted
+basis, reflecting the time value of money. The application of this requirement has
+resulted in a time value adjustment of £49 million to both the current reinsurance
+contract assets and the payable to the consolidated fund.
+The HM Treasury Group will update the financial statements in line with the new
+Standard for the 2025-26 Annual Report and Accounts.
+1.6 Significant judgements and estimates
+The preparation of financial statements requires management to make estimates
+and judgements. Actual results could differ from estimates. Information about these
+judgements and estimates is contained in the relevant accounting policies and notes
+to the accounts. The key areas of estimation uncertainty and judgement are:
+• Equity investments and valuation of unlisted equity investments
+(Note 11 – Equity investments)
+• Provisions (Note 19 – Provisions)

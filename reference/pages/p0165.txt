@@ -1,0 +1,54 @@
+              The amount recognised in the Statement of Financial Position (SoFP) relating
+              to UKAR for the former B&B defined benefit scheme is a net asset of £246m
+              (2023-24 £230m). In addition to a net liability for post-retirement medical
+              benefits and unfunded defined benefit obligations of £4.7m (2023-24 £5.4m).
+              The amount recognised relating to UKAR for the former Northern Rock defined
+              benefit scheme is a net asset of £118m and a net liability for unfunded defined
+              benefit obligations of £9.0m. (2023-24: net asset of £117m and a net liability for
+              unfunded defined benefit obligations of £10.3m).
+              The latest formal triennial valuation of the B&B scheme, prepared by the
+              scheme actuaries as at 30 June 2021 and agreed in July 2022, showed a surplus
+              of £129m on a Trustee’s valuation basis. The latest formal triennial valuation
+              of the NRAM scheme, prepared by the scheme actuaries at 5 April 2021 and
+              agreed in March 2022, showed a surplus of £75m on a Trustee’s valuation basis.
+              In March 2022 the Public Service Pensions and Judicial Offices Act received
+              Royal Assent. This gives HM Treasury powers to establish new pension
+              schemes to house the pension liabilities of UKAR, and to transfer the assets
+              and liabilities of the schemes to the government. The preparations for an
+              orderly transfer continue. For the purpose of this years HM Treasury accounts
+              disclosures related to these schemes have been included in Annex C of this
+              document.
+
+
+
+      Financial Assets and Liabilities
+      The balances and transactions in Notes 7,9, and 11-15 apply the accounting policies
+      for financial assets on page 164 and the accounting policies for financial liabilities
+      on page 176.
+
+       Accounting Policy: Financial instruments: financial assets
+       Initial recognition, measurement and classification
+       Regular purchases and sales of financial assets are recognised on the trade-date,
+       which is the date on which HM Treasury commits to purchase or sell the asset.
+       HM Treasury determines the classification of financial assets under IFRS 9 Financial
+       Instruments with reference to the business model and its contractual cash
+       flow characteristics.
+       Amortised cost assets
+       These represent loans and other debt instruments, on the basis that these
+       instruments are only held to collect contractual payments of principal and interest on
+       specified dates. These assets are recognised initially at fair value and subsequently
+       measured at amortised cost using the effective interest rate (EIR) method. Changes
+       in the carrying amount of associated impairment allowance set out below are
+       recognised in the Statement of Comprehensive Net Expenditure (SoCNE).
+       Assets classified as Fair Value Through Other Comprehensive Income (FVOCI)
+       Equity Investments for which the election has been made to hold at FVOCI represent
+       HM Treasury Group’s strategic equity investments, which are not held for trading.
+       The basis for designation as Fair Value Through Profit or Loss (FVTPL) or FVOCI is
+       based on criteria set out in IFRS 9 Financial Instruments. Fair value movements for
+       FVOCI assets are taken to the Fair Value Reserve, until realised, when they are
+       reclassified to the General Fund.
+
+
+
+
+164   HM Treasury Annual Report & Accounts 2024–25

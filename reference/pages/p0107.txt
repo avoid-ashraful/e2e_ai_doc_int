@@ -1,0 +1,47 @@
+      Parliamentary Accountability
+      and Audit Report
+
+      The parliamentary accountability and           Should an entity exceed the limits set
+      audit report presents the department’s         by their Supply Estimate, called control
+      expenditure against the budgets set            limits, the accounts will receive a
+      by Parliament and the audit opinion            qualified opinion.
+      on the financial statements prepared
+      by the National Audit Office.                  The format of the SOPS mirrors the Supply
+                                                     Estimates, published on gov.uk, to enable
+                                                     comparability between what Parliament
+      Statement of Outturn                           approves and the final outturn.
+      against Parliamentary                          The SOPS contain a summary table,
+      Supply (audited)                               detailing performance against the control
+                                                     limits that Parliament has voted on, cash
+      In addition to the primary statements          spent (budgets are compiled on an
+      prepared under IFRS, the Government            accruals basis and so outturn won’t
+      Financial Reporting Manual (FReM)              exactly tie to cash spent) and
+      requires HM Treasury to prepare                administration.
+      a Statement of Outturn against
+      Parliamentary Supply (SOPS)                    The supporting notes detail the following:
+      and supporting notes.                          Outturn by Estimate line, providing a
+                                                     more detailed breakdown (note 1); a
+      The SOPS and related notes are subject         reconciliation of outturn to net operating
+      to audit, as detailed in the Certificate and   expenditure in the Statement of
+      Report of the Comptroller and Auditor          Comprehensive Net Expenditure (SOCNE),
+      General to the House of Commons.               to tie the SOPS to the financial statements
+                                                     (note 2); a reconciliation of outturn to net
+      The SOPS is a key accountability
+                                                     cash requirement (note 3); and an analysis
+      statement that shows how an entity
+                                                     of income payable to the Consolidated
+      has spent against the Supply Estimate
+                                                     Fund (note 4).
+      in detail. Supply is the monetary provision
+      (for resource and capital purposes)            The SOPS and Estimates are compiled
+      and cash (drawn primarily from the             against the budgeting framework,
+      Consolidated Fund), that Parliament gives      which is similar but different to IFRS.
+      statutory authority for entities to utilise.   HM Treasury sets the budgetary
+      The Estimate details supply and is voted       framework for government spending.
+      on by Parliament at the start of the
+      financial year.
+
+
+
+
+106   HM Treasury Annual Report & Accounts 2024–25

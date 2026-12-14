@@ -1,0 +1,59 @@
+Annexes
+HM Treasury Annual Report & Accounts 2024–25 227
+Data Tables
+Current Greening Government Commitments102
+reporting uses 2017-18 data as HM
+Treasury’s baseline. In addition to 2024-25 data, the Department reports sustainability
+data for 4 previous financial years. The department recognises there have been changes
+to the department’s organisational boundary since its original sustainability baselines
+were set, and as a result there are some known limitations in the completeness and
+reliability of items of historical data. With fresh baselines expected to be set in 2025-26
+to accompany new GGC targets, the department has chosen not to conduct a
+re‑baselining exercise.
+In light of the forthcoming Carbon Budget and Growth Delivery Plan and changes to
+the GGC framework, it is expected that commentary on year-on-year performance will
+increase in future periods.
+The data tables overleaf set out HM Treasury’s performance at the end of the 2024-25
+financial year, with previous years’ data included for comparative purposes. In advance
+of 2025-26 reporting the department will focus on establishing a more robust and
+consistent basis for assessing its performance, supported by improved data and an
+expanded reporting boundary. 2024-25 Outcomes include:
+i) Mitigating climate change, working towards net zero by 2050: Domestic flight
+emissions have reduced by 33% exceeding the target of 30% reduction.
+ii) Minimising waste and promoting resource efficiency: Paper use has reduced by 96%,
+exceeding the target of 84% reduction.
+Greenhouse gas emissions
+2017-18 2021-22 2022-23 2023-24 2024-25
+Tonnes CO 2
+e
+Scope 1 (direct)1
+7 4 14 14 15
+Scope 2 (energy indirect)2
+1,092 736 904 927 923
+Scope 3 (energy indirect & official
+business travel – domestic)3 4 142 75 137 151 177
+Total GGC reported emissions 1,241 815 1,055 1,092 1,115
+Scope 3 (Other – official business
+travel – international)5 679 121 376 1,038 1,458
+Total GHG emissions 1,920 936 1,431 2,130 2,573
+Energy use
+2017-18 2021-22 2022-23 2023-24 2024-25
+mWh
+Electricity: non-renewable 0 0 0 0 0
+Electricity: renewable (scope 2&3) 2,547 2,406 2,731 2,714 2,601
+Gas (Scope 1) 36 15 76 79 84
+Whitehall District Heating System (WDHS)
+(scope 2)
+742 849 1,417 1,374 1,447
+Total related energy use 3,325 3,270 4,224 4,167 4,132
+Tonnes CO 2
+e
+Electricity: non-renewable 0 0 0 0 0
+Electricity: renewable (scope 2&3) 979 556 576 611 586
+Gas (Scope 1) 7 4 14 14 15
+Whitehall District Heating System (WDHS)
+(scope 2)
+197 225 376 365 384
+102 https://www.gov.uk/government/publications/greening-government-commitments-2021-to-2025/greening-
+government-commitments-2021-to-2025. We are currently working on the GGC target framework which was set for the
+period between April 2021 to March 2025.

@@ -1,0 +1,67 @@
+                                                                                    Financial Statements
+
+
+
+ The final counterparties for these operations are corporate entities. For corporates
+ (in the absence of specific data) credit quality is assumed based on the type of
+ finance and depending on the EU programme being modelled. Assumptions about
+ the composition of the portfolios of corporates is based on the policy documentation
+ produced by the EU for the associated programmes and information in the EU’s
+ accounts. These sources represent the most detailed (and in the case of the EU
+ accounts, third party assured) information on these instruments that are available
+ to Member States of the EU.
+ The provisioning rates used in the model are based on those communicated under
+ the Withdrawal Agreement to HM Treasury in March 2025. The financial modelling
+ has been cross checked against information reported to the UK under the terms of
+ the Withdrawal Agreement.
+
+
+Sensitivity analysis: EU Financial Settlement Payables and Receivables
+The fair value of financial instruments recognised in HM Treasury accounts in respect
+of the EU Withdrawal Agreement are sensitive to certain key assumptions which include
+performance of the underlying financial operations (market risk), the sterling/euro
+exchange (currency risk) and the discount rate applied to future cash flows.
+
+The table below sets out the sensitivity of the fair value to changes in these key
+assumptions. The provisioning rates used in the Articles 143 and 144 model are
+not included in the list of the key assumptions below as they are based on those
+communicated under the Withdrawal Agreement to HM Treasury in March 2025.
+
+The sensitivity of the total EU related payables and receivables to key assumptions
+which impacting all Articles are outlined on page 191.
+
+Specific to Article 143 and 144 obligation are the assumptions relating to market
+risks and EU budgetary risk. The impact on the valuation of EU Financial Statement
+Receivables and Payable from these assumptions are:
+
+                                                                                  Financial     Financial
+                                                       Degree of                  impacts on    impacts on
+Assumption                  Change                    uncertainty   Sensitivity   receivables   payables
+Market risk – the           A significant and            High        Medium       A decrease    An increase
+valuation of these          permanent increase                                    of £216m      of £3m
+instruments is sensitive    in the probability of
+to the credit risk of the   default (50% increase)
+underlying operations       and fall in the rate of
+which affects their         recoveries (15% fall),
+hypothetical market price   representing a
+                            long-term
+                            deterioration in
+                            economic conditions
+Market risk – probability   A significant and            High        Medium       A decrease    An increase
+of default                  permanent increase                                    of £64m       of £1m
+                            in the probability of
+                            default of 50%
+Market risk – rate          A 15% fall in the rate       High        Medium       A decrease    An increase
+of recoveries               of recoveries                                         of £114m      of £1m
+EU Budgetary risk – the     EIB collected revenue        High        Medium       A decrease    No impact
+valuation of Article 143 is is halved                                             of £33m
+sensitive to the revenue
+collected by the European
+Investment Bank (EIB) to
+fund the European Fund
+for Strategic Investments.
+
+
+
+
+                                                                HM Treasury Annual Report & Accounts 2024–25   189

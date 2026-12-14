@@ -1,0 +1,53 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 175
+• the present value of cash inflows that HM Treasury expects to receive based on
+current modelled profit expectations at a number of different EU sanction receipt
+dates; and
+• the present value of cash expected to be paid in respect of year end
+loan commitments.
+There remains a high level of uncertainty in the assigned risk-weighted probabilities,
+and the valuation of the loan asset and liability are highly sensitive to changes in these.
+The table below shows the present value of cumulative expected cashflows, assuming
+that between now and the date shown, current EU sanctions continue, all loans are
+advanced and no other status changes occur.
+Based on current predicted returns on immobilised Russian Sovereign assets, if no
+further loan commitments are paid out, HM Treasury may reasonably expect full
+repayment of the £753m advanced in year and the £753m in April 2025 within
+approximately eight years. If the third loan tranche is provided to Ukraine, based on
+current predicted returns, HM Treasury may reasonably expect full repayment within
+approximately twelve years.
+£m
+EU Sanctions not renewed in:
+July
+2025
+January
+2026
+January
+2027
+January
+2031
+January
+2036
+January
+2041
+Cash inflow 91 162 306 1,019 1,975 2,216
+Cash outflow (753) (753) (1,488) (1,488) (1,488) (1,488)
+1.  Loan Commitments are assumed to not be advanced if EU sanctions discontinue before drawdown, but it is possible
+that a decision could be made to advance the loan in this scenario.
+2.  The timing and value of actual cashflows received by HM Treasury may differ from the above due to rate of return,
+see market risk discussion below, and the interest rate assigned to the loan to be advanced in April 2026, currently
+modelled at 6%.
+3.  The mismatch in the cumulative values is due to the fact that the first tranche of cash outflow occurred in March
+2025. As a result, this tranche is not affected by any future dates for the renewal of EU sanctions.
+Market Risk
+The timing and amount of interest and principal repayments will depend on the return
+generated on immobilised Russian Sovereign assets. This would impact the present
+value of the cash inflows to which the risk-weighted average probability method is
+applied. Modelling an expected return rate that was 1 basis point lower, would change
+the value of the loan asset recognised at 31st
+March 2025 to £190m (a decrease of £107m).
+Reparation payments
+The agreement of reparation payments could lead to a range of possible future income
+amounts, including full repayment of the accrued interest and the cash value advanced
+as a loan. HM Treasury would be entitled to reparation payments from the point they are
+provided to Ukraine.

@@ -1,0 +1,50 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 157
+Operating Expenditure
+5. Staff costs
+HM Treasury group had staff costs of £313m related to salaries, social security and
+pension costs. More detail alongside staff numbers can be found in the remuneration
+and staff report on page 94.
+6. Operating costs
+In £m
+2024-25 2023-24
+Core
+Department &
+Agencies
+Departmental
+Group
+Core
+Department &
+Agencies
+Departmental
+Group
+ERA grant 1,734 1,734 – –
+Grant in aid to ALBs 184 – 178 –
+Professional and office services 74 143 73 138
+Reinsurance expense – 49 – 45
+Other purchases of goods
+and services
+38 102 34 102
+Other operating expenditure 40 53 34 46
+Total 2,070 2,081 319 331
+ERA grant represents the difference between the £753m cash advanced to
+Ukraine under the Extraordinary Revenue Acceleration (ERA) initiative and the
+fair value of the associated loan asset recognised. This also represents the fair
+value of the below market rate loan commitment liability arising from the two
+further payments due of £1,505m. Upon entering the loan agreement HM
+Treasury recognised there was a degree of risk in repayment, given the novel
+nature of this loan. However, HM Treasury concluded that this structure
+represented the best value for money in support of HM Treasury’s policy
+objectives in relation to the conflict in Ukraine. HM Treasury did not expect full
+repayment of cash advanced, as in substance these loans are issued in support
+of HM Treasury’s policy objectives in relation to the conflict in Ukraine. HM
+Treasury considers this difference between transaction price and fair value to be
+a government grant. See Note 12 – Loans and investment securities for more
+detail on the accounting of these payments and the associated inflows. See also
+Note 28 – Events After the Reporting Period.
+Grant-in-aid payments are provided by HM Treasury to finance all, or part of,
+Arm’s Length Bodies (ALBs) operating costs. These payments are eliminated
+on consolidation.
+Professional and office services is predominantly office services (£61m),
+professional services (£43m), legal services (£17m) and consultancy (£15m)
+used by the department, its agencies and other bodies in the group.

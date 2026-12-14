@@ -1,0 +1,55 @@
+HM Treasury Annual Report & Accounts 2024–25 212
+Other disclosures
+22. Commitments
+Accounting Policy: Off-balance sheet loan commitments
+Off-balance sheet loan commitments reported below comprise commitments to
+advance cash sums as loans.
+Under IFRS 9 Financial Instruments an impairment provision for expected credit
+losses (ECL) is required to be held against undrawn loan commitments. The ECL
+impairment provision for each commitment considers the expected drawdown
+on the loan commitment. The ECL impairment provision included within Note 9 –
+Trade and other payables.
+In £m
+2024-25 2023-24
+Core
+Department &
+Agencies
+Departmental
+Group
+Core
+Department &
+Agencies
+Departmental
+Group
+Capital commitments 379 708 105 598
+Loan commitments 6,768 1,656 7,609 1,992
+Total 7,147 2,364 7,714 2,590
+The commitments above primarily consist of:
+Capital commitments
+CIIF Capital commitments of £84m (2023-24: £96m) for the Core Department relate
+to the Charging Infrastructure Investment Fund (CIIF). The CIIF was legally
+committed to provide a total of £200m worth of investment to the relevant
+fund managers from financial years 2019-20 to 2023-24, with further investment
+available to support the existing portfolio until 2029-30. The drawn amounts as at
+31 March are recognised as equity investments in Note 11 – Equity investments.
+NWF Capital commitments of £330m (2023-24: £493m) relate to undrawn equity
+investment commitments made by NWF, to support infrastructure projects.
+This is comprised mainly of equity fund commitments of £283m (2023-24: £483m),
+with the remainder made up of direct equity commitments and convertible
+debt commitments.
+EBRD The Core Department has subscribed for 34,360 additional paid in shares in
+the European bank for Reconstruction and Development (EBRD), to be paid in
+five annual instalments of €69m (£57m), commencing in April 2025. The total
+committed contribution is €344m, (£287m) as at 31 March 2025.
+Loan commitments
+NWF National Wealth Fund (NWF) has undrawn loan commitments totalling £905m
+(2023-24: £1.2bn) for loans to support infrastructure projects at the end of the
+reporting period.
+GLA HM Treasury has provided a £750m (2023-24: £750m) standby refinancing
+facility to Transport for London, Greater London Authority for the Northern
+Line extension, which was provided as part of the UK Guarantees scheme.
+Intra-group HM Treasury also provides a loan facility to NWF. As at 31 March 2025, the total
+facility available for NWF was £7bn (2023-24: £7bn), of which £983m (2023-24:
+£131m) is currently drawn down.
+As this is an intra-group commitment, it is eliminated at Departmental
+group level.

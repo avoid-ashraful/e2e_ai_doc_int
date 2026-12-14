@@ -1,0 +1,62 @@
+Accountability Report
+HM Treasury Annual Report & Accounts 2024–25 129
+Key audit matter 1 – EU Financial Settlement
+How the
+scope of
+my audit
+responded
+to the risk
+I note that the nature of the data available to HM Treasury in estimating the value
+of assets and liabilities has limitations that require management to make
+significant judgements, including estimating the level of funds currently
+committed to programmes which will not be fully implemented (the
+decommitment rate).
+This, together with the long term and forward-looking nature of the estimates
+involved, heightens the level of uncertainty in the valuation.
+I have found HM Treasury’s disclosures on estimation uncertainty and other
+disclosures for fair value measurements and other balances to be sufficient
+and accurate.
+I am content that the amounts paid over to the European Commission have been
+calculated and paid in line with the Withdrawal Agreement, noting the presence
+and operation of a subsequent ‘truing up’ mechanism.
+Key audit matter 2 – Bank of England Asset Purchase Facility Fund (BEAPFF)
+derivative valuation
+Description of risk
+HM Treasury provides an indemnity to the BEAPFF over its functions as a holding vehicle for
+debt securities purchased under the Quantitative Easing programme. Under this agreement,
+any losses incurred by BEAPFF on these assets are indemnified by HM Treasury, while any gains
+accrue to HM Treasury. This indemnity is therefore recognised as a derivative financial liability
+and, as presented in note 13 – Derivatives, was valued at £173.4bn at 31 March 2024. As at 31
+March 2025, this liability position had decreased to £171.9bn.
+The BEAPFF prepares its financial statements to 28 February, one month before HM Treasury’s
+reporting date. HM Treasury uses BEAPFF’s March management accounts to establish the value
+of the derivative at year end. Due to the non-coterminous year ends, the magnitude of the debt
+security holdings (with a market value of £450 billion at 31 March 2025), scope for market price
+movements and risk of non-compliance with the financial reporting framework, I identified the
+valuation of the indemnity as a significant risk and key audit matter.
+How the
+scope of
+my audit
+responded
+to the risk
+My response to addressing the risk of material misstatement included:
+• Assessing the design and implementation of controls carried out by HM
+Treasury, to ensure that the figures reported in the BEAPFF management
+accounts for March 2025 are sufficiently accurate to use for the valuation
+of the BEAPFF derivative liability in HM Treasury’s accounts;
+• Confirming BEAPFF asset holdings at year-end to independent sources
+to ensure that those included in the valuation are complete and accurate;
+• Recalculating the 31 March 2025 BEAPFF liability figures from
+independent sources;
+• Independently confirming the quoted market prices used by HM Treasury are
+within a reasonable variance using an independent market source;
+• Confirmation and review of settlement transactions, which occur on a quarterly
+basis between HM Treasury and BEAPFF, to assess whether they are accurately
+recorded and complete; and
+• Confirming that management have performed the calculations and processes
+underpinning the valuation of the derivative appropriately and applied these
+accurately. This included confirming completeness and accuracy of the data
+used in valuing the BEAPFF derivative.
+Key observations
+I did not identify any significant misstatements as a result of the work I have
+performed.

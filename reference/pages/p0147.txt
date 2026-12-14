@@ -1,0 +1,82 @@
+      Consolidated Statement of Cashflows (SoCF)
+
+
+      For the period ended 31 March 2025
+                                                               2024-25                        2023-24
+                                                            Core                            Core
+                                                     Department &    Departmental    Department &    Departmental
+      In £m                              Note            Agencies          Group         Agencies          Group
+      Cash flows from
+      operating activities
+      Net operating income/
+                                         SoCNE             (2,599)         (2,641)            567             668
+      (expenditure) before financing
+      Adjustments for
+                                          26                 1,941           2,147           (786)           (597)
+      non-cash transactions
+      Changes in working capital                              952            1,154           (661)          (802)
+      Corporation tax paid                                       –            (79)               –            (71)
+      Use of provisions                   19               (1,903)         (2,073)         (7,094)         (7,208)
+      Net cash flows from
+                                                           (1,609)         (1,492)         (7,974)         (8,010)
+      operating activities
+      Cash flows from
+      investing activities
+      Proceeds/(payments): derivatives    13              (36,323)        (36,271)        (44,549)        (44,395)
+      Proceeds: sale of shares
+                                          11                 8,156           8,156          3,484           3,484
+      UK listed entities
+      Proceeds: sale of investment
+                                                                 –            552                –            356
+      securities and other assets
+      Proceeds: interest, dividend
+                                                              465             645             676             923
+      and other finance income
+      Purchases: financial assets                          (1,589)         (9,037)           (968)         (6,186)
+      Proceeds: repayment
+                                                              230           6,775             387           5,285
+      of financial assets
+      Other investing activities                               (7)             42              (9)            (18)
+      Net cash inflow from investing                      (29,068)        (29,138)        (40,979)        (40,551)
+      Cash flows from financing
+      activities
+      Cash from the Consolidated Fund
+                                                                5               5               5               5
+      (non-supply)
+      Cash from the Consolidated Fund
+                                                           34,950          34,950          50,350          50,350
+      (supply) – current year
+      Advances from the
+                                                              753             753                –               –
+      Contingencies Fund
+      Repayments to the
+                                                             (753)           (753)               –               –
+      Contingencies Fund
+      Dividends paid                                             –            (97)               –            (33)
+      Capital element of leases                                (6)             (8)             (8)            (12)
+      Net cash flows from financing                        34,949          34,850          50,347          50,310
+      Net increase in cash and cash
+                                                            4,272           4,220            1,394           1,749
+      equivalents before adjustments
+      Payments of receipts due to the
+                                         SoCTE               (172)           (172)           (245)           (245)
+      Consolidated Fund
+      Supply returned to the
+                                         SoCTE               (516)           (516)               –               –
+      Consolidated Fund
+      Net increase/(decrease)
+      in cash and cash equivalents         8                3,584           3,532            1,149          1,504
+      after adjustments
+      Cash and cash equivalents at the
+                                           8                2,545           3,483            1,396           1,979
+      beginning of the period
+      Cash and cash equivalents at the
+                                           8                 6,129          7,015           2,545           3,483
+      end of the period
+
+
+      The notes on pages 147 to 215 and Annex C form part of these accounts.
+
+
+
+146   HM Treasury Annual Report & Accounts 2024–25

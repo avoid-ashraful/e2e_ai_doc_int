@@ -1,0 +1,61 @@
+                                                                          Financial Statements
+
+
+Reclaim Fund Ltd (RFL) financial risk
+Credit risk – RFL
+Material investment securities are held by RFL, exposing the HM Treasury Group to
+credit risk. The associated credit risk is managed by RFL’s investment manager as part
+of the ongoing investment strategy. RFL’s business model is to hold assets to maturity,
+investing in a mix of UK Government securities, high quality agency securities and
+corporate bonds, with initial purchases being restricted to investments graded no lower
+than BBB+. The expected credit loss recognised in the accounts is £109k (2023-24: £112k).
+
+Market risk – RFL
+RFL investment securities are held at amortised cost within HM Treasury accounts as
+they are fixed income and entered into with the intention to hold until maturity, this
+limits the exposure to market risk.
+
+The fair value of these investment securities held by RFL and other group entitles will
+differ from the carrying value due to movements in market rates of interest and market
+expectations. See Note 12 – Loans and investment securities
+
+Liquidity risk – RFL
+Liquidity risk would crystalise if unexpectedly high levels of reclaims are received,
+through crystallisation of the provision and contingent liability for reclaims of dormant
+assets (See Note 19 – Provisions and page 120), and RFL does not have sufficient liquid
+assets to meet this obligation. RFL’s policy is to ensure that it has sufficient funds to
+meet its liabilities as they fall due through effective cash management. RFL operates to
+a strict investment mandate, which ensures that, at all times, a substantial proportion of
+RFL’s assets are held in a highly liquid form. RFL assets totalled £906m (2023-24: £877m),
+of this £438m (2023-24: £546m) was held as cash and cash equivalents and £166m
+(2023-24: £103m) of a total of £464m (2023-24: £328m) investment securities were due
+to mature in less than 12 months from the reporting date.
+
+
+18. Group financial instruments – fair value
+ Significant judgements and estimates
+ Significant judgement is required to categorise Pool Re’ s investment holdings under
+ the fair value hierarchy classifications defined in IFRS 13 Fair Value Measurement.
+ The group exercises judgement in determining whether a market is active and if
+ valuations in these markets reliably reflect the price of an arm’s length transaction.
+ The fair value of financial instruments that are not traded in an active market are
+ determined by using valuation techniques utilising observable and unobservable
+ inputs, as outlined in the level 2 and level 3 descriptions included below.
+ The risks related to these judgements are set out in Note 17 – Financial and
+ insurance Risk.
+
+
+The accounting policies for financial instruments have been applied to the line items
+shown in the tables below. Within this note, disclosed values for trade and other
+receivables, and trade and other payables are shown net of non-financial assets
+and liabilities.
+
+Comparison of fair value to carrying value for financial instruments not held at fair value:
+
+• The Group holds, at amortised cost, cash and cash equivalents, trade and other
+  receivables and loans and investment securities with a carrying value of £11,206m
+   (2023-24: £7,309m).
+
+
+
+                                                       HM Treasury Annual Report & Accounts 2024–25   203

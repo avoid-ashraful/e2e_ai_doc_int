@@ -1,0 +1,41 @@
+HM Treasury Annual Report & Accounts 2024–25 110
+Notes to the Statement of Outturn against Parliamentary Supply,
+2024-25 (£000’s)
+SOPS1 Outturn detail, by Estimate Line
+SOPS1.1 Analysis of resource outturn by Estimate Line (in £000’s)
+Type of spend (Resource)
+Resource Outturn Estimate
+Outturn vs
+Estimate,
+savings/(excess)
+Prior Year
+Outturn Total
+2023-24
+Administration Programme
+Total Total Virements
+Total inc.
+virements Gross Income Net Gross Income Net
+Spending in Department Expenditure
+Limit (DEL)
+Voted expenditure
+A Core Treasury 238,806 (17,170) 221,636 13,114 (3,919) 9,195 230,831 233,775 – 233,775 2,944 253,868
+B Debt Management Office 22,550 (5,839) 16,711 – – – 16,711 18,210 – 18,210 1,499 17,190
+C Government Internal Audit Agency 44,705 (46,598) (1,893) – – – (1,893) 2,584 – 2,584 4,477 2,539
+D UK Asset Resolution Ltd (net) 5,047 - 5,047 – – – 5,047 5,325 – 5,325 278 4,998
+E Office for Budget Responsibility (net) 5,129 - 5,129 – – – 5,129 5,274 – 5,274 145 5,416
+H
+HM Treasury UK Sovereign Sukuk plc
+(net)
+– – – (4) – (4) (4) 1 – 1 5 -4
+I Royal Mint Advisory Committee (net) – – – – – – – 1 – 1 1 –
+J National Infrastructure Commission 4,669 (119) 4,550 – – – 4,550 4,858 – 4,858 308 4,963
+K
+UK Government Investments Limited
+(Net)
+17,675 – 17,675 – – – 17,675 22,164 – 22,164 4,489 17,741
+L National Wealth Fund (net) 59,152 – 59,152 – – – 59,152 72,800 – 72,800 13,648 55,029
+Total Voted DEL 397,733 (69,726) 328,007 13,110 (3,919) 9,191 337,198 364,992 – 364,992 27,794 361,740
+Voted expenditure
+M Banking and gilts registration services – – – 17,091 (14,746) 2,345 2,345 2,348 – 2,348 3 2,342
+Total Non-voted DEL – – – 17,091 (14,746) 2,345 2,345 2,348 – 2,348 3 2,342
+Total spending in DEL 397,733 (69,726) 328,007 30,201 (18,665) 11,536 339,543 367,340 – 367,340 27,797 364,082

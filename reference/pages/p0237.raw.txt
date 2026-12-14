@@ -1,0 +1,40 @@
+HM Treasury Annual Report & Accounts 2024–25 236
+The table below shows the life expectancy assumptions from age 60:
+Life expectancy assumptions from age 60
+2024-25 2023-24
+Pensioner Non-retired member Pensioner Non-retired member
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM
+Male 26.4 26.7 27.0 28.1 27.1 27.5 28.6 29.0
+Female 28.7 29.2 29.7 30.5 29.9 29.9 31.3 31.2
+Maturity profile of the obligation
+At 31 March 2025 the defined benefit obligations UKAR holds responsibility for had an overall weighted average maturity of around 12
+years (2023-24: 13 years).
+Sensitivity
+The following table illustrates the sensitivity of the defined benefit pension scheme obligations to three key assumptions:
+Assumption Change in assumption
+Heritage B&B Heritage NRAM Unfunded and PMI
+Impact on obligation £m Impact on obligation £m Impact on obligation £m
+Discount rate Decrease by 0.5% Increase by 5% 32.4 Increase by 6% 18.1 Increase by 5% 0.7
+Inflation Increase by 0.5% Increase by 5% 26.9 Increase by 3% 7.5 Increase by 3% 0.4
+Mortality
+Increase life expectancy
+by 1 year
+Increase by 3% 17.2 Increase by 3% 8.8 Increase by 4% 0.6
+In each case, the impact is calculated by applying the one change, with all other assumptions unchanged. If the assumptions were to
+change by the same amount in the opposite direction to those illustrated, the obligations would decrease by a similar percentage to those
+shown in the table in each case.

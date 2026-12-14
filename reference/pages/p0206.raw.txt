@@ -1,0 +1,60 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 205
+In £m 2024-25 Level 1 Level 2 Level 3 2023-24 Level 1
+Level 2
+(Restated)
+Level 3
+(Restated)
+Derivative financial
+instruments
+(171,930) – (171,930) – (173,414) – (173,414) –
+Commitments (1,278) – – (1,278) – – – –
+A reconciliation from the opening balances to the closing balances of recurring fair value
+measurements within Level 3 of the fair value hierarchy is given in the table below:
+In £m
+EU financial
+settlement
+receivables
+EU financial
+settlement
+payables
+ERA
+loan
+asset
+ERA
+commitment
+Investment
+securities
+Unlisted
+equity
+investments
+(Restated)
+Balance at
+1 April 2023
+2,676 (933) – – 1 373
+Additions – – – – – 212
+Disposals (414) 904 – – – (15)
+Gains and
+losses
+recognised
+in SoCNE
+325 19 – – (1) (51)
+Balance at
+31 March 2024
+2,587 (10) – 519
+Additions – – 297 (1,278) – 166
+Disposals (1,507) – – – – (5)
+Gains
+and losses
+recognised
+in SoCNE
+517 (92) – – – (41)
+Transfer
+from level 2
+– – – – – 113
+Balance at
+31 March 2025
+1,597 (102) 297 (1,278) – 752
+Description of basis of valuations in the above table:
+Level 1 The value is determined using quoted prices (unadjusted) in active markets for
+identical assets and liabilities the entity can access at the measurement date.

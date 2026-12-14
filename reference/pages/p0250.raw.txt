@@ -1,0 +1,44 @@
+Trust Statement
+HM Treasury Annual Report & Accounts 2024–25 249
+1.3 Accounting convention
+The Trust Statement has been prepared on an accrual basis under the historical
+cost convention.
+1.4 Revenue recognition
+Fine income is accounted for in accordance with the FReM adaptation of IFRS 15
+Revenue from Contracts with Customers, net of enforcement costs where these are
+deductible by legislation. It is recognised when the revenue can be measured reliably,
+and it is probable that the economic benefits from the taxable event will flow to
+HM Treasury.
+Similarly, levy income is accounted for in accordance with the FReM adaptation of IFRS
+15 Revenue from Contracts with Customers, net of enforcement costs. It is recognised
+when all, or substantially all, of the consideration promised by the levy payer has been
+received by the FCA and is non-refundable.
+1.5 Receivables
+Receivables are accounted for in accordance with the requirements of IFRS 9 Financial
+Instruments. Accrued revenue receivable represents the amount due from the FCA, PSR
+and PRA, where penalties and levies have been received by the regulators, but the cash
+has not been transferred to HM Treasury as at the reporting date.
+1.6 Payables
+Payables are accounted for in accordance with the requirements of the IFRS 9 Financial
+instruments. Payables represent the amount due to the FCA where enforcements costs
+exceed the fines collected. This expenditure is expected to be covered by future fines
+within 12 months of the reporting date.
+2. Net fine income
+In £m 2024-25 2023-24
+Fine income from the Financial Conduct Authority (FCA) 109 (4)
+Fine income from the Prudential Regulation Authority (PRA) 32 143
+Net fine income 141 139
+In 2023-24 HM Treasury had £4m in enforcement cost owed to the FCA. This was due to
+an overpayment made by the FCA to HM Treasury in 2022-23. Fines received by the FCA
+in the current year were used to cover this cost.
+Detailed information on fines collected can be found in both the audited accounts of
+the PSR and the FCA and the Bank of England (of which the PRA is part).
+Less than £1m (2023-24: less than £1m) was received in relation to penalties from
+sanctions breaches issued by OFSI and penalties from approved regulators empowered
+by Legal Services Act 2007.
+3. Net levy income
+In £m 2024-25 2023-24
+Levy income from FCA for financial guidance 172 157
+Total 172 157
+Detailed information on levies collected can be found in the audited accounts of the
+FCA (www.fca.org.uk).

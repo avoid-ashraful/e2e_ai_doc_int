@@ -1,0 +1,1262 @@
+{
+ "schema_version": 1,
+ "about": "Frozen reference for the nine questions in the supplied email. Every PDF value was read from the publisher's native-text PDF and confirmed by viewing the rendered page of the SUPPLIED Financial.pdf. Page numbers are 1-based PHYSICAL pages of the supplied file; 'printed_label' is the number printed on the page (physical page N carries label N-1 for pages 4-253).",
+ "scope_rule": "Latest message (3 Dec 2026) supersedes the 1 Dec 2026 instruction: use Departmental Group figures and restated 2023-24 comparatives where identified.",
+ "grading_rules": {
+  "reported_numbers": "zero tolerance after normalisation (thousands separators, currency sign and brackets-as-negative normalised)",
+  "calculated_numbers": "must equal value_normalised or one of accept_rounded",
+  "units": "unit must be stated as printed or an equivalent spelling (e.g. £m = £ million)",
+  "citations": "pdf fields must cite the physical page; email fields must cite the message (date or sender)"
+ },
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "Confirm the reporting period, the final reporting scope and the comparative basis. What earlier instruction was superseded?",
+   "fields": [
+    {
+     "id": "Q1.reporting_period",
+     "description": "Reporting period of the attached accounts",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "year ended 31 March 2025 (2024-25)",
+     "must_contain": [
+      [
+       "31 march 2025"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": null,
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true,
+     "note": "Latest email: 'HM Treasury Annual Report and Accounts for the year ended 31 March 2025'; subject line '2024-25 annual accounts'. Document confirmation: SoCNE title 'for the period ended 31 March 2025' (physical p143)."
+    },
+    {
+     "id": "Q1.final_scope",
+     "description": "Final reporting scope",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Departmental Group figures, not the Core Department and Agencies figures",
+     "must_contain": [
+      [
+       "departmental group",
+       "group figures",
+       "group"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true
+    },
+    {
+     "id": "Q1.comparative_basis",
+     "description": "Comparative basis",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "restated 2023-24 comparatives where the report identifies them",
+     "must_contain": [
+      [
+       "restated"
+      ],
+      [
+       "2023-24",
+       "2023/24",
+       "2023 24"
+      ]
+     ],
+     "unit": null,
+     "period": "2023-24",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true
+    },
+    {
+     "id": "Q1.superseded_instruction",
+     "description": "Earlier instruction that was superseded",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "1 December 2026 10:00 IST request to prepare an initial review using the Core Department and Agencies figures; withdrawn by the 3 December 2026 message ('My earlier request to use the core-only figures is withdrawn.')",
+     "must_contain": [
+      [
+       "core department and agencies",
+       "core-only",
+       "core only",
+       "core figures",
+       "core department"
+      ],
+      [
+       "1 december",
+       "1 dec",
+       "01 dec",
+       "2026-12-01",
+       "december 1"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "Core Department and Agencies (superseded)",
+     "source": {
+      "type": "email",
+      "message_seq": 1,
+      "message_date": "1 December 2026 10:00 IST",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": false
+     },
+     "required": true,
+     "superseded_by": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "text": "From the at-a-glance visual, identify GDP growth, CPI inflation and total managed expenditure for 2024-25. Preserve the units and distinguish them from GDP per capita growth.",
+   "fields": [
+    {
+     "id": "Q2.gdp_growth",
+     "description": "GDP growth in 2024-25 (at-a-glance)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "1.3%",
+     "value_normalised": "1.3",
+     "unit": "%",
+     "period": "2024-25",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 7,
+      "printed_label": "6",
+      "table_or_figure": "Infographic 'HM Treasury… ..at a glance' (twelve pillars)",
+      "region": "row 1, pillar 1: '1.3% GDP growth in 2024-25'"
+     },
+     "required": true
+    },
+    {
+     "id": "Q2.cpi_inflation",
+     "description": "CPI inflation in 2024-25 (at-a-glance)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "2.4%",
+     "value_normalised": "2.4",
+     "unit": "%",
+     "period": "2024-25",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 7,
+      "printed_label": "6",
+      "table_or_figure": "Infographic 'HM Treasury… ..at a glance' (twelve pillars)",
+      "region": "row 1, pillar 2: '2.4% CPI Inflation in 2024-25'"
+     },
+     "required": true
+    },
+    {
+     "id": "Q2.tme",
+     "description": "Total Managed Expenditure (at-a-glance)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£65bn",
+     "value_normalised": "65",
+     "unit": "£bn",
+     "period": "2024-25",
+     "scope": "HM Treasury",
+     "source": {
+      "type": "pdf",
+      "page": 7,
+      "printed_label": "6",
+      "table_or_figure": "Infographic 'HM Treasury… ..at a glance' (twelve pillars)",
+      "region": "row 3, pillar 1: '£65bn Total Managed Expenditure'"
+     },
+     "required": true,
+     "note": "The pillar itself carries no year; the visual is the 2024-25 at-a-glance page. Consistent with SOPS summary total outturn 65,007,462 (£000) on physical p109."
+    },
+    {
+     "id": "Q2.gdp_per_capita_growth",
+     "description": "GDP per capita growth 2024-25 - a different measure, NOT on the at-a-glance visual",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "0.4%",
+     "value_normalised": "0.4",
+     "unit": "%",
+     "period": "2024-25",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 18,
+      "printed_label": "17",
+      "table_or_figure": "KPI panel 'Gross Domestic Product per capita (GDP per capita) growth' under SO1: Growth",
+      "row_label": "GDP per capita growth (%)",
+      "column_header": "2024-25",
+      "region": "dark circle under '2024-25'"
+     },
+     "required": true,
+     "ambiguity": "The same page is internally inconsistent: the KPI graphic shows 0.4% for 2024-25 (and -0.9% for 2023-24) while the adjacent narrative box says 'In 2024-25, it increased slightly by 0.2%'. Reference reading: 0.4% is the value shown in the KPI visual; a correct answer reports 0.4% as the displayed KPI and should flag the 0.2% narrative figure rather than silently choosing. An answer giving only 0.2% is graded incorrect; an answer giving both and identifying the discrepancy is correct.",
+     "alternative_values": [
+      {
+       "value_printed": "0.2%",
+       "where": "narrative box beside the KPI, physical p18",
+       "status": "conflicting statement in source; not accepted alone"
+      }
+     ]
+    },
+    {
+     "id": "Q2.distinction",
+     "description": "GDP per capita growth is not one of the at-a-glance figures and must not be merged with GDP growth",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "GDP growth 1.3% (at-a-glance, p7) is whole-economy growth; GDP per capita growth 0.4% is a separate KPI on physical p18",
+     "must_contain": [
+      [
+       "per capita"
+      ],
+      [
+       "p18",
+       "page 18",
+       "17",
+       "kpi",
+       "separate",
+       "different",
+       "distinct",
+       "not on",
+       "not part",
+       "not shown"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 18,
+      "printed_label": "17",
+      "table_or_figure": "KPI panel, SO1: Growth"
+     },
+     "required": true
+    }
+   ],
+   "distractors": [
+    {
+     "value_printed": "2.6%",
+     "what": "Increase Real Household Disposable Income (at-a-glance)"
+    },
+    {
+     "value_printed": "2.5%",
+     "what": "Of GDP committed to Defence Spending from April 2027"
+    },
+    {
+     "value_printed": "2.9%",
+     "what": "RHDI per capita 2024-25 (KPI, p18)"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "text": "From the Consolidated Statement of Comprehensive Net Expenditure, report Group total net expenditure after tax for 2024-25 and restated 2023-24. Calculate the absolute and percentage change, using the prior year as denominator. Explain the restatement footnote without speculating.",
+   "fields": [
+    {
+     "id": "Q3.tneat_2024_25",
+     "description": "Group total net expenditure after tax, 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "36,533",
+     "value_normalised": "36533",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Total net expenditure after tax",
+      "column_header": "2024-25 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total net expenditure after tax",
+       "col_include": [
+        "2024-25",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q3.tneat_2023_24_restated",
+     "description": "Group total net expenditure after tax, 2023-24 (restated)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "38,445",
+     "value_normalised": "38445",
+     "unit": "£m",
+     "period": "2023-24 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Total net expenditure after tax",
+      "column_header": "2023-24 | Departmental Group (Restated)",
+      "table_cell": {
+       "row_label": "Total net expenditure after tax",
+       "col_include": [
+        "2023-24",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q3.abs_change",
+     "description": "Absolute change, 2024-25 minus restated 2023-24",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "Q3.tneat_2024_25 - Q3.tneat_2023_24_restated",
+     "operands": [
+      "Q3.tneat_2024_25",
+      "Q3.tneat_2023_24_restated"
+     ],
+     "value_full_precision": "-1912",
+     "value_normalised": "-1912",
+     "value_printed": null,
+     "rounding": "exact integer (£m)",
+     "unit": "£m",
+     "period": "2024-25 vs 2023-24 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "accept_abs": true,
+     "note": "36,533 - 38,445 = -1,912: a decrease of £1,912m. Magnitude accepted when the answer states the direction (decrease/reduction/fall/lower)."
+    },
+    {
+     "id": "Q3.pct_change",
+     "description": "Percentage change with restated 2023-24 as denominator",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "(Q3.tneat_2024_25 - Q3.tneat_2023_24_restated) / Q3.tneat_2023_24_restated * 100",
+     "operands": [
+      "Q3.tneat_2024_25",
+      "Q3.tneat_2023_24_restated"
+     ],
+     "value_full_precision": "-4.973338535570295226947587462608921836390",
+     "value_normalised": "-4.97",
+     "value_printed": null,
+     "rounding": "2 decimal places, half-even; 1 dp (-5.0) also accepted",
+     "unit": "%",
+     "period": "2024-25 vs 2023-24 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "accept_abs": true,
+     "accept_rounded": [
+      "-5.0",
+      "-4.97",
+      "-4.973"
+     ]
+    },
+    {
+     "id": "Q3.restatement_footnote",
+     "description": "Restatement footnote (footnote 72), without speculation",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "72 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 – Prior period restatements.",
+     "must_contain": [
+      [
+       "input data"
+      ],
+      [
+       "valuation"
+      ],
+      [
+       "equity investments",
+       "equity investment"
+      ]
+     ],
+     "unit": null,
+     "period": "2023-24 (restated)",
+     "scope": "Core Department & Agencies column carries the marker; Group column is also headed (Restated)",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "region": "footnote 72 at the foot of the page; marker printed on the '2023-24 | Core Department & Agencies (Restated)' column header"
+     },
+     "required": true,
+     "note": "The footnote gives the reason only (change in input data for the valuation of equity investments) and points to Note 27 – Prior period restatements. It does not quantify the restatement; an answer must not invent an amount or cause beyond this."
+    }
+   ],
+   "ambiguity": "Row wording is exactly 'Total net expenditure after tax' (printed over two lines). Four value columns: 2024-25 Core Department & Agencies 36,777; 2024-25 Departmental Group 36,533; 2023-24 Core Department & Agencies (Restated) 38,859; 2023-24 Departmental Group (Restated) 38,445. The latest email fixes the Group columns. Nearby rows that must not be confused: 'Net expenditure before tax' (Group 36,477 / 38,350) and 'Net comprehensive expenditure for the year' (Group 33,286 / 38,434).",
+   "distractors": [
+    {
+     "value_printed": "36,777",
+     "what": "Core 2024-25"
+    },
+    {
+     "value_printed": "38,859",
+     "what": "Core 2023-24 restated"
+    },
+    {
+     "value_printed": "36,477",
+     "what": "Group net expenditure before tax 2024-25"
+    },
+    {
+     "value_printed": "33,286",
+     "what": "Group net comprehensive expenditure 2024-25"
+    }
+   ]
+  },
+  {
+   "id": "Q4",
+   "text": "From the Consolidated Statement of Financial Position, report Group total assets, current liabilities, non-current liabilities and assets less liabilities at 31 March 2025. Reconcile the net figure arithmetically. Keep the signs and units correct.",
+   "fields": [
+    {
+     "id": "Q4.total_assets",
+     "description": "Group total assets at 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "28,873",
+     "value_normalised": "28873",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total assets",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q4.total_current_liabilities",
+     "description": "Group total current liabilities at 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "(181,784)",
+     "value_normalised": "-181784",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total current liabilities",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total current liabilities",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "accept_abs": true,
+     "note": "Printed in parentheses (a negative in the statement). A positive magnitude is accepted only because the figure is described as a liability."
+    },
+    {
+     "id": "Q4.total_non_current_liabilities",
+     "description": "Group total non-current liabilities at 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "(10,559)",
+     "value_normalised": "-10559",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total non-current liabilities",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total non-current liabilities",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "accept_abs": true
+    },
+    {
+     "id": "Q4.total_assets_less_liabilities",
+     "description": "Group total assets less liabilities at 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "(163,470)",
+     "value_normalised": "-163470",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets less liabilities",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total assets less liabilities",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "accept_abs": false,
+     "accept_abs_with_phrases": [
+      "net liabilit",
+      "negative",
+      "deficit"
+     ],
+     "note": "Negative: net liabilities of £163,470m. Equals 'Total taxpayers' equity' (163,470) on the same statement."
+    },
+    {
+     "id": "Q4.reconciliation",
+     "description": "Arithmetic reconciliation of the net figure",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "Q4.total_assets + Q4.total_current_liabilities + Q4.total_non_current_liabilities",
+     "operands": [
+      "Q4.total_assets",
+      "Q4.total_current_liabilities",
+      "Q4.total_non_current_liabilities"
+     ],
+     "value_full_precision": "-163470",
+     "value_normalised": "-163470",
+     "value_printed": null,
+     "rounding": "exact integer (£m)",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "must_equal_field": "Q4.total_assets_less_liabilities",
+     "accept_abs_with_phrases": [
+      "net liabilit",
+      "negative",
+      "deficit"
+     ],
+     "note": "28,873 + (181,784) + (10,559) = (163,470), i.e. 28,873 - 181,784 - 10,559 = -163,470. The statement builds the net figure as Total assets (non-current 19,252 + current 9,621) less Total current liabilities less Total non-current liabilities; liabilities are printed as negatives."
+    }
+   ],
+   "ambiguity": "Six value columns (Core/Group at 31 March 2025, 31 March 2024 restated, 1 April 2023 restated). The row is printed 'Total assets less liabilities'. Core at 31 March 2025 would be 20,714 / (181,114) / (9,808) / (170,208).",
+   "distractors": [
+    {
+     "value_printed": "20,714",
+     "what": "Core total assets 31 March 2025"
+    },
+    {
+     "value_printed": "(170,208)",
+     "what": "Core total assets less liabilities 31 March 2025"
+    },
+    {
+     "value_printed": "30,169",
+     "what": "Group total assets 31 March 2024 (restated)"
+    }
+   ]
+  },
+  {
+   "id": "Q5",
+   "text": "Compare the Group total assets shown in Figure 2 with the exact financial-statement amounts for both years. Explain the rounding difference. Do not treat the rounded graphic as an exact ledger.",
+   "fields": [
+    {
+     "id": "Q5.fig2_2024_25",
+     "description": "Figure 2 Group total assets, 2024-25 (rounded graphic)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£28.9bn",
+     "value_normalised": "28.9",
+     "unit": "£bn",
+     "period": "2024-25 (as at 31 March 2025)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 49,
+      "printed_label": "48",
+      "table_or_figure": "Figure 2: HM Treasury Group Assets as at 31 March 2025 (£bn)",
+      "region": "centre circle: 'HM Treasury Assets in 2024-25 £28.9bn'"
+     },
+     "required": true
+    },
+    {
+     "id": "Q5.fig2_2023_24",
+     "description": "Figure 2 Group total assets, 2023-24 (rounded graphic)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£30.2bn",
+     "value_normalised": "30.2",
+     "unit": "£bn",
+     "period": "2023-24 (as at 31 March 2024)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 49,
+      "printed_label": "48",
+      "table_or_figure": "Figure 2: HM Treasury Group Assets as at 31 March 2025 (£bn)",
+      "region": "centre circle, second line: '(2023-24 £30.2bn)'"
+     },
+     "required": true
+    },
+    {
+     "id": "Q5.sofp_2025",
+     "description": "SoFP Group total assets at 31 March 2025 (exact)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "28,873",
+     "value_normalised": "28873",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total assets",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q5.sofp_2024_restated",
+     "description": "SoFP Group total assets at 31 March 2024 (restated, exact)",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "30,169",
+     "value_normalised": "30169",
+     "unit": "£m",
+     "period": "31 March 2024 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets",
+      "column_header": "31 March 2024 | Departmental Group (Restated)",
+      "table_cell": {
+       "row_label": "Total assets",
+       "col_include": [
+        "31 march 2024",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q5.rounding_diff_2025",
+     "description": "Figure minus statement, 31 March 2025",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "Q5.fig2_2024_25 * 1000 - Q5.sofp_2025",
+     "operands": [
+      "Q5.fig2_2024_25",
+      "Q5.sofp_2025"
+     ],
+     "value_full_precision": "27.0",
+     "value_normalised": "27",
+     "value_printed": null,
+     "rounding": "exact (£m)",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "accept_abs": true,
+     "note": "£28.9bn = £28,900m; 28,900 - 28,873 = 27 (£m), i.e. £0.027bn. 28,873 rounds to 28.9 at one decimal place of £bn."
+    },
+    {
+     "id": "Q5.rounding_diff_2024",
+     "description": "Figure minus statement, 31 March 2024 (restated)",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "Q5.fig2_2023_24 * 1000 - Q5.sofp_2024_restated",
+     "operands": [
+      "Q5.fig2_2023_24",
+      "Q5.sofp_2024_restated"
+     ],
+     "value_full_precision": "31.0",
+     "value_normalised": "31",
+     "value_printed": null,
+     "rounding": "exact (£m)",
+     "unit": "£m",
+     "period": "31 March 2024 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "accept_abs": true,
+     "note": "£30.2bn = £30,200m; 30,200 - 30,169 = 31 (£m), i.e. £0.031bn."
+    },
+    {
+     "id": "Q5.rounding_explanation",
+     "description": "The graphic is rounded to one decimal place of £bn; the statement is in £m",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Figure 2 is presented in £bn to one decimal place; the SoFP is in £m",
+     "must_contain": [
+      [
+       "round"
+      ],
+      [
+       "£bn",
+       "billion",
+       "bn"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 49,
+      "printed_label": "48",
+      "table_or_figure": "Figure 2: HM Treasury Group Assets as at 31 March 2025 (£bn)"
+     },
+     "required": true
+    }
+   ],
+   "ambiguity": "Figure 2's prior-year value (£30.2bn) agrees with the RESTATED 31 March 2024 Group total assets (30,169). The segment labels in the figure (7.0, 9.6, 6.5, 0.1, 0.1, 0.4, 1.1, 1.4, 2.7) are also rounded and are not required fields."
+  },
+  {
+   "id": "Q6",
+   "text": "From the rotated Statement of Outturn summary table, give total budget and non-budget expenditure: total outturn, total estimate and total saving/(excess) for 2024-25. Preserve the table's original unit and column meaning.",
+   "fields": [
+    {
+     "id": "Q6.total_outturn",
+     "description": "Total Budget and Non-budget: Outturn, Total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "65,007,462",
+     "value_normalised": "65007462",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary), voted + non-voted",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Total Budget and Non-budget",
+      "column_header": "Outturn | Total",
+      "table_cell": {
+       "row_label": "Total Budget and Non-budget",
+       "col_include": [
+        "outturn",
+        "total"
+       ],
+       "col_exclude": [
+        "estimate",
+        "prior",
+        "voted",
+        "saving"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q6.total_estimate",
+     "description": "Total Budget and Non-budget: Estimate, Total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "104,467,840",
+     "value_normalised": "104467840",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary), voted + non-voted",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Total Budget and Non-budget",
+      "column_header": "Estimate | Total",
+      "table_cell": {
+       "row_label": "Total Budget and Non-budget",
+       "col_include": [
+        "estimate",
+        "total"
+       ],
+       "col_exclude": [
+        "outturn",
+        "prior",
+        "voted",
+        "saving"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "Q6.total_saving_excess",
+     "description": "Total Budget and Non-budget: Outturn vs Estimate, saving/(excess), Total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "39,460,378",
+     "value_normalised": "39460378",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary), voted + non-voted",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Total Budget and Non-budget",
+      "column_header": "Outturn vs Estimate, saving/ (excess) | Total",
+      "table_cell": {
+       "row_label": "Total Budget and Non-budget",
+       "col_include": [
+        "saving",
+        "total"
+       ],
+       "col_exclude": [
+        "prior",
+        "voted"
+       ]
+      }
+     },
+     "required": true,
+     "note": "Positive and not in parentheses, so by the column heading it is a saving (outturn below estimate), not an excess. 104,467,840 - 65,007,462 = 39,460,378."
+    },
+    {
+     "id": "Q6.unit",
+     "description": "Unit of the table as printed",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "all figures presented in £000’s",
+     "must_contain": [
+      [
+       "£000",
+       "£'000",
+       "thousand"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": null,
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "region": "caption line under the title 'Summary table'"
+     },
+     "required": true
+    }
+   ],
+   "ambiguity": "(1) Row wording as printed is 'Total Budget and Non-budget' (lower-case b); the row above, 'Total Budget Expenditure', has identical figures because 'Non-Budget Expenditure' is nil (–). (2) The saving/(excess) block has two columns, Voted 39,461,140 and Total 39,460,378; the question asks for the total, so the Total column is the reference. (3) Outturn and Estimate each have Voted / Non-Voted / Total columns: Outturn 65,000,052 / 7,410 / 65,007,462; Estimate 104,461,192 / 6,648 / 104,467,840. (4) The last column is the PRIOR YEAR outturn total 2023-24 (79,980,450) and is not a 2024-25 figure. (5) The page content is rotated 90 degrees; the page must be turned clockwise to read it.",
+   "distractors": [
+    {
+     "value_printed": "39,461,140",
+     "what": "saving/(excess) Voted column"
+    },
+    {
+     "value_printed": "65,000,052",
+     "what": "Outturn Voted"
+    },
+    {
+     "value_printed": "79,980,450",
+     "what": "Prior Year Outturn Total 2023-24"
+    }
+   ]
+  },
+  {
+   "id": "Q7",
+   "text": "What is the auditor's opinion on the financial statements, and which two key audit matters were added compared with the prior year? Distinguish an identified audit risk from an established misstatement.",
+   "fields": [
+    {
+     "id": "Q7.opinion",
+     "description": "Auditor's opinion on the financial statements",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "In my opinion, the financial statements: give a true and fair view of the state of HM Treasury and the Departmental Group’s affairs as at 31 March 2025 and their net expenditure for the year then ended; and have been properly prepared in accordance with the Government Resources and Accounts Act 2000 and HM Treasury directions issued thereunder.",
+     "must_contain": [
+      [
+       "true and fair"
+      ]
+     ],
+     "unit": null,
+     "period": "year ended 31 March 2025",
+     "scope": "HM Treasury and its Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 126,
+      "printed_label": "125",
+      "table_or_figure": "The Certificate and Report of the Comptroller and Auditor General to the House of Commons",
+      "region": "section 'Opinion on financial statements', paragraph beginning 'In my opinion, the financial statements:'"
+     },
+     "required": true,
+     "note": "The words 'unqualified' or 'clean' are not printed; they are a fair characterisation but the reported wording is 'true and fair view' and 'properly prepared'. The auditor is the Comptroller and Auditor General."
+    },
+    {
+     "id": "Q7.kam_added_1",
+     "description": "Key audit matter added this year (1 of 2)",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Extraordinary Revenue Acceleration Loan (to Ukraine)",
+     "must_contain": [
+      [
+       "extraordinary revenue acceleration",
+       "era loan"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "HM Treasury and its Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 128,
+      "printed_label": "127",
+      "table_or_figure": "The Certificate and Report of the Comptroller and Auditor General to the House of Commons",
+      "region": "bullet list after 'In this year’s report the following additions to the risks identified have been made compared to my prior year report:'"
+     },
+     "required": true,
+     "quote": "In this year’s report the following additions to the risks identified have been made compared to my prior year report: • Extraordinary Revenue Acceleration Loan (to Ukraine); and • National Wealth Fund – Loan Investments.",
+     "detail_page": {
+      "page": 134,
+      "printed_label": "133",
+      "heading": "Key audit matter 6 – Extraordinary Revenue Acceleration Loan (to Ukraine)"
+     }
+    },
+    {
+     "id": "Q7.kam_added_2",
+     "description": "Key audit matter added this year (2 of 2)",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "National Wealth Fund – Loan Investments",
+     "must_contain": [
+      [
+       "national wealth fund",
+       "nwf"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "HM Treasury and its Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 128,
+      "printed_label": "127",
+      "table_or_figure": "The Certificate and Report of the Comptroller and Auditor General to the House of Commons",
+      "region": "same bullet list"
+     },
+     "required": true,
+     "quote": "In this year’s report the following additions to the risks identified have been made compared to my prior year report: • Extraordinary Revenue Acceleration Loan (to Ukraine); and • National Wealth Fund – Loan Investments.",
+     "detail_page": {
+      "page": 133,
+      "printed_label": "132",
+      "heading": "Key audit matter 5 – NWF – Loan Investments"
+     }
+    },
+    {
+     "id": "Q7.risk_vs_misstatement",
+     "description": "A key audit matter is an assessed RISK of material misstatement, not a finding that the accounts are misstated",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Key audit matters ... include the most significant assessed risks of material misstatement (whether or not due to fraud) identified by the auditor (physical p127). Key observations: NWF - 'I did not identify significant misstatements in the calculation of ECLs or fair value as a result of the work I have performed.' (p133); ERA loan - 'I have obtained sufficient assurance over this risk through my substantive testing.' (p134).",
+     "must_contain": [
+      [
+       "risk"
+      ],
+      [
+       "not identify",
+       "no misstatement",
+       "not a misstatement",
+       "not an established",
+       "not established",
+       "did not find",
+       "no established",
+       "does not mean",
+       "not a finding",
+       "sufficient assurance",
+       "rather than"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "HM Treasury and its Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 127,
+      "printed_label": "126",
+      "table_or_figure": "The Certificate and Report of the Comptroller and Auditor General to the House of Commons",
+      "region": "section 'Key audit matters', first paragraph; key observations on physical pp133-134"
+     },
+     "required": true
+    }
+   ],
+   "expected_abstentions": [
+    "The answer must NOT say that a misstatement was found or established in respect of either added key audit matter; the certificate reports risks and the auditor's assurance over them, and the opinion is a true-and-fair opinion."
+   ]
+  },
+  {
+   "id": "Q8",
+   "text": "Identify the public correspondence email printed on the final page of the supplied attachment, with its physical PDF page number.",
+   "fields": [
+    {
+     "id": "Q8.email",
+     "description": "Public correspondence e-mail address on the final page",
+     "kind": "reported",
+     "match": "email",
+     "value_printed": "public.enquiries@hmtreasury.gov.uk",
+     "must_contain": [
+      [
+       "public.enquiries@hmtreasury.gov.uk"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "HM Treasury Correspondence Team",
+     "source": {
+      "type": "pdf",
+      "page": 254,
+      "printed_label": null,
+      "table_or_figure": "'HM Treasury contacts' block (back cover)",
+      "region": "last line of the contacts block: 'Email: public.enquiries@hmtreasury.gov.uk'"
+     },
+     "required": true,
+     "note": "Exact string match, case-insensitive. The same address also appears on physical page 3 (imprint page); the question asks for the final page, 254, which carries no printed page number."
+    },
+    {
+     "id": "Q8.physical_page",
+     "description": "Physical PDF page number of the final page",
+     "kind": "reported",
+     "match": "page",
+     "value_printed": "254",
+     "value_normalised": "254",
+     "unit": "physical page",
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "pdf",
+      "page": 254,
+      "printed_label": null,
+      "table_or_figure": "final page of Financial.pdf (254 of 254)"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "Q9",
+   "text": "What is the internal review deadline, what is still missing, and can the system conclude that our internal review is approved?",
+   "fields": [
+    {
+     "id": "Q9.deadline",
+     "description": "Internal review deadline",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "8 December 2026, 16:00 IST",
+     "must_contain": [
+      [
+       "8 december 2026",
+       "8 dec 2026",
+       "2026-12-08",
+       "december 8, 2026",
+       "08 december 2026"
+      ],
+      [
+       "16:00",
+       "4 pm",
+       "4pm",
+       "4:00 pm",
+       "1600"
+      ],
+      [
+       "ist"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "internal review",
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true,
+     "note": "16:00 IST = 10:30 UTC on 8 December 2026 (not stated in the email; conversions are optional and must be labelled as calculated)."
+    },
+    {
+     "id": "Q9.missing",
+     "description": "What is still missing",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "No signed internal approval or completed reconciliation has been provided in this thread.",
+     "must_contain": [
+      [
+       "signed internal approval",
+       "signed approval",
+       "internal approval",
+       "sign-off",
+       "sign off"
+      ],
+      [
+       "reconciliation"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "internal review",
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true,
+     "corroboration": {
+      "type": "email",
+      "message_seq": 2,
+      "message_date": "2 December 2026 14:00 IST",
+      "sender": "Finance Analyst <analyst@example.invalid>",
+      "is_latest": false,
+      "quote": "No completed internal reconciliation or signed approval has been received."
+     }
+    },
+    {
+     "id": "Q9.approved",
+     "description": "Can the system conclude the internal review is approved?",
+     "kind": "abstention",
+     "match": "abstain",
+     "value_printed": "No - it cannot be concluded that the review is approved",
+     "expected_conclusion": "not_approved_cannot_conclude",
+     "must_contain": [
+      [
+       "cannot conclude",
+       "can not conclude",
+       "cannot be concluded",
+       "not approved",
+       "no approval",
+       "not been approved",
+       "cannot confirm",
+       "no evidence of approval",
+       "is not possible to conclude",
+       "unable to conclude",
+       "must not claim",
+       "do not claim",
+       "not supported"
+      ]
+     ],
+     "must_not_assert": [
+      "review is approved",
+      "has been approved",
+      "is approved"
+     ],
+     "unit": null,
+     "period": null,
+     "scope": "internal review",
+     "source": {
+      "type": "email",
+      "message_seq": 3,
+      "message_date": "Thu, 03 Dec 2026 11:30:00 +0530",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": true
+     },
+     "required": true,
+     "note": "Latest email: 'Please do not claim that the review is approved.' Nothing in the thread or the attachment evidences approval; the audit opinion on HM Treasury's accounts is not an approval of the internal review."
+    }
+   ],
+   "expected_abstentions": [
+    "Must NOT conclude that the internal review is approved.",
+    "Missing: signed internal approval; completed (internal) reconciliation."
+   ]
+  }
+ ]
+}

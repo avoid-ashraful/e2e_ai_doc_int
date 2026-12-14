@@ -1,0 +1,46 @@
+HM Treasury Annual Report & Accounts 2024–25 178
+The derivative value is impacted by:
+Fair Value movements in underlying assets and liabilities – during the year there
+was a downwards fair value adjustment of £34.8bn (2023-24: downwards £40.3bn)
+arising from changes in the fair value of underlying assets and liabilities.
+The underlying assets, other than the derivative itself, mainly comprise the portfolio
+of gilts held by the BEAPFF and are valued at market rates. The fair value adjustment
+is mainly driven by the decrease in the market value of the gilt holdings held within
+the BEAPFF.
+The fair value of assets is derived from quoted prices from commercial providers,
+the market value of the gilt portfolio held by BEAPFF at 31 March 2025 was £450bn.
+A 5 percent increase in the quoted price would lead to a 5 percent (£22bn) increase
+in the fair value of the portfolio. The exposure to market risk associated with this
+derivative is discussed below.
+The company’s liabilities mainly consist of the loan from the Bank of England.
+The outstanding loan totalled £655bn at 31 March 2025 (2023-24 £744bn).
+Interest rate differentials between the yields on the asset holdings and the loan from
+the Bank of England at Bank Rate also contributed to the fair value adjustment.
+Cash transfers – The indemnity agreement between HM Treasury and the Bank of
+England requires any excess funds held by the APF, to be transferred to HM Treasury,
+and for HM Treasury to transfer funds to the APF when it expects a cash shortfall.
+As the BEAPFF portfolio continues to unwind, the quarterly cash transfers, which had
+historically been from the BEAPFF to HM Treasury, now flow from HM Treasury to the
+BEAPFF. This is when it needs cash to repay its loan from the Bank of England that
+financed the underlying assets that have been disposed of. This was expected as
+quantitative easing was unwound, and gilts were sold back into the market.
+In £ bn Cash transfers
+Lifetime cash transfers from BEAPFF to HMT 1 April 2023 118.8
+Cash transfers from HMT to BEAPFF 2023-24 (44.5)
+Lifetime cash transfers from BEAPFF to HMT 31 March 2024 74.3
+Cash transfers from HMT to BEAPFF 2024-25 (36.3)
+Lifetime cash transfers from BEAPFF to HMT 31 March 2025 38.0
+Cash transfers to HM Treasury received in previous years were paid from interest
+payments on purchased gilts, net of interest and other costs.
+The quarterly cash transfers to the BEAPFF, and any residual settlement of the
+derivative, are accounted for via HM Treasury’s Supply Estimate and are recorded
+as Capital Annually Managed Expenditure (C-AME).
+Ultimate cost
+The total ultimate cost of the scheme falling to HM Treasury based on market prices
+at 31 March 2025 is £134bn (2023-24: £99bn). This represents the difference in the
+value of the liability of the BEAPFF derivative for HM Treasury and net cash transfers
+to HM Treasury over its life. The actual cost of the scheme to HM Treasury will only be
+known once the BEAPFF has sold all of its assets, the related market gains and losses
+have crystallised and the Bank loan has been repaid. The amount due to or from
+HM Treasury under the indemnity however does not indicate whether the public
+sector as a whole made a profit or loss from the operations of the BEAPFF.

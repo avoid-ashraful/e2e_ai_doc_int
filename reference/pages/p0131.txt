@@ -1,0 +1,61 @@
+      Key audit matter 3 – UK Asset Resolution Limited (UKAR) Defined Benefit Pension Liability
+      Description of risk
+      HM Treasury Group financial statements recognise a net pension asset (valued at £364 million
+      at 31 March 2025) in relation to the closed funded defined benefit pension schemes recognised
+      by UKAR. These consist of a gross defined benefit liability (valued at £891m at 31 March 2025)
+      and scheme assets.
+      The gross defined benefit pension liability is material to HM Treasury Group’s financial
+      statements, subject to a high level of estimation uncertainty and, to a lesser extent,
+      management judgement. As such I have classified the valuation of the defined benefit
+      pension liability as a significant risk and as a key audit matter in respect of the audit of the
+      Departmental Group.
+      The scheme assets include buy-in policies. Buy-in policies are a type of insurance contract
+      purchased by the scheme trustees whereby the funding to pay future pension payments
+      to pensioners is provided to the pension scheme by the insurer rather than through the
+      management of the scheme by the trustees and are therefore intrinsically linked to the
+      scheme liabilities. These assets are relevant to the significant risk.
+      All other pension assets continued to be recognised as an area of lower estimation uncertainty
+      and limited management judgement, due to the balance being primarily made up of assets
+      with externally quoted prices. As such I have judged that this does not present a significant
+      risk of material misstatement.
+                      I issued group audit instructions to the UKAR component audit team, and
+                      reviewed the work performed in response. I completed sufficient audit work
+                      to reach a conclusion on this matter despite UKAR’s own financial statements
+                      not being certified prior to the HM Treasury group accounts and the summer
+                      parliamentary recess. My testing included:
+
+                      •   Evaluating the design and implementation of the controls that UKAR has in
+                          place to ensure that the liability is not materially misstated. This has included
+                          consideration of management’s review of assumptions used, and the final IAS
+                          19 report issued to support the valuation of the liability;
+
+                      •   Evaluating the design and implementation of controls over membership data
+                          in place at the pension scheme administrator;
+
+      How the
+                      •   Reviewing the report of management’s actuary and agreement to the
+                          accounts;
+      scope of
+      my audit        •   Performing procedures to earn the right to rely on the work of the scheme
+                          actuary as a management expert in accordance with ISA 500 Audit Evidence;
+      responded
+      to the risk     •   Engaging with my own actuarial experts to assist my review of the
+                          reasonableness of key assumptions used by management’s actuary in
+                          calculating the liability;
+
+                      •   Review of policy documentation for the Northern Rock Asset Management
+                          pension scheme buy-in policy; and
+
+                      •   Performing procedures to obtain assurance over membership data and other
+                          inputs used to calculate the liability.
+                      Key observations
+                      I have obtained sufficient assurance over this risk through my substantive
+                      testing. I did not identify significant misstatements in the funded defined
+                      benefit pension liabilities or buy-in policies as a result of the work I have
+                      performed. The assumptions used to value to liability have been assessed
+                      as reasonable.
+
+
+
+
+130   HM Treasury Annual Report & Accounts 2024–25

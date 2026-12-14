@@ -1,0 +1,45 @@
+HM Treasury Annual Report & Accounts 2024–25 174
+Of the loan assets held at amortised cost by the core department, £983m
+(2023-24: £141m) relate to intercompany loans made to the National Wealth
+Fund (NWF), which eliminate at group level. All the drawdowns and repayments
+during the year relate to these loans.
+NWF in turn holds loans, recognised at amortised cost, and FVTPL, helping
+deliver the government’s growth and clean energy missions, generating a
+return for the taxpayer and crowding in private capital. During the year, NWF
+invested £899m of loans across the private and public sector (2023-24: £422m).
+Fixed income investment securities held at amortised cost are held by Reclaim
+Fund Ltd as part of the ongoing investment strategy. A highly liquid, secure
+position is maintained, with maturing bonds and coupons generated from the
+portfolio being re-invested.
+Fixed income investment securities held at fair value through profit and
+loss (FVTPL) are held by Pool Re as part of its ongoing investment strategy.
+The majority of the holdings are government and corporate bonds. The financial
+risks associated with these assets and management of them is outlined in Note
+17.3 Financial and Insurance risk: group.
+Financial Risks from Loans and investment securities
+Departmental Group
+Exposure to financial risk is managed across each of NWF, Reclaim Fund Ltd and Pool
+Re’s portfolio of financial assets and liabilities, as outlined in Note 17 – Financial and
+Insurance Risk, Note 18 – Group financial instruments – fair value.
+Core Department and Agencies
+HM Treasury’s loan to the National Wealth Fund exposes the core department to the
+underlying financial risks associated with NWFs activities.
+HM Treasury’s Loan under the Extraordinary Revenue Acceleration (ERA) initiative to
+Ukraine exposes HM Treasury to a number of risks, including market risk. The significant
+judgements made in reaching a valuation of the loan asset and associated loan
+commitment liability are discussed in the significant judgements and estimates section
+above. The impact of the following assumptions are discussed below.
+Assumption Degree of uncertainty
+Sensitivity of output to
+change in input
+EU Sanction End Date High High
+Market Risk – Rate of Return Medium High
+Reparation Payments High High
+EU Sanction End Dates
+The total undiscounted value outstanding on the loans advanced and associated
+accrued interest to date, currently due to HM Treasury at year end was £756m.
+The undiscounted value of cash still to be advanced at year end for the loan
+commitment is £1,505m.
+The fair value of the loan asset and loan commitment liability are considered from a
+market participants perspective and are produced using a risk-weighted probability
+method applied to expected cashflows. Probabilities have been assigned to:

@@ -1,0 +1,72 @@
+HM Treasury Annual Report & Accounts 2024–25 200
+In £m At 31 March 2025 At 31 March 2024
+Short-term deposits 305 226
+Cash at bank and in hand 42 46
+Other debtors 36 91
+Total assets bearing credit risk 6,583 6,573
+In £m At 31 March 2025 At 31 March 2024
+AAA 940 14% 1,152 18%
+AA 1,314 20% 2,356 36%
+A 2,079 32% 1,485 23%
+BBB 941 14% 722 11%
+BB 162 2% 145 2%
+B 305 5% 272 4%
+CCC and below 58 1% 24 0%
+Not rated 784 12% 417 6%
+Total assets bearing credit risk 6,583 100% 6,573 100%
+At the reporting date, excluding UK government gilts and US Government Securities,
+the maximum credit risk exposure to a single counterparty amounted to 1.38%
+(2023‑24: 2.0%) of the net asset value of Pool Re’s investments.
+Liquidity risk – Pool Re
+Pool Re’s overall financial risk management objective is to invest the assets against
+the contingency that they may be required in the short term to deal with a claim or
+series of claims, but with recognition that they may not be called upon for long periods.
+In respect of short-term liquidity, the benchmark investment portfolio provides for
+33% of the Pool Re’s total investment assets to be self-liquidating within 18 months,
+comprising bonds with maturities of less than 18 months. At 31 March 2025, 20% (2023-
+24: 28%) of the Company’s investment assets were held in bonds with maturities of less
+than 18 months. The contractual maturity profile of the fair value of these securities is
+as follows:
+In £m
+Within
+1 year
+1 to 2
+years
+2 to 5
+years
+Over 5
+years
+At
+31 March
+2025
+At
+31 March
+2024
+Debt and fixed
+income holdings
+654 819 3,108 831 5,412 5,545
+Short-term deposits 304 – – – 304 226
+Cash at bank and in hand 41 – – – 41 47
+Total 999 819 3,108 831 5,757 5,818
+Pool Re has financial liabilities in respect of creditors, foreign exchange derivatives,
+equity derivatives, bond futures, interest rate derivatives and credit default swaps.
+The table below is a maturity analysis of Pool Re’s financial liabilities. Cash flows in
+respect of derivative liabilities are shown on an undiscounted basis.
+In £m
+Within
+1 year
+1 to 2
+years
+2 to 5
+years
+Over 5
+years
+At
+31 March
+2025
+At
+31 March
+2024
+Derivatives 21 – – – 21 25
+Claims outstanding – – – – – –
+Deferred tax – 40 24 – 64 60

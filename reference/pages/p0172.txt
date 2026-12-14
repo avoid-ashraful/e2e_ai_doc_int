@@ -1,0 +1,56 @@
+                                                                         Financial Statements
+
+
+Market Risk – Currency Risk
+Valuations of Asian Infrastructure Investment Bank (AIIB) and European Bank for
+Reconstruction and Development (EBRD) are denominated in foreign currency (USD &
+EUR respectively) so are subject to currency risk. However, no asset sales, which would
+lead to the realisation of the fair value, or dividends are anticipated. HM Treasury also
+hold commitments which could lead to further investment in the EBRD and AIIB –
+disclosed in Note 22 Commitments and Remote Contingent Liabilities on page 120 –to
+which currency risk would apply.
+
+
+12. Loans and investment securities
+ Significant judgements and estimates
+ HM Treasury has entered an agreement to provide £2.258bn to Ukraine under
+ the Extraordinary Revenue Acceleration (ERA) initiative. The agreement has been
+ accepted into the European Union’s Ukraine Loan Cooperation Mechanism (ULCM).
+ As of 31st March 2025, £753m of cash had been advanced to Ukraine under this
+ agreement. At 31st March 2025, a further £1,505m is due to be drawn in equal
+ payments in April 2025 and April 2026, subject to qualifying conditions being met.
+ This criteria was met in April 2025 – see Note 28 – Events after the reporting period.
+ To the extent that such funds are generated, HM Treasury is entitled to receive a
+ share of profits generated from the reinvestment of cash arising from Russian
+ Sovereign assets held by Central Security Depositories in the EU (primarily Euroclear),
+ and any reparation payments received by Ukraine. The extent to which the loan
+ advanced in year, and future loans, are repaid to HM Treasury will be dependent on:
+
+ • The  performance of assets in which cash from Russian Sovereign assets
+   are invested;
+
+ • The  duration of the legislation allowing cash from Russian Sovereign assets to be
+   invested; and
+
+ • The  outcome of the war, including its timing and the terms and conditions agreed
+   regarding Russian Sovereign assets and the level of reparation payments.
+ HM Treasury has made the judgement that the cashflow entitlements are not solely
+ payments of principal and interest, and so the loan shall be held at fair value through
+ profit and loss, consistent with IFRS definitions. The terms of the loans are
+ considered to be below market rate, and so the fair value of future loan
+ commitments require recognition in the Statement of Financial Position (SoFP).
+ HM Treasury is required to determine the fair value for the loan and future loan
+ commitments at initial recognition and as at the reporting date. A fair value is
+ determined by applying assumptions that would be adopted by market participants
+ to determine a set of future income receipts, which are then discounted using
+ discount rates set out in the FReM. Assumptions regarding whether future loans
+ will be drawn is also required for loan commitments.
+ The events which will impact risk-adjusted expected future cashflows and loan
+ draw down are highly uncertain and have a significant risk of resulting in a material
+ adjustment to the carrying amounts of any loan asset or loan commitment liability
+ within the next financial year.
+
+
+
+
+                                                      HM Treasury Annual Report & Accounts 2024–25   171

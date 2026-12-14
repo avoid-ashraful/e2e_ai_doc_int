@@ -1,0 +1,45 @@
+Accountability Report
+HM Treasury Annual Report & Accounts 2024–25 123
+Reconciliation of contingent liabilities included in the
+Supply Estimate to the accounts
+Quantifiable Contingent Liabilities
+Description of CLs
+£m
+Supply
+Estimate
+(up to)
+Amount
+disclosed in
+ARA
+Variance
+(Estimate
+– Amount
+disclosed in
+ARA)
+EU Withdrawal Agreement – Article 150
+EIB callable capital
+31,600 31,075 525
+EU Withdrawal Agreement – Article 136
+Traditional own resources – 58 (58)
+EU Withdrawal Agreement – Article 147
+legal cases 15 13 2
+UKAR: Bradford & Bingley plc and NRAM Ltd
+mortgage assets sales:
+March 2015 – intermediate warranties 13,300 13,300 –
+March 2017 – fundamental warranties – 11,400 (11,400)
+September 2018 – fundamental warranties – 195 (195)
+April 2018 – corporate warranties 5,400 – 5,400
+February 2021 – fundamental warranties 4,800 – 4,800
+February 2021 – intermediate warranties 960 – 960
+February 2021 – other warranties 4,800 4,828 (28)
+February 2021 – capped indemnities 290 290 –
+February 2021 – tax covenant 290 290 –
+RFL Dormant Assets 1,188 1,223 (35)
+European Bank for Reconstruction and
+Development Callable Capital Guarantee71 1,673 1,694 (21)
+Asian Infrastructure Investment Bank
+Callable Capital Guarantee71 1,952 1,895 57
+Service Provider Indemnities 3 3 –
+Decommissioning Relief Deeds – 67 (67)
+71 Supply Estimate only quantifies the EBRD and AIIB contingent liabilities at local currency. These have been translated
+to GBP at 31 March rates.

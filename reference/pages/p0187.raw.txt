@@ -1,0 +1,71 @@
+HM Treasury Annual Report & Accounts 2024–25 186
+Inherently the pensions liability has a long-term cashflow profile as the liability is
+underpinned by the EU’s cash requirements for EU staff pensions. We currently estimate
+that payments will last until 2064, with the vast majority being paid later than 5 years
+from the reporting date. The payment obligations will rise gradually year on year over
+the short and medium term as more scheme members retire but then begin to fall
+gradually over the remaining decades as they are linked to payments made to
+final beneficiaries.
+The sensitivity of the total value of EU related provisions to key assumptions impacting
+all Articles for which there is an associated provision, are outlined on page 191.
+Specific to Article 142 obligation are the assumption relating to life expectancy, salary
+changes and retirement age as set out above. The impact on the valuation of provisions
+from these assumptions are:
+Assumption Change
+Degree of
+Uncertainty
+Sensitivity
+of output to
+change in input
+Financial
+impact
+Salary changes – the
+assumption about salary
+changes used when
+calculating the provision
+in respect of the Pension
+Scheme for European Officials
+Expected
+“salary
+increases”
+higher by 0.1
+percentage
+point
+Moderate Moderate
+An increase
+of £109m
+Retirement age – the
+assumption about the
+retirement age used when
+calculating the provision
+in respect of the Pension
+Scheme for European Officials
+1 year lower Low Low
+A decrease
+of £67m
+Life expectancy – the
+assumption about life
+expectancy used when
+calculating the provision
+in respect of the Pension
+Scheme for European Officials
+1 year higher Low High
+An increase
+of £205m
+An increase in assumed salary increases results in individuals receiving larger pensions
+at the point of retirement for final salary schemes. The main component of the salary
+increase assumption is inflation, with a long-term rate of 2% used.
+A decrease in retirement age results in individuals receiving pensions for a longer
+period, which in isolation would result in an increase to the liability. However, retiring
+earlier reduces the amount of accrual at the special rates available to those who remain
+working after pensionable age. This increases the reductions applied to the pensions of
+those who retire before pensionable age.
+Overall, the effect of retiring earlier is to reduce the liability. The retirement age
+assumptions used are those used in the EU 2024 accounts (the earlier of the
+protected Normal Retirement Age (NRA) and the age at which they can retire
+with maximum pension).
+An increase in life expectancy results in individuals receiving pensions for a longer
+period, resulting in an increase to the liability. The life expectancies are based on
+Eurostat assessments of the scheme, adjusted for mortality improvements. The life
+expectancies at the age of 65 in 2025 and 2040 are 23 and 24 years respectively for
+men, and 25 and 27 years respectively for women.

@@ -1,0 +1,52 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 151
+Consolidated Statement of Financial Position (SoFP) as at 31 March 2025
+Group
+In £m
+As stated
+under IFRS 4 Adjustments
+As restated
+under IFRS 17
+Trade and other receivables 53 (53) –
+Reinsurance asset 47 (47) –
+Total assets 100 (100) –
+Unearned reinsurance premiums (119) 119 –
+Trade and other payables (53) 53 –
+Insurance contract liabilities – (66) (66)
+Reinsurance contract liabilities – (6) (6)
+The CFERs payable to Consolidated Fund (209) (60) (269)
+Total current liabilities (381) 40 (341)
+The CFERs payable to Consolidated Fund (288) 49 (239)
+Total non-current liabilities (288) 49 (239)
+General Fund – 11 11
+Total taxpayers’ equity – 11 11
+Trade and other receivables related to the accrued premium income (£53m) are
+reclassified as insurance contract liabilities.
+Reinsurance assets (£47m), which is the unearned premium reserve for commercial
+insurance agreements are reclassified as reinsurance contract liabilities.
+Unearned reinsurance premiums (£119m) are reclassified as insurance contract liabilities.
+Trade and other payables related to reinsurance creditors (£53m) are reclassified as
+reinsurance contract liabilities.
+IFRS 17 requires insurance contract assets and liabilities to be measured on a
+discounted basis, reflecting the time value of money. The application of this requirement
+has resulted in a time value adjustment of £49 million to the payable to the
+consolidated fund.
+The general fund has increased by £11m to reflect the increase in CFERs payable to the
+Consolidated Fund in respect of money earned by HM Treasury through the
+Retrocession Agreement (See core below). This passes through reserves, and at group
+level does not offset against eliminating intra-group revenue from the Retrocession
+Agreement.
+Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025
+Core
+In £m
+As stated
+under IFRS 4 Adjustments
+As restated
+under IFRS 17
+Fees and charges (218) 218 0
+Insurance revenue – (310) (310)
+Total operating income (218) (92) (310)
+Finance income (43) 32 (11)
+Net comprehensive expenditure for the year (261) (60) (321)
+£218m previously presented as other operating income (Fees and charges) are now
+classified as Insurance revenue.

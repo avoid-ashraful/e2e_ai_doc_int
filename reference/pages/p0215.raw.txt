@@ -1,0 +1,59 @@
+HM Treasury Annual Report & Accounts 2024–25 214
+25. Auditor’s remuneration
+Remuneration for the audit of the HM Treasury Group accounts was a notional cost of
+£1,110k (2023-24: £1,010k). In addition, £1,967k (2023-24: £1,581k) was charged by the NAO
+for other audit services, of which £249k (2023-24: £240k) was notional. £113k (2023-24:
+£30k) was paid to the NAO in respect of non-audit services.
+26. Adjustments for non-cash transactions
+In £m
+2024-25 2023-24
+Core
+Department &
+Agencies
+Departmental
+Group
+Core
+Department &
+Agencies
+Departmental
+Group
+Adjustments for
+non-cash transactions
+ERA commitment 1,278 1,278
+Net provisions provided
+in year
+652 833 (820) (651)
+(Impairments)/
+impairment reversals
+of non-financial assets
+– – 22 22
+Depreciation
+and amortisation
+8 14 8 15
+Non-voted – Banking and
+gilts registration services
+2 2 2 2
+Other non-cash adjustments 1 20 2 15
+Total 1,941 2,147 (786) (597)
+27. Prior period restatements
+As per our accounting policies the adjusted net asset value method has been used as a
+proxy for fair value in the valuation of HM Treasury’s unlisted equity investments, which
+includes the Bank of England. This is because the underlying assets of each entity are
+held at fair value with reference to either the market value or, when this is not available,
+discounted cashflows. The prior year comparative as of 31 March 2024 for the valuation
+of HM Treasury’s investment in the Bank of England has been restated. The valuation
+methodology in prior years used an amortised cost valuation for the Bank’s holdings
+of British Government securities listed on UK exchange. This is used as an input into
+the adjusted net asset value, reflecting the Bank’s expected cash flows from holding
+the assets until maturity.
+In 2024-25, HM Treasury determined that UK-adopted international accounting
+standards required this input to the adjusted net asset value to use a market-based
+fair value amount (disclosed separately in the Bank’s financial statements), instead of
+the amortised cost-based carrying value on the Bank’s statement of financial position.
+This is required to bring the underlying fair values into the valuation in accordance with
+the measurement objective.
+The effect of this adjustment is disclosed below:
+As at 31 March 2024 Previously reported Adjustment Restated
+Equity investments 16,274 (2,162) 14,112
+Fair value reserve (3,728) 2,162 (5,890)
+* Same impact on core department.

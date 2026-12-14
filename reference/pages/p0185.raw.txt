@@ -1,0 +1,55 @@
+HM Treasury Annual Report & Accounts 2024–25 184
+and modelling based on these assumptions would result in an assumed annual rate
+of 16.2%. However, the levels of decommitments estimated are an area of forecast
+uncertainty, with limited data available for analysis. HM Treasury considers the
+historical decommitment rate-based approach to be the best available, as it
+overcomes issues in uncertainty in forecast methodology and further judgements,
+such as distribution of decommitments over future years. To provide further clarity
+for illustrative purposes, the outstanding value of Gross UK-specific RAL
+commitments at the end of 2024 is estimated at £3,019mn, of which HM Treasury
+estimates £241m will be decommitted. As mentioned above, the UK does not pay
+the ‘Gross RAL’ value to the EU as the amount paid is relative to the value of RAL
+less decommitments in arrears, based on the EU’s actual spend. Further analysis
+on the sensitivity around decommitments is provided below.
+The RAL liability represented most of the provisioned settlement.
+Current forecasting estimates that the liability represented by the provision in
+the accounts will be fulfilled within eight years of the first payment. The payment
+obligations with the greatest amounts crystallised in the earliest years, with payments
+reducing sharply as time passes, with a provision of £2.4bn remaining at 31 March 2025
+(2023-24: £3.7bn).
+The sensitivity of the total EU related provision value to key assumptions which are
+relevant to all Articles are outlined on page 191.
+Specific to RAL is the assumption relating to decommitments as set out above.
+The impact on the valuation of provisions from this assumption is:
+Assumption Change
+Degree of
+Uncertainty
+Sensitivity of
+output to
+change in input
+Financial
+impact
+Decommitments – the
+proportion of EU Budgetary
+commitments in the RAL
+that are not implemented
+A decrease of
+5 percentage
+points
+High Moderate
+An increase
+of £84m
+The UK’s liability will be reduced by a number of items. For instance; the amount of net
+financial corrections; the proceeds of any Member State Making Available Resources
+infringements; and Traditional Own Resources adjustments. The fair value of the asset
+arising is estimated to be £123m (2023-24: £127m).
+£379m (2023-24: £1.1bn) is payable from the UK to the EU. This represents the amounts
+payable from formal notification of the amounts due at 31 March and transferred from
+the provision for this article.
+Article 141 – “Fines decided upon before or on 31 December 2020” known
+as ‘Fines’
+The UK is entitled to a share of EU fine income that relates to activity up to, and in
+exceptional cases after, 31 December 2020. This includes circumstances where collection
+of the fine income arises post UK exit. The fair value of the fine income asset is
+estimated to be £407m (2023-24: £44m). The increase is mainly driven by a large
+competition penalty becoming definitive during the year.

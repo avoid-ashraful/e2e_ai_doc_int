@@ -1,0 +1,50 @@
+       Accounting Policy: Financial Instruments: financial liabilities
+       Initial recognition, measurement and classification
+       Financial liabilities are initially recognised, at fair value, on the date on which
+       HM Treasury becomes party to the contractual provisions of the instrument.
+       Financial liabilities are classified on initial recognition as either at FVTPL, or financial
+       liabilities measured at amortised cost:
+                             Financial liabilities at FVTPL are liabilities that are:
+                             – derivatives, which are always required to be measured on this basis
+        Financial            – those held for trading because the investment strategy involves
+        liabilities at         managing and evaluating performance on a fair value basis
+        FVTPL                – those designated as at FVTPL because it would reduce a measurement
+                               inconsistency from measuring related assets and liabilities on different
+                               bases, including loan commitments related to the ERA loan.
+        Financial            Financial liabilities measured at amortised cost include non-derivative
+        liabilities          financial liabilities with fixed or determinable payments intended to
+        measured at          be held to maturity, trade and other payables, borrowings and
+        amortised cost       bank overdrafts
+
+       Loan commitment recognition
+       Where commitments are made to provide loans at below market rates, the fair value
+       of the commitment is recognised on the Statement of Financial Position when the
+       agreement is entered into. These fair values are disclosed in Note 12.2 – Below
+       market rate commitments. These commitments can be subsequently measured at
+       the higher of expected credit loss and the amounts initially recognised less, where
+       appropriate, the cumulative amount of income recognised in accordance with the
+       principles of IFRS 15, or designated as Fair Value Through Profit and Loss (FVTPL).
+       Under IFRS 9 Financial Instruments an impairment provision for expected credit
+       losses is required to be held against all other undrawn loan commitments. The
+       impairment provision for each loan considers the expected drawdown on the loan
+       commitment. The impairment provision is reflected in the statement of financial
+       position as a liability and included in Note 9 – Trade and Other Payables.
+       Loan commitments are also reported in Note 22 – Commitments. The value of the
+       cash promised to be available for draw down when called (i.e. without adjustment
+       for any on-balance sheet amounts) is disclosed within this note.
+       Subsequent Measurement
+       Non-derivative financial liabilities are subsequently measured at amortised cost
+       using the effective interest rate (EIR) method or at FVTPL.
+       Derivatives are measured initially at fair value and subsequently re-measured to
+       reflect changes in fair value. Fair values are obtained from quoted market bid prices
+       in active markets and, where these are not available, from other valuation techniques
+       including discounted cash flow models. See also Note 18 – Group financial
+       instruments – fair value.
+       Derecognition
+       Financial liabilities are derecognised if the HM Treasury Group’s obligations specified
+       in the contract expire, are discharged or cancelled.
+
+
+
+
+176   HM Treasury Annual Report & Accounts 2024–25

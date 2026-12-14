@@ -1,0 +1,67 @@
+HM Treasury Annual Report & Accounts 2024–25 144
+Consolidated Statement of Changes in Taxpayers’ Equity74
+(SoCTE) for the period ended 31 March 2025
+Group
+In £m Note
+General
+Fund
+Fair Value
+Reserve
+(Restated)
+Revaluation
+Reserve
+Total
+Reserves
+(Restated)75
+Balance at 1 April 2023 (161,039) (10,168) 2 (171,205)
+Net income/(expenditure) after tax (38,445) – – (38,445)
+Change in CFERs76
+payable to the
+Consolidated Fund
+31 – – 31
+CFERs paid to the Consolidated Fund SOPS 4.1 (245) – – (245)
+Supply payable adjustment 9 (2,545) – – (2,545)
+Net parliamentary
+funding – drawn down
+50,350 – – 50,350
+Net parliamentary funding – deemed 1,396 – – 1,396
+Consolidated Fund standing services 4 – – 4
+Actuarial gains and losses
+on pension schemes
+(69) – – (69)
+Dividends paid77
+(33) – – (33)
+Other movements 10 – – 10
+Revaluation gains/(losses) 80 – 80
+Transfers (4,198) 4,198 – –
+Balance at 31 March 2024 (154,783) (5,890) 2 (160,671)
+Net income/(expenditure) after tax (36,533) – – (36,533)
+Change in CFERs payable to the
+Consolidated Fund
+9 (93) – – (93)
+CFERs paid to the Consolidated Fund SOPS 4.1 (172) – – (172)
+Supply payable adjustment 9 (6,129) – – (6,129)
+Net parliamentary
+funding – drawn down
+34,434 – – 34,434
+Net parliamentary funding – deemed 2,545 – – 2,545
+Consolidated Fund standing services 5 – – 5
+Actuarial gains and losses
+on pension schemes
+7 – – 7
+Dividends paid (97) – – (97)
+Other movements (6) – – (6)
+Revaluation gains/(losses) 3,240 – 3,240
+Transfers (4,041) 4,041 – –
+Balance at 31 March 2025 (164,863) 1,391 2 (163,470)
+The notes on pages 147 to 215 and Annex C form part of these accounts.
+74  This statement shows the movement in the year on the different reserves held by HM Treasury Group, analysed into
+‘general fund reserves’ (i.e. those reserves that reflect a contribution from the Consolidated Fund). The Fair Value
+Reserve reflects the change in financial instrument asset values that have not been recognised as income or
+expenditure. The Revaluation Reserve reflects the change in other asset values that have not been recognised as
+income or expenditure. The General Fund represents the total assets less liabilities of a department, to the extent
+that the total is not represented by other reserves and financing items.
+75  Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See
+also Note 27 – Prior period restatements.
+76 Consolidated Fund Extra Receipts (CFERs).
+77 Dividend paid by Pool Re to its members.

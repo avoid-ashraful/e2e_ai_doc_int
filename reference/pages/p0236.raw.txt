@@ -1,0 +1,34 @@
+Annexes
+HM Treasury Annual Report & Accounts 2024–25 235
+Assumptions and sensitivity analysis
+Summary actuarial assumptions (expressed as weighted averages)
+2024-25 2023-24
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM
+To determine benefit obligations:
+Discount rate 5.75% 5.75% 4.80% 4.80%
+Inflations (RPI) 3.25% 3.25% 3.30% 3.30%
+Difference between CPI and RPI
+(see below)
+1.00%/0.00% 1.00%/0.00% 1.00%/0.00% 1.00%/0.00%
+Deferred revaluation 2.50% 3.25% 2.55% 3.35%
+Pension increases in payment:
+Fixed 3% pa 3.00% 3.00% 3.00% 3.00%
+RPI min 3% max 5% pa 3.65% 3.65% 3.65% 3.65%
+RPI min 0% max 5% pa 3.15% 3.15% 3.20% 3.20%
+CPI min 0% max 3% pa 2.35% 2.35% 2.35% 2.35%
+In November 2020, HM Treasury and the UK Statistics Authority (UKSA) released their
+joint response to a consultation on changing the methodology used to calculate the
+Retail Price Index (RPI). As part of this, the UKSA confirmed that they plan from 2030
+to align the calculation of RPI closely to CPIH, a variant of CPI which includes owner
+occupiers’ housing costs. The Directors have decided that, for the purposes of
+calculating the Company’s defined benefit obligations as at 31 March 2025 and
+31 March 2024, they will continue to assume that RPI will be 1% higher than CPI until
+2030 but that thereafter CPI and RPI will be equal.
+The expected return on the assets is set as the prior year end discount rate.

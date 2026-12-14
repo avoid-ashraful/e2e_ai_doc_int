@@ -1,0 +1,52 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 185
+A contingent asset is disclosed in relation to the fine income where the likelihood of
+cash inflow is dependent on the EU successfully winning the case and this likelihood is
+assessed to be probable. Previous contingent assets under this article that are no longer
+the subject of ongoing litigation and are therefore no longer contingent appear in the
+fine income asset.
+The estimated value of the contingent asset is based on fines issued by the EU, but not
+yet definitive and adjusted for fines expected to be issued relating to past performance.
+HM Treasury’s current best estimate of the contingent asset related to fine income is
+£832m (2023-24: £1.3bn). The timing and amount of the contingent asset is sensitive to
+the final judgments on a small number of very large competition fines. The largest two
+cases make up 67% of the contingent asset.
+Article 142 – “Union liabilities at the end of 2020” known as
+‘Pension Liabilities’
+The UK will pay a share of the EU’s payments for the employment and other related
+benefits accrued by EU employees up to the end of 2020. Specifically, these benefits
+are materially comprised of pensions schemes and the Joint Sickness Insurance
+Scheme (JSIS).
+Significant judgements and estimates
+The remaining UK obligation in respect of EU pensions is estimated based on full
+membership and salary data supplied by the EU to the UK as at 31 December 2022.
+Projected forward to the assumed date of scheme members’ exit, applying the UK
+post 2020 financing share to the remaining end 2020 EU pension obligations, and
+discounted. Specifically, these benefits are materially comprised of pensions
+schemes for EU high-level public officials.
+The obligation in respect of JSIS is an estimate based on the UK’s post 2020
+financing share of the employer contributions to JSIS made on payment of the
+pension, to the extent the pension was accrued prior to 31 December 2020.
+This obligation therefore follows the same profile as estimated for the EU pensions.
+The contribution rate applied to the pre-tax pension payments as at 31 March 2025
+was 3.4% as set out by legislation.
+The Withdrawal Agreement provides the UK with an option of early settlement on
+a different valuation basis. Management has valued the provision using the default
+calculation basis set out at the beginning of paragraph 6 of Article 142 of the
+Withdrawal Agreement. This assumes that HM Treasury will not invoke the early
+settlement option, as this is considered to be management’s current best estimate
+of how this obligation will be settled.
+The accounting valuations for the pension related liabilities are sensitive to actuarial
+assumptions (e.g. life expectancy, inflation, retirement age) for defined benefit
+pension obligations. Life expectancy is drawn from the most recent Eurostat
+mortality expectations for scheme members in 2023, adjusted for Office for National
+Statistics (ONS) changes to mortality data since then. The inflation assumption is
+based on central government rates set by HM Treasury and promulgated in Public
+Expenditure System papers. The retirement age assumption is drawn from the EU’s
+2024 assessment of the Pension Scheme for EU Officials (PSEO) population
+retirement ages.
+Expenditure to settle in-year benefits is incurred by the EU and accordingly by all
+Member States as part of budget contributions. As the UK left the EU, the Withdrawal
+Agreement in effect created a liability for the UK. HM Treasury is required to make
+provisions for the future cash outflow. The provision value at 31st March 2025 was
+£7.0bn (2023-24: £6.7bn).

@@ -1,0 +1,58 @@
+      Group shareholdings
+      In accordance with the FReM, additional details of significant shareholdings are
+      shown below:
+
+                                                     2024-25                            2023-24
+                                                              Entity’s                          Entity’s
+                                                 Total net  reported               Total net  reported
+      In £m                              Stake %   assets profit/(loss)    Stake %   assets profit/(loss)
+      Bank of England                         100     5,604         105           100    5,408        33
+
+      The reported profit/(loss) and net assets is disclosed for the Bank of England’s reporting
+      period to the end of February.
+
+      Financial risks from equity investments
+      Departmental Group
+      Group portfolio investments primarily relate to:
+
+      • Pool Re’s equity portfolio of public traded shares, plus mutual funds and
+        venture capital.
+
+      • National Wealth Fund’s portfolio of investments in limited life funds, direct equity
+        investments and convertible debt instruments.
+
+      Each of these entities invest in a variety of financial assets. Financial risk is managed at
+      a portfolio level giving consideration to financial assets and liabilities held as outlined in
+      Note 17 – Financial and Insurance Risk and Note 18 – Group financial instruments –
+      fair value.
+
+      Financial risks held by HM Treasury core department which impact the group risk
+      position are discussed below.
+
+      Core Department and Agencies
+      Market Risk – Price Risk
+      Price risk relates to potential decline in the value of HM Treasury’s shareholding in listed
+      entities, which consists only of shares in the NatWest Group.
+
+      The fair value of the UK listed shares fluctuate due to changes in market prices.
+      Market prices for a particular share may fluctuate due to factors specific to the
+      individual share or its issuer, or wider factors affecting all shares traded in the market.
+
+      For demonstration purposes, we consider a 10% and a 25% increase/decrease in the
+      market price of the NatWest Group share investment as reasonably possible changes
+      due to market risk. The below analysis shows the impact on reserves of these
+      movements. There is no impact on net operating income arising from a change
+      in market prices.
+
+                                                          Reserves
+      In £m                                            2024-25     2023-24
+      Increase +10%                                           132          679
+      Increase +25%                                           329         1,697
+      Decrease -10%                                       (132)           (679)
+      Decrease -25%                                       (329)       (1,697)
+      Investment in NatWest Group                         1,316           6.788
+
+
+
+
+170   HM Treasury Annual Report & Accounts 2024–25

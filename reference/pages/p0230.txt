@@ -1,0 +1,56 @@
+                                                                                                 Annexes
+
+
+Resources and Waste: usage emissions and costs103
+                                                              2017-18      2021-22      2022-23 2023-24 2024-25
+          Waste recycled (excl. ICT waste)     104
+                                                                    77            18           36           30           29
+          Waste composted/ anaerobic digestion                        9            2            2            6             8
+          Waste incinerated with energy recovery                    59             11          26           23           27
+
+ Tonnes
+          Total waste arising                                      145            31          64            59           64
+          Food waste re-used                                                                    0            0             0
+          Food Waste composted/
+                                                                                                4            0             0
+          anaerobic digestion
+          Total food waste arising                                                              4            0            0
+
+
+Paper use
+                                                              2017-18     2021-22       2022-23 2023-24 2024-25
+  A4
+ ream          Paper used                                       12,916        1,053       2,408          2,107         545
+ equiv.
+
+
+Water
+                                                              2017-18     2021-22       2022-23 2023-24 2024-25
+          Water consumption                                     11,603       3,997         2,529        2,272        2,850
+ m3
+          Water consumption per FTE                                  9             2             1            1            1
+
+
+ £’000    Water expenditure                                         33            18            7            7            11
+
+
+Notes
+1. Scope 1: direct emissions from consumption of Gas
+2. Scope 2: indirect emissions from consumption of purchased Electricity and Whitehall District Heating System (WDHS)
+3. Scope 3: other indirect emissions occurring due to HMT operations, but not directly owned or controlled by HMT
+    i.e. electricity
+4. Scope 3: official business domestic only. International business travel is not reported within Greening
+    Government Commitments
+5. Scope 3: official business travel. HM Treasury recognises and reports international business travel due to its materiality
+
+
+
+
+103 The tables reflect the department’s Greening Government Commitments return which does not request ICT
+related waste. Waste cost and other data has been requested from the Government Property Agency, currently it is
+not separately identifiable from the overall building costs paid to GPA. The Department continues to provide feedback
+to the GPA to facilitate improved detailed reporting in future years.
+104 ICT waste recycled, reused or recovered externally was 6.6 tonnes (2024-25: 5.28 tonnes).
+
+
+                                                                          HM Treasury Annual Report & Accounts 2024–25          229

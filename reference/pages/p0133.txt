@@ -1,0 +1,70 @@
+      Key audit matter 5 – NWF – Loan Investments
+      Description of risk
+      The new National Wealth Fund (NWF) was set up to invest in the new industries of the
+      future, building on the activities of its predecessor the UK Infrastructure Bank (UKIB).
+      Over the longer-term, NWF is expected to make new investments through different
+      means such as direct lending, financial guarantees, direct equity, blended finance and fund
+      investment. The increases in new loan investments of £899m, as presented in note 12 – Loans
+      and investment securities, and equity investments in 2024-25 are significant to the HM Treasury
+      group accounts. The audit of NWF’s financial statements will be completed after the summer
+      parliamentary recess.
+      NWF’s loan investments classified at amortised cost, presented in note 12, total £1,451 million
+      at 31 March 2025. As presented in note 22 – commitments, NWF has a £905 million contractual
+      commitment to issue loans after 31 March 2025. For financial assets held at amortised cost and
+      undrawn loan commitments, IFRS requires HM Treasury and its Group to recognise credit losses
+      expected over the lifetime of loans, if credit risk has increased significantly since the loan
+      contracts were agreed, or within the next 12 months after year-end if credit risk has not
+      increased significantly.
+      As set out in note 17.3 – Financial risk: management objectives, policies and sensitivity analysis
+      (Group), Expected Credit Losses (ECLs) on NWF’s loans held at amortised cost were £57 million
+      at 31 March 2025 (£25 million 2023-24).
+      There is an inherent risk of material misstatement in reliably determining if there has been
+      a significant increase in credit risk, or an actual impairment, of the loans and, therefore, the
+      completeness of the ECL. NWF has used external expertise to develop a bespoke model to
+      estimate ECLs. The ECL calculation requires the use of forward-looking information (such as
+      borrowers credit rating outlook) and assumptions (such as macroeconomic variables, including
+      interest rates) and significant judgement is exercised by management to develop these and to
+      select the best sources of data.
+      HM Treasury is also required to disclose the fair value of loan investments where this is
+      materially different to amortised cost. The fair value of HM Treasury group’s loans and
+      investments is disclosed as £1,865 million in note 18 and most of this value relates to NWF’s
+      loan investments. The fair value of NWF’s loan investments is based on NWF’s assessment of
+      current market interest rates, which requires specialist expertise to interpret, and judgements
+      must be made by NWF to select the best sources of data.
+      I have recognised a key audit matter and a significant risk of material misstatement in respect
+      of the audit of the Departmental Group, over the measurement of expected credit losses on,
+      and fair value of, NWF’s loan investments.
+                      My response to the material risk of misstatement included:
+
+                      •   Evaluating the design and implementation of NWF’s controls over
+                          estimating ECLs;
+
+                      •   Evaluating the design and implementation of NWF’s controls over the fair
+                          valuation of loan investments held at amortised cost;
+
+                      •   Reviewing whether there has been significant increases in credit risk, including
+                          attending NWF’s year-end Credit Committee where the significant increase in
+                          credit risk assessment is considered by NWF and approved;
+
+      How the         •   Evaluating the relevance and reliability of data used in ECL estimates, as well
+                          as the reasonableness of assumptions and appropriateness of the credit risk
+      scope of            rating methodology;
+      my audit
+      responded
+      to the risk
+                      •   Engaging with my own corporate finance experts to assist my review over the
+                          reasonableness of key assumptions, including market interest rates, used by
+                          management in calculating the fair value;
+
+                      •   Performing procedures to obtain assurance over the accuracy of calculations
+                          completed to determine the ECL on, and fair value of the loan investments; and
+
+                      •   Confirming that the related disclosures have been prepared accurately based
+                          on the underlying records and are complete.
+                      Key observations
+                      I have obtained sufficient assurance over this risk through my substantive testing.
+                      I did not identify significant misstatements in the calculation of ECLs or fair value
+                      as a result of the work I have performed.
+
+
+132   HM Treasury Annual Report & Accounts 2024–25

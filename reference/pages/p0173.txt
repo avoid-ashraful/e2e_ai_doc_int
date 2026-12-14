@@ -1,0 +1,35 @@
+       For the purposes of valuation, HM Treasury has adopted a set of assumptions
+       that a hypothetical market participant might reasonably make in the current
+       circumstances. These assumptions do not represent the position of the UK
+       Government on the renewal of EU sanctions or anticipated outcomes regarding
+       the war or related sanctions. Rather, they reflect HM Treasury’s assessment that the
+       level of uncertainty beyond the short term is so significant that a market participant
+       would be unlikely to ascribe value to longer-term cashflows. In determining the
+       assumed timing for the resolution of the war and associated sanctions, HM Treasury
+       has relied on publicly available assessments, for example that produced by IMF,
+       which presents a ‘base case scenario’ assuming resolution of the conflict by the
+       end of 2025.
+       No ‘market’ currently exists for such assets; one would only arise if the UK or other
+       participants in the ULCM began to trade these or similar loans. Therefore, it is
+       assumed that a theoretical market participant would apply an income approach to
+       fair value measurement. The market approach is not applicable due to the absence
+       of comparable market data, and the cost approach is not appropriate given the
+       nature of the asset as a non-recourse loan. Other government debt instruments,
+       such as gilts and bonds, are not comparable due to their different terms and direct
+       recourse to the issuing government.
+       Sensitivity analysis relating to these assumptions can be found in the Financial Risks
+       from Loans and Investment Securities section below.
+       The above assumptions lead to a fair value for the advanced loan that is significantly
+       lower than the transaction price (cash advanced). HM Treasury consider this
+       difference to be a government grant and in line with the FReM interpretation
+       is recognised in the Statement of Comprehensive Net Expenditure (SoCNE)
+       immediately. This can be seen in Note 6. Operating Costs.
+       The fair value upon entering the commitment to advance future loans is reflected
+       in the SoFP as a liability at year end and associated expense is reflected in Note 6:
+       Operating Costs. In line with the above assumptions, the liability and expense
+       represent the expected loss on the April 2025 and April 2026 commitment.
+
+
+
+
+172   HM Treasury Annual Report & Accounts 2024–25

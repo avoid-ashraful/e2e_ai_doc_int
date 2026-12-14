@@ -1,0 +1,75 @@
+      Key audit matter 1 – EU Financial Settlement
+                      My response to addressing the risk of material misstatement in this area included:
+
+                      •   assessing the reasonableness and completeness of governance processes and
+                          the design of controls in place over the models used to prepare the estimates,
+                          and the process in place to ensure appropriate balances and disclosures
+                          derived from these models are appropriately included in the financial
+                          statements. I have not relied on these controls;
+
+                      •   observing and assessing the design and implementation of controls over the
+                          completeness and accuracy of invoiced amounts, payments processes and also
+                          the ‘truing up’ mechanism for adjusting amounts when agreed by the UK and
+                          EU in accordance with the terms of the Withdrawal Agreement. I have not
+                          relied on these controls;
+
+                      •   undertaking a review of judgements on recognition to ensure these remain
+                          valid and to identify any changes required. I have also considered whether the
+                          financial reporting impact of these is appropriately presented and disclosed
+                          within the financial statements;
+
+                      •   assessing the models used in preparing the estimates, to confirm the
+                          estimates drawn from these models are reasonable, based on relevant
+                          information, and follow an appropriate measurement methodology;
+
+                      •   identifying where management have used experts and evaluating the
+                          competence, capabilities and experience of those experts. This has included
+                          confirming that the scope of their work is appropriate and sufficient for the
+                          purposes relied upon by management;
+
+                      •   engaging my own experts in modelling, corporate finance and actuarial
+                          science to support my work evaluating the methodology, logical integrity
+                          and assumptions applied in the estimates performed by management;
+      How the
+      scope of
+                      •   reviewing the quality of management’s assessment of the level
+                          of uncertainty present within these estimates and the processes
+      my audit            in place to address this uncertainty;
+      responded
+      to the risk
+                      •   considering the assurances obtained over amounts included within invoices
+                          received from the European Commission to confirm that these conform to the
+                          authorities that govern them and are appropriately supported;
+
+                      •   evaluating and challenging management’s assessment of information received
+                          after the reporting date, including additional reporting under the Withdrawal
+                          Agreement as well as information published within the European Commission’s
+                          own accounts. This included requesting and reviewing management’s
+                          comparison of the balances reported in the European Commission’s 2024
+                          accounts with their own assessment; and
+
+                      •   Assessing the accuracy and completeness of the proposed disclosures
+                          required under the Government Financial Reporting Manual and Managing
+                          Public Money to ensure that these are adequate and sufficient for readers to
+                          be able to gauge the level of estimation uncertainty within the amounts
+                          recognised and disclosed.
+                      Key observations
+                      I did not identify any significant misstatements as a result of the work I have
+                      performed over the:
+
+                      •   amounts recognised within the financial statements; and
+
+                      •   measurement of assets and liabilities within the HM Treasury and
+                          Departmental Group accounts identified in the Withdrawal Agreement.
+                      I have found that the models prepared by management use appropriate input
+                      data and apply reasonable and appropriate measurement techniques based on
+                      the data available. HM Treasury has used the discount rates mandated by the
+                      Government Financial Reporting Manual, the basis for which is explained in note
+                      15. Future cash flows are denominated in Euros and, therefore, valuations are
+                      particularly sensitive to future change in exchange rate. This is also explained
+                      in note 15.
+
+
+
+
+128   HM Treasury Annual Report & Accounts 2024–25

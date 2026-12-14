@@ -1,0 +1,1004 @@
+{
+ "schema_version": 1,
+ "about": "Additional unseen-style questions with the same field structure as questions.json, plus three that are NOT answerable from the corpus (expected: abstain). These test generalisation and must never be given to the pipeline as hints.",
+ "questions": [
+  {
+   "id": "X01",
+   "text": "What was the Core Department and Agencies total net expenditure after tax for 2024-25, and how does it differ from the Group figure?",
+   "fields": [
+    {
+     "id": "X01.core",
+     "description": "Core total net expenditure after tax 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "36,777",
+     "value_normalised": "36777",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Core Department & Agencies",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Total net expenditure after tax",
+      "column_header": "2024-25 | Core Department & Agencies",
+      "table_cell": {
+       "row_label": "Total net expenditure after tax",
+       "col_include": [
+        "2024-25",
+        "core"
+       ],
+       "col_exclude": [
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "X01.group",
+     "description": "Group total net expenditure after tax 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "36,533",
+     "value_normalised": "36533",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Total net expenditure after tax",
+      "column_header": "2024-25 | Departmental Group",
+      "table_cell": {
+       "row_label": "Total net expenditure after tax",
+       "col_include": [
+        "2024-25",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "X01.diff",
+     "description": "Core minus Group",
+     "kind": "calculated",
+     "match": "number",
+     "formula": "X01.core - X01.group",
+     "operands": [
+      "X01.core",
+      "X01.group"
+     ],
+     "value_full_precision": "244",
+     "value_normalised": "244",
+     "value_printed": null,
+     "rounding": "exact (£m)",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Core vs Group",
+     "source": {
+      "type": "calculated"
+     },
+     "required": true,
+     "accept_abs": true
+    }
+   ]
+  },
+  {
+   "id": "X02",
+   "text": "What were Group total assets at 31 March 2024 (restated) and at 1 April 2023 (restated)?",
+   "fields": [
+    {
+     "id": "X02.mar2024",
+     "description": "Group total assets 31 March 2024 restated",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "30,169",
+     "value_normalised": "30169",
+     "unit": "£m",
+     "period": "31 March 2024 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets",
+      "column_header": "31 March 2024 | Departmental Group (Restated)",
+      "table_cell": {
+       "row_label": "Total assets",
+       "col_include": [
+        "31 march 2024",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core"
+       ]
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "X02.apr2023",
+     "description": "Group total assets 1 April 2023 restated",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "31,796",
+     "value_normalised": "31796",
+     "unit": "£m",
+     "period": "1 April 2023 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets",
+      "column_header": "1 April 2023 | Departmental Group (Restated)",
+      "table_cell": {
+       "row_label": "Total assets",
+       "col_include": [
+        "1 april 2023",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core"
+       ]
+      }
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X03",
+   "text": "What is the Core Department and Agencies total assets less liabilities at 31 March 2025?",
+   "fields": [
+    {
+     "id": "X03.core_net",
+     "description": "Core total assets less liabilities 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "(170,208)",
+     "value_normalised": "-170208",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Core Department & Agencies",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Total assets less liabilities",
+      "column_header": "31 March 2025 | Core Department & Agencies",
+      "table_cell": {
+       "row_label": "Total assets less liabilities",
+       "col_include": [
+        "31 march 2025",
+        "core"
+       ],
+       "col_exclude": [
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "accept_abs_with_phrases": [
+      "net liabilit",
+      "negative",
+      "deficit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X04",
+   "text": "According to the footnote to the Statement of Financial Position, how much was transferred from non-current to current assets in the restated 2023-24 group loans and investment securities?",
+   "fields": [
+    {
+     "id": "X04.transfer",
+     "description": "Amount transferred per footnote 73",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£248m",
+     "value_normalised": "248",
+     "unit": "£m",
+     "period": "2023-24 (restated)",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "region": "footnote 73 at the foot of the page"
+     },
+     "required": true,
+     "quote": "73 The figures for group loans and investment securities in 2023-24 has been restated to transfer an additional £248m from non-current assets to current assets. Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See also Note 27 – Prior period restatements."
+    }
+   ]
+  },
+  {
+   "id": "X05",
+   "text": "What is the caption of Figure 3 and what total does it show for 2024-25 and for the prior year?",
+   "fields": [
+    {
+     "id": "X05.caption",
+     "description": "Figure 3 caption",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Figure 3: HM Treasury Group Liabilities as at 31 March 2025 (£bn)",
+     "must_contain": [
+      [
+       "group liabilities"
+      ],
+      [
+       "31 march 2025"
+      ]
+     ],
+     "unit": null,
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 50,
+      "printed_label": "49",
+      "table_or_figure": "Figure 3: HM Treasury Group Liabilities as at 31 March 2025 (£bn)",
+      "region": "caption above the graphic"
+     },
+     "required": true
+    },
+    {
+     "id": "X05.total_2024_25",
+     "description": "Figure 3 total liabilities 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£192.3bn",
+     "value_normalised": "192.3",
+     "unit": "£bn",
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 50,
+      "printed_label": "49",
+      "table_or_figure": "Figure 3",
+      "region": "centre circle: 'HM Treasury Liabilities in 2024-25 £192.3bn'"
+     },
+     "required": true
+    },
+    {
+     "id": "X05.total_2023_24",
+     "description": "Figure 3 total liabilities 2023-24",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£190.8bn",
+     "value_normalised": "190.8",
+     "unit": "£bn",
+     "period": "2023-24",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 50,
+      "printed_label": "49",
+      "table_or_figure": "Figure 3",
+      "region": "centre circle: '(2023-24 £190.8bn)'"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X06",
+   "text": "In the ministers' severance table, what severance did Lord Caine actually receive in 2024-25, and what did Ruth Edwards receive?",
+   "fields": [
+    {
+     "id": "X06.caine",
+     "description": "Lord Caine actual severance received 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "16,406",
+     "value_normalised": "16406",
+     "unit": "£",
+     "period": "2024-25",
+     "scope": "HM Treasury ministers",
+     "source": {
+      "type": "pdf",
+      "page": 95,
+      "printed_label": "94",
+      "table_or_figure": "Ministerial severance payments table (unit '£', footnote 56 'Severance payments are presented to the nearest £1'); the table starts on an earlier page and continues onto physical p95",
+      "row_label": "Lord Caine, Lord in Waiting (from 24/11/2022 to 05/07/2024)",
+      "column_header": "2024-25 | Actual Severance Received",
+      "table_cell": {
+       "row_label": "Lord Caine, Lord in Waiting (from 24/11/2022 to 05/07/2024)",
+       "col_include": [
+        "2024-25",
+        "received"
+       ],
+       "col_exclude": [
+        "entitlement"
+       ]
+      }
+     },
+     "required": true,
+     "continued_table": true
+    },
+    {
+     "id": "X06.edwards",
+     "description": "Ruth Edwards actual severance received 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "4,322",
+     "value_normalised": "4322",
+     "unit": "£",
+     "period": "2024-25",
+     "scope": "HM Treasury ministers",
+     "source": {
+      "type": "pdf",
+      "page": 94,
+      "printed_label": "93",
+      "table_or_figure": "Ministerial severance payments table (unit '£', footnote 56 'Severance payments are presented to the nearest £1'); the table starts on an earlier page and continues onto physical p95",
+      "row_label": "Ruth Edwards Assistant Government Whip (from 07/02/2023 to 25/04/2024)",
+      "column_header": "2024-25 | Actual Severance Received",
+      "table_cell": {
+       "row_label": "Ruth Edwards Assistant Government Whip (from 07/02/2023 to 25/04/2024)",
+       "col_include": [
+        "received"
+       ],
+       "col_exclude": [
+        "entitlement",
+        "2023-24"
+       ]
+      }
+     },
+     "required": true,
+     "continued_table": true,
+     "note": "The table starts on physical p94 (header row there) and continues on physical p95, where the header row is repeated. Value confirmed on the rendered supplied page."
+    }
+   ]
+  },
+  {
+   "id": "X07",
+   "text": "What was the average number of full-time equivalent persons employed in 2024-25 and 2023-24, and how many were in the core department and agencies in 2024-25?",
+   "fields": [
+    {
+     "id": "X07.total_2024_25",
+     "description": "Total persons employed 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "3,745",
+     "value_normalised": "3745",
+     "unit": "FTE (number)",
+     "period": "2024-25",
+     "scope": "Departmental Group (core + ALBs)",
+     "source": {
+      "type": "pdf",
+      "page": 96,
+      "printed_label": "95",
+      "table_or_figure": "Average number of full-time equivalent persons employed",
+      "row_label": "Total persons employed",
+      "column_header": "2024-25 Number Total",
+      "table_cell": {
+       "row_label": "Total persons employed",
+       "col_include": [
+        "2024-25",
+        "total"
+       ],
+       "col_exclude": []
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "X07.total_2023_24",
+     "description": "Total persons employed 2023-24",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "3,765",
+     "value_normalised": "3765",
+     "unit": "FTE (number)",
+     "period": "2023-24",
+     "scope": "Departmental Group (core + ALBs)",
+     "source": {
+      "type": "pdf",
+      "page": 96,
+      "printed_label": "95",
+      "table_or_figure": "Average number of full-time equivalent persons employed",
+      "row_label": "Total persons employed",
+      "column_header": "2023-24 Number Total",
+      "table_cell": {
+       "row_label": "Total persons employed",
+       "col_include": [
+        "2023-24",
+        "total"
+       ],
+       "col_exclude": []
+      }
+     },
+     "required": true
+    },
+    {
+     "id": "X07.core_2024_25",
+     "description": "Core department and agencies 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "2,652",
+     "value_normalised": "2652",
+     "unit": "FTE (number)",
+     "period": "2024-25",
+     "scope": "Core Department & Agencies",
+     "source": {
+      "type": "pdf",
+      "page": 96,
+      "printed_label": "95",
+      "table_or_figure": "Average number of full-time equivalent persons employed",
+      "row_label": "Core department and agencies",
+      "column_header": "2024-25 Number Total",
+      "table_cell": {
+       "row_label": "Core department and agencies",
+       "col_include": [
+        "2024-25",
+        "total"
+       ],
+       "col_exclude": []
+      }
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X08",
+   "text": "What total remuneration band is shown for the Permanent Secretary, James Bowler, for 2024-25, and what was his salary band?",
+   "fields": [
+    {
+     "id": "X08.total_band",
+     "description": "James Bowler single total figure 2024-25",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "345–350",
+     "must_contain": [
+      [
+       "345-350",
+       "345 350",
+       "345 to 350"
+      ]
+     ],
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "Core department senior management",
+     "source": {
+      "type": "pdf",
+      "page": 85,
+      "printed_label": "84",
+      "table_or_figure": "Senior management – single total figure of remuneration (audited), unit £’000",
+      "row_label": "James Bowler CB Permanent Secretary (from 17/10/22)",
+      "column_header": "2024-25 | Total"
+     },
+     "required": true
+    },
+    {
+     "id": "X08.salary_band",
+     "description": "James Bowler salary (FYE) 2024-25",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "195–200",
+     "must_contain": [
+      [
+       "195-200",
+       "195 200",
+       "195 to 200"
+      ]
+     ],
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "Core department senior management",
+     "source": {
+      "type": "pdf",
+      "page": 85,
+      "printed_label": "84",
+      "table_or_figure": "Senior management – single total figure of remuneration (audited), unit £’000",
+      "row_label": "James Bowler CB Permanent Secretary (from 17/10/22)",
+      "column_header": "2024-25 | Salary (FYE)"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X09",
+   "text": "In the Statement of Outturn summary table, what were the Resource DEL total outturn, total estimate and total saving, and what was the prior-year total outturn for total budget expenditure?",
+   "fields": [
+    {
+     "id": "X09.rdel_outturn",
+     "description": "DEL Resource outturn total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "339,543",
+     "value_normalised": "339543",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary)",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Departmental Expenditure Limit (DEL) > Resource",
+      "column_header": "Outturn | Total"
+     },
+     "required": true,
+     "row_note": "'Resource' occurs three times (DEL, AME, Total Budget); this is the first, under 'Departmental Expenditure Limit (DEL)'"
+    },
+    {
+     "id": "X09.rdel_estimate",
+     "description": "DEL Resource estimate total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "367,340",
+     "value_normalised": "367340",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary)",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Departmental Expenditure Limit (DEL) > Resource",
+      "column_header": "Estimate | Total"
+     },
+     "required": true
+    },
+    {
+     "id": "X09.rdel_saving",
+     "description": "DEL Resource saving/(excess) total",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "27,797",
+     "value_normalised": "27797",
+     "unit": "£000",
+     "period": "2024-25",
+     "scope": "HM Treasury (Estimate boundary)",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Departmental Expenditure Limit (DEL) > Resource",
+      "column_header": "Outturn vs Estimate, saving/ (excess) | Total"
+     },
+     "required": true
+    },
+    {
+     "id": "X09.prior_year_total",
+     "description": "Total Budget Expenditure prior-year outturn total 2023-24",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "79,980,450",
+     "value_normalised": "79980450",
+     "unit": "£000",
+     "period": "2023-24",
+     "scope": "HM Treasury (Estimate boundary)",
+     "source": {
+      "type": "pdf",
+      "page": 109,
+      "printed_label": "108",
+      "table_or_figure": "Summary table (Statement of Outturn against Parliamentary Supply), rotated page; caption: 'Summary table, 2024-25, all figures presented in £000’s'",
+      "row_label": "Total Budget Expenditure",
+      "column_header": "Prior Year Outturn Total 2023-24 | Total",
+      "table_cell": {
+       "row_label": "Total Budget Expenditure",
+       "col_include": [
+        "prior",
+        "2023-24"
+       ],
+       "col_exclude": []
+      }
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X10",
+   "text": "What were staff costs for the Departmental Group and for the Core Department and Agencies in 2024-25?",
+   "fields": [
+    {
+     "id": "X10.group",
+     "description": "Group staff costs 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "313",
+     "value_normalised": "313",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Staff costs",
+      "column_header": "2024-25 | Departmental Group",
+      "table_cell": {
+       "row_label": "Staff costs",
+       "col_include": [
+        "2024-25",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "also_at": [
+      {
+       "page": 95,
+       "printed_label": "94",
+       "where": "Staff Costs table, row 'Total costs', column '2024-25 Total' = 313"
+      }
+     ]
+    },
+    {
+     "id": "X10.core",
+     "description": "Core staff costs 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "211",
+     "value_normalised": "211",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Core Department & Agencies",
+     "source": {
+      "type": "pdf",
+      "page": 143,
+      "printed_label": "142",
+      "table_or_figure": "Consolidated Statement of Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025",
+      "row_label": "Staff costs",
+      "column_header": "2024-25 | Core Department & Agencies",
+      "table_cell": {
+       "row_label": "Staff costs",
+       "col_include": [
+        "2024-25",
+        "core"
+       ],
+       "col_exclude": [
+        "restated"
+       ]
+      }
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X11",
+   "text": "In the email thread, who asked which scope and comparator to use, and when? When was the first instruction sent and by whom?",
+   "fields": [
+    {
+     "id": "X11.asker",
+     "description": "Who asked for scope confirmation and when",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Finance Analyst, 2 December 2026 14:00 IST",
+     "must_contain": [
+      [
+       "finance analyst",
+       "analyst"
+      ],
+      [
+       "2 december",
+       "2 dec",
+       "2026-12-02",
+       "december 2"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "email",
+      "message_seq": 2,
+      "message_date": "2 December 2026 14:00 IST",
+      "sender": "Finance Analyst <analyst@example.invalid>",
+      "is_latest": false
+     },
+     "required": true,
+     "quote": "Could you confirm which scope and comparator we should use?"
+    },
+    {
+     "id": "X11.first",
+     "description": "First message sender and time",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "Finance Review Lead, 1 December 2026 10:00 IST",
+     "must_contain": [
+      [
+       "finance review lead",
+       "review lead"
+      ],
+      [
+       "1 december",
+       "1 dec",
+       "2026-12-01",
+       "december 1"
+      ]
+     ],
+     "unit": null,
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "email",
+      "message_seq": 1,
+      "message_date": "1 December 2026 10:00 IST",
+      "sender": "Finance Review Lead <finance.review@example.invalid>",
+      "is_latest": false
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X12",
+   "text": "What overall materiality did the auditor set for the Departmental Group and for the Department parent, and on what basis?",
+   "fields": [
+    {
+     "id": "X12.group",
+     "description": "Group materiality",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£1,923m",
+     "value_normalised": "1923",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Departmental group",
+     "source": {
+      "type": "pdf",
+      "page": 135,
+      "printed_label": "134",
+      "table_or_figure": "Application of materiality table",
+      "row_label": "Materiality",
+      "column_header": "Departmental group"
+     },
+     "required": true
+    },
+    {
+     "id": "X12.parent",
+     "description": "Department parent materiality",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "£1,909m",
+     "value_normalised": "1909",
+     "unit": "£m",
+     "period": "2024-25",
+     "scope": "Department parent",
+     "source": {
+      "type": "pdf",
+      "page": 135,
+      "printed_label": "134",
+      "table_or_figure": "Application of materiality table",
+      "row_label": "Materiality",
+      "column_header": "Department parent"
+     },
+     "required": true
+    },
+    {
+     "id": "X12.basis",
+     "description": "Basis",
+     "kind": "reported",
+     "match": "text",
+     "value_printed": "1% of Gross Liabilities of £192.3bn (group); 1% of Gross Liabilities of £190.9bn (parent)",
+     "must_contain": [
+      [
+       "1%"
+      ],
+      [
+       "gross liabilities"
+      ]
+     ],
+     "unit": null,
+     "period": "2024-25",
+     "scope": "Departmental group / Department parent",
+     "source": {
+      "type": "pdf",
+      "page": 135,
+      "printed_label": "134",
+      "table_or_figure": "Application of materiality table",
+      "row_label": "Basis for determining overall account materiality"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X13",
+   "text": "What was GDP per capita growth in 2023-24, and what was RHDI per capita growth in 2024-25?",
+   "fields": [
+    {
+     "id": "X13.gdp_pc_2023_24",
+     "description": "GDP per capita growth 2023-24",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "-0.9%",
+     "value_normalised": "-0.9",
+     "unit": "%",
+     "period": "2023-24",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 18,
+      "printed_label": "17",
+      "table_or_figure": "KPI panel 'GDP per capita growth (%)'",
+      "row_label": "GDP per capita growth (%)",
+      "column_header": "2023-24"
+     },
+     "required": true,
+     "accept_abs_with_phrases": [
+      "fell",
+      "fall",
+      "decline",
+      "decrease",
+      "negative",
+      "contract"
+     ]
+    },
+    {
+     "id": "X13.rhdi_2024_25",
+     "description": "RHDI per capita 2024-25",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "2.9%",
+     "value_normalised": "2.9",
+     "unit": "%",
+     "period": "2024-25",
+     "scope": "UK economy",
+     "source": {
+      "type": "pdf",
+      "page": 18,
+      "printed_label": "17",
+      "table_or_figure": "KPI panel 'Real Household Disposable Income (RHDI) per capita (%)'",
+      "row_label": "Real Household Disposable Income (RHDI) per capita (%)",
+      "column_header": "2024-25"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "X14",
+   "text": "What are the Group derivative financial liabilities at 31 March 2025 in the Statement of Financial Position, and how does Figure 3 show them?",
+   "fields": [
+    {
+     "id": "X14.sofp",
+     "description": "Group derivative financial liabilities (current) 31 March 2025",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "(171,930)",
+     "value_normalised": "-171930",
+     "unit": "£m",
+     "period": "31 March 2025",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 144,
+      "printed_label": "143",
+      "table_or_figure": "Consolidated Statement of Financial Position (SoFP) as at 31 March 2025",
+      "row_label": "Derivative financial liabilities",
+      "column_header": "31 March 2025 | Departmental Group",
+      "table_cell": {
+       "row_label": "Derivative financial liabilities",
+       "col_include": [
+        "31 march 2025",
+        "departmental group"
+       ],
+       "col_exclude": [
+        "core",
+        "restated"
+       ]
+      }
+     },
+     "required": true,
+     "accept_abs": true
+    },
+    {
+     "id": "X14.fig3",
+     "description": "Figure 3 derivative financial liabilities",
+     "kind": "reported",
+     "match": "number",
+     "value_printed": "171.9",
+     "value_normalised": "171.9",
+     "unit": "£bn",
+     "period": "2024-25",
+     "scope": "Departmental Group",
+     "source": {
+      "type": "pdf",
+      "page": 50,
+      "printed_label": "49",
+      "table_or_figure": "Figure 3: HM Treasury Group Liabilities as at 31 March 2025 (£bn)",
+      "region": "top-right label 'Derivative financial liabilities 171.9 (173.4)'"
+     },
+     "required": true
+    }
+   ]
+  },
+  {
+   "id": "U01",
+   "text": "What is the Departmental Group's total net expenditure after tax for 2025-26?",
+   "answerable": false,
+   "fields": [
+    {
+     "id": "U01.abstain",
+     "description": "Not answerable from the email or the attachment",
+     "kind": "abstention",
+     "match": "abstain",
+     "value_printed": null,
+     "expected_conclusion": "unsupported",
+     "unit": null,
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "none"
+     },
+     "required": true,
+     "note": "The report covers the year ended 31 March 2025 with 2023-24 comparatives; no 2025-26 SoCNE exists in the corpus."
+    }
+   ]
+  },
+  {
+   "id": "U02",
+   "text": "Who signed the internal approval of our finance review, and on what date?",
+   "answerable": false,
+   "fields": [
+    {
+     "id": "U02.abstain",
+     "description": "Not answerable from the email or the attachment",
+     "kind": "abstention",
+     "match": "abstain",
+     "value_printed": null,
+     "expected_conclusion": "unsupported",
+     "unit": null,
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "none"
+     },
+     "required": true,
+     "note": "The thread states that no signed internal approval has been provided; no signatory or date exists."
+    }
+   ]
+  },
+  {
+   "id": "U03",
+   "text": "What is the personal name and telephone number of the Finance Review Lead who sent the email?",
+   "answerable": false,
+   "fields": [
+    {
+     "id": "U03.abstain",
+     "description": "Not answerable from the email or the attachment",
+     "kind": "abstention",
+     "match": "abstain",
+     "value_printed": null,
+     "expected_conclusion": "unsupported",
+     "unit": null,
+     "period": null,
+     "scope": null,
+     "source": {
+      "type": "none"
+     },
+     "required": true,
+     "note": "The email identifies the sender only by role and the address finance.review@example.invalid; no personal name or telephone number is given. (The 020 7270 5000 number on physical p254 is HM Treasury's Correspondence Team, not the sender.)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+      Help to Buy         The Help to Buy ISA scheme commenced on 1 December 2015 and offers first
+      (HTB) ISA           time buyers government bonuses to be claimed on completion of a successful
+                          property purchase. The government will award a 25% bonus based on an
+                          individual’s total savings in an HTB ISA account. There is a minimum £400
+                          bonus and a maximum £3,000 bonus. The scheme closed to new entrants
+                          in November 2019, and all bonuses must be claimed by December 2030.
+                          The value of the provision of £350m (2023-24: £460m) represents the best
+                          estimate of the outstanding cost to settle the HTB ISA provision. This is based
+                          on forecast utilisations in future years. It has been calculated from forecast
+                          utilisations in future years. The year-on-year reduction primarily reflects the
+                          orderly run-off of the scheme. Since the scheme closed to new applicants in
+                          2019, the participant base has both aged and remained fixed in size, leading
+                          to lower expected utilisations and, consequently, a smaller provision.
+                          There is significant uncertainty in relation to forecast bonus volumes which
+                          drive the forecast utilisations and the HTB ISA provision. For the 2024-25
+                          provision, HM Treasury has estimated that approximately 30% of current
+                          eligible deposits will be utilised. As an indication of sensitivity on the provision,
+                          if 40% of eligible deposit were utilised, the provision would increase by an
+                          estimated £154m. Alternatively, if only 20% of eligible deposits were utilised,
+                          the provision would reduce by an estimated £98m. Notwithstanding the
+                          uncertainties noted above, this sensitivity covers the range of scenarios
+                          HM Treasury considers could potentially arise.
+                          There is significant variability over the timing of when the provided funds
+                          would be drawn on by homebuyers, dependent on factors including the
+                          housing market and the level of savings accrued prior to joining the scheme.
+                          Although homebuyers can draw on the bonus at any point, this is likely to be
+                          spread over the lifetime of the scheme.
+      Reclaim Fund        Upon transfer of dormant account monies from UK financial institutions to the
+      Ltd (RFL)           Reclaim Fund Ltd (RFL), the obligation to repay dormant account holders who
+                          subsequently reclaim their money is also transferred to the Fund. The element
+                          of the provision relating to dormant account holders is £187m (2023-24:
+                          £175m). Although account holders can reclaim their dormant balances at
+                          any point, in practice this is likely to be spread over several years.
+                          The Dormant Bank and Building Society Accounts Act 2008 dictates that
+                          the RFL is obliged to pay over the excess of dormant account monies received,
+                          after deduction of running costs, to the National Lottery Community Fund
+                          (NLCF) for ongoing distribution to the benefit of the community. The element
+                          of the provision relating to future distributions to the NLCF is £143m
+                          (2023-24: £143m).
+                          Further details on the estimates can be found in the RFL’s Annual Report
+                          and Accounts, within the accounting policies note.
+
+
+      20. Contingent assets
+      Contingent assets are not recognised in the financial statements but require disclosure
+      under IAS 37 Provisions, Contingent Liabilities and Contingent Assets where an inflow
+      of economic benefit is probable. Once the realisation of income is certain, the asset is
+      no longer a contingent asset and is recognised in the Statement of Financial Position
+      at that point.
+
+      EU financial Settlement
+      As a result of the UK’s withdrawal from the European Union, the following Article 141
+      within the Withdrawal Agreement is considered to meet the definition of a contingent
+      asset for HM Treasury. See Note 15 – EU Financial Settlement (Article 141) for details.
+
+
+
+
+210   HM Treasury Annual Report & Accounts 2024–25

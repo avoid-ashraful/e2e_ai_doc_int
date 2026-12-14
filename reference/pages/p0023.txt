@@ -1,0 +1,68 @@
+      KPI:                             CPI inflation measures how much the prices of everyday goods and
+      CPI Inflation                    services (like food, clothing, and transport) are rising or falling over time.
+                                       It is based on the Consumer Prices Index (CPI), which tracks the average
+                                       change in prices paid by households. This KPI helps show how the cost
+                                       of living is changing and is an important indicator of the health of the
+                                       UK economy.
+
+
+                                           2024-25             2023-24           In 2024-25, the rate at which
+                                                                                 prices increased (CPI inflation)
+                                                                                 was 2.4%, which is close to the Bank
+                                                                                 of England’s target of 2%. This is
+      CPI inflation                        2.4%                 5.7%             much lower than the 5.7% inflation
+                                                                                 rate seen in 2023-24. The fall in
+                                                                                 inflationary pressure was partly
+                                                                                 driven by falling global energy
+                                                                                 prices and slower wage growth.
+
+
+      KPI:                             This KPI shows how strong and secure UK banks are by measuring the
+      Aggregate Capital                amount of their safest, highest-quality capital (called Common Equity Tier 1
+                                       capital) compared to the loans and other assets they hold. A higher ratio
+      Ratio for the UK                 means banks are better able to cope with financial shocks and are less
+      Banking Sector                   likely to get into trouble. This helps protect people’s savings and supports
+      (Common Equity Tier              the stability of the UK’s financial system.
+      1 Capital Ratio)
+
+                                             2024                2023            The latest figures show that UK
+                                                                                 banks had a Common Equity Tier 1
+      Aggregate capital                                                          capital ratio of 15.9% at the end of
+      ratio for the UK                                                           2024, the same level it was at the
+      banking sector (using                15.9%               15.9%             end of 2023. This key measure of
+                                                                                 bank strength is more than three
+      Common Equity tier
+                                                                                 times higher than it was during
+      1 capital ratios)                                                          the financial crisis, and it is well
+                                                                                 above the minimum required by
+                                                                                 regulators. This shows that the UK
+                                                                                 banking sector remains strong and
+                                                                                 able to cope with financial shocks.
+
+
+      KPI:                             This KPI shows how resilient banks are to significant cash outflows by
+      Aggregate Liquidity              showing how many High Quality Liquid Assets (HQLA) they have as a
+                                       percentage of net cash outflows over a 30-day period severe stress
+      Coverage Ratio for               scenario. A higher percentage means banks are better able to meet
+      major UK banks                   any cash outflows during a financial shock and are less likely to get into
+                                       trouble. This helps protect people’s savings and supports the stability
+                                       of the UK’s financial system.
+
+
+                                             2024                2023            The latest figures showed that
+                                                                                 Major UK banks had a Liquidity
+      Aggregate Liquidity                                                        Coverage Ratio of 151.3% at the end
+      Coverage Ratio for                                                         of 2024 compared to 149% at the
+      major UK banks                      151.3%               149.0%            end of 2023. This key measure of
+                                                                                 bank strength is well above the
+                                                                                 minimum required by regulators
+                                                                                 of 100%. This shows that the UK
+                                                                                 banking sector remains strong and
+                                                                                 able to cope with financial shocks.
+
+     Source: Office for National Statistics, Bank of England
+
+
+
+
+22   HM Treasury Annual Report & Accounts 2024–25

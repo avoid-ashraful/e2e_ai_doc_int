@@ -1,0 +1,79 @@
+HM Treasury Annual Report & Accounts 2024–25 134
+Application of materiality
+Materiality
+I applied the concept of materiality in both planning and performing my audit, and in
+evaluating the effect of misstatements on my audit and on the financial statements.
+This approach recognises that financial statements are rarely absolutely correct, and
+that an audit is designed to provide reasonable, rather than absolute, assurance that
+the financial statements are free from material misstatement or irregularity. A matter
+is material if its omission or misstatement would, in the judgement of the auditor,
+reasonably influence the decisions of users of the financial statements.
+Based on my professional judgement, I determined overall materiality for HM Treasury
+and its group’s financial statements as a whole as follows:
+Departmental group Department parent
+Materiality £1,923m £1,909m
+Basis for
+determining overall
+account materiality
+1% of Gross Liabilities of £192.3bn
+(2023-24: 1% of Gross Liabilities of
+£190.9bn)
+1% of Gross Liabilities of £190.9bn
+(2023-24: 1% of Gross Liabilities of
+£189.5bn)
+Rationale for the
+benchmark applied
+HM Treasury’s and the Departmental Group’s gross liabilities in 2024-
+25 contain the BEAPFF derivative and liabilities relating to the UK’s
+obligations to the EU under the Withdrawal Agreement. The derivative
+is volatile, and together these are the most significant items by value in
+the financial statements. A number of other policy activities also lead
+to large liabilities on the HM Treasury’s and the Departmental Group’s
+statement of financial position. Overall, due to the parliamentary and
+public profile of these, I have judged gross liabilities to be the area of
+most interest to users of the HM Treasury’s and the Departmental
+Group’s financial statements.
+Particular classes
+of transactions,
+account balances
+and disclosures
+where an additional
+level of materiality
+has been applied
+All classes of transactions,
+account balances, and disclosures
+excluding the BEAPFF derivative
+balances. The materiality level is
+set at £153m.
+All classes of transactions,
+account balances, and disclosures
+excluding the BEAPFF derivative
+balances. The materiality level is
+set at £142m.
+Basis for
+determining residual
+account materiality
+0.75% of gross liabilities, excluding
+BEAPFF derivative of £20.4bn.
+(2023-24: 0.75% of gross liabilities,
+excluding BEAPFF derivative,
+of £17.6bn).
+0.75% of gross liabilities, excluding
+BEAPFF derivative of £19.0bn.
+(2023-24: 0.75% of gross liabilities,
+excluding BEAPFF derivative,
+of £16.2bn).
+Rationale for the
+benchmark applied
+Despite the dominance of the BEAPFF derivative within HM Treasury’s
+and the Departmental Group’s financial statements, I consider that
+readers would also have a significant level of interest in other items
+that reflect HM Treasury’s delivery of wider activities. I do not believe
+that this interest is diminished by the presence of the BEAPFF
+derivative. Therefore, it is appropriate to adopt an additional
+materiality for other items in the HM Treasury’s and Departmental
+Group’s financial statements.
+Remaining liabilities form the basis of residual materiality due to EU
+liabilities being the area of most interest to the users of the HM Treasury’s
+and the Departmental Group’s financial statements and recent changes
+in interest and exchange rates.

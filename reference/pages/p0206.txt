@@ -1,0 +1,54 @@
+                                                                                        Financial Statements
+
+
+
+                                                                                          Level 2    Level 3
+In £m                    2024-25    Level 1    Level 2 Level 3 2023-24         Level 1 (Restated) (Restated)
+Derivative financial
+                        (171,930)        – (171,930)           – (173,414)          –     (173,414)              –
+instruments
+Commitments               (1,278)        –           –    (1,278)          –        –             –              –
+
+A reconciliation from the opening balances to the closing balances of recurring fair value
+measurements within Level 3 of the fair value hierarchy is given in the table below:
+
+                                                                                     Unlisted
+                   EU financial EU financial          ERA                              equity
+                    settlement settlement             loan        ERA Investment investments
+In £m               receivables    payables          asset commitment   securities (Restated)
+Balance at
+                         2,676            (933)            –                   –              1            373
+1 April 2023
+Additions                     –                 –          –                   –             –                 212
+Disposals                 (414)               904          –                   –             –                 (15)
+Gains and
+losses
+                           325                 19          –                   –            (1)                (51)
+recognised
+in SoCNE
+Balance at
+                         2,587                (10)                                           –                 519
+31 March 2024
+Additions                     –                 –        297            (1,278)              –                 166
+Disposals               (1,507)                 –          –                   –             –                 (5)
+Gains
+and losses
+                            517               (92)         –                   –             –                 (41)
+recognised
+in SoCNE
+Transfer
+                              –                 –          –                   –             –                 113
+from level 2
+Balance at
+                          1,597           (102)          297            (1,278)              –             752
+31 March 2025
+
+Description of basis of valuations in the above table:
+
+Level 1   The value is determined using quoted prices (unadjusted) in active markets for
+          identical assets and liabilities the entity can access at the measurement date.
+
+
+
+
+                                                                    HM Treasury Annual Report & Accounts 2024–25      205

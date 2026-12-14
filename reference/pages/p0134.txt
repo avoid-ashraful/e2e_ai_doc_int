@@ -1,0 +1,72 @@
+                                                                               Accountability Report
+
+
+
+Key audit matter 6 – Extraordinary Revenue Acceleration Loan (to Ukraine)
+Description of risk
+With other G7 nations, the UK Government agreed to the Extraordinary Revenue Acceleration
+(ERA) proposal in June 2024. The relevant UK legislation received royal assent in January 2025
+and the loan agreement between HM Treasury and Ukraine was signed in March 2025.
+As disclosed in note 12, under this arrangement, HM Treasury is lending £2.258bn to Ukraine
+in three tranches, with the first instalment of £753m being paid on 6 March 2025. Repayments
+of capital and interest are to be made every six months from the profits of Russian Sovereign
+Assets (RSAs) held in Euroclear.
+The lending arrangement is new, unique and contractually complex, involving multiple parties
+(UK, Ukraine, G7, EU). HM Treasury needs to apply significant judgement to determine the
+appropriate accounting treatment. For example, following IFRS requirements, HM Treasury has
+recognised grant expenditure (of £1,734 million as disclosed in note 6 Operating costs) at the
+date (1 March 2025) the loan commitment was entered into for the difference between the total
+transaction price (£2.258 bn) of all three tranches of the loan and the fair value of the total loan.
+This is because management consider the loan to have been issued at below-market rate and
+the grant expenditure reflects the expected loss to HM Treasury.
+Key judgements and sensitivities are disclosed in note 12. There is significant uncertainty
+regarding the recoverability of the amounts to be lent and the timing of future repayments,
+which impacts the fair valuation of the asset recognised by HM Treasury for the loan to Ukraine.
+These are affected not only by the profitability of the RSAs, but also by developments in the war
+between Ukraine and Russia and wider geopolitical factors.
+I have recognised a key audit matter and a significant risk of material misstatement in
+respect of the audit of the Departmental Group, over the classification and presentation of the
+arrangement in the accounts, the valuation of the asset and the loan commitment liability, and
+the sufficiency and accuracy of the accompanying disclosures (especially with regard to the
+level of estimation uncertainty).
+              My response to addressing the risk of material misstatement in this area included:
+
+              •  Assessing the design and implementation of controls over the processes
+                 undertaken to account for the lending arrangement by HM Treasury. I have
+                 not relied on these controls;
+
+              •  Assessing the design and implementation of controls in place over the model
+                 used to prepare the fair value of the loan asset and the loan commitment
+                 liability, as well as the process in place to ensure the disclosures derived from
+                 these models are appropriately included in the financial statements. I have not
+                 relied on these controls;
+
+              •  Assessing the models used in preparing the fair value of the loan asset and
+                 the loan commitment liability, to confirm the estimates drawn from these
+                 models are reasonable, based on relevant information (including using any
+How the          market-based assumptions), and follow an appropriate measurement
+scope of         methodology;
+my audit
+responded
+to the risk
+              •  Evaluating the competence, capabilities and experience of experts used
+                 by management to estimate the fair value of the loan asset and the liability
+                 for the expected loss on undrawn loan commitments. This has included
+                 confirming that the scope of their work is appropriate and sufficient for the
+                 purposes relied upon by management;
+
+              •  Reviewing the quality of management’s assessment of the level of uncertainty
+                 present within these fair value estimates and the processes in place to address
+                 this uncertainty; and
+
+              •  Assessing the accuracy and completeness of the proposed disclosures required
+                 under the Government Financial Reporting Manual to ensure that these are
+                 adequate and sufficient for readers to be able to gauge the level of estimation
+                 uncertainty within the amounts recognised and disclosed.
+              Key observations
+              I have obtained sufficient assurance over this risk through my substantive testing.
+
+
+
+
+                                                            HM Treasury Annual Report & Accounts 2024–25   133

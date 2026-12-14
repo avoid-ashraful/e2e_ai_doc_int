@@ -1,0 +1,52 @@
+                                                                      2017-18          2021-22 2022-23 2023-24 2024-25
+                     Total related energy use                                 1,183              785        967           990           986
+                     Electricity: non-renewable                                  0                0             0              0          0
+                     Electricity: renewable (scope 2/3)                        327               414        538           744           845
+      £’000          Gas (Scope 1)                                                1                1            12          13          124
+                     Whitehall District Heating System (WDHS)
+                                                                               144               115        379            57           105
+                     (scope 2)
+                     Gross energy expenditure                                 472                530        929           814         1,074
+
+
+      Travel
+                                                                 2017-18        2021-22            2022-23           2023-24       2024-25
+                     Domestic air travel (scope 3)                147,935         16,589           103,590            65,058         88,913
+                     International air travel (other travel)    3,842,194       885,588 3,665,015                5,147,923         6,194,410
+                     Rail/underground/tram (scope 3)             619,494        670,057           1,938,913      2,359,317 3,061,964
+
+       km            Hire car/taxi (scope 3)                      21,509              6,825             4,726          15,801         14,013
+                     Fleet/private car/private
+                                                                   29,913         20,775               34,058         39,595         27,299
+                     motorbike (scope 3)
+                     Other travel – Eurostar
+                                                                 643,862          67,254           195,567            101,786       184,877
+                     (other travel)
+                     Total business travel distance            5,304,906 1,667,088 5,941,871 7,729,480 9,571,475
+                     Domestic air travel                               21                2                 13             10             14
+
+
+
+       Tonnes CO2e
+                     International air travel                        671                121              375           1,038           1,457
+                     Rail/underground/tram                            29                24                69              84            109
+                     Hire car/taxi                                        3                  1             0               2              2
+                     Fleet/private car/private motorbike                  6              4                 6               7              5
+                     Eurostar                                             8              0                  1              0               1
+                     Total business travel emissions                 737                152              464            1,141         1,588
+                     Domestic travel                                 650               385               709             886          1,030
+       £’000         International flights                           975                192              852            1,201          1,367
+                     Total business travel cost                     1,625              577              1,561          2,087          2,397
+
+
+      No. of flights
+                                                                2017-18        2021-22            2022-23        2023-24           2024-25
+                     Domestic flights                               175                 31               130             86              98
+       No
+                     International flights                         722                196                499            685             685
+                     Total No of Flights                           897                227                629             771            783
+
+
+
+
+228   HM Treasury Annual Report & Accounts 2024–25

@@ -1,0 +1,58 @@
+      The table below reflects the anticipated drawdown based on cashflow forecast and
+      also reflects the element of total commitment that is expected to expire without
+      being drawn.
+
+                                                                                                           At
+                                            On       Up to 3    3 to 12       1 to 5     Over 5      31 March
+      In £m                             demand       months    months         years       years          2025
+      Contractual lending
+                                                 –      356        348           151        50           905
+      commitments
+      Capital commitments                        –       50           91        239         37            417
+      Issued financial
+                                            1,640          –          –              –           –      1,640
+      guarantee contracts
+      Total                                 1,640       406        439          390         87          2,962
+
+      Credit risk – NWF
+      NWF holds loans and loan commitments, the expected credit loss provision recognised
+      in the accounts for these is £57m (2023-24: £25m). The vast majority are considered to
+      be at stage 1 ECL, but there are three loans which transferred from stage 1 to stage 2
+      during 2024-25.
+
+      NWF is also exposed to credit risk from its infrastructure guarantees. This risk is
+      discussed in Note 16 – Financial guarantees.
+
+      Consolidated structured entities – NWF
+      As at 31 March 2025, NWF does not consolidate any interests in structured entities,
+      as NWF is not considered to have control rights over these entities.
+
+      Unconsolidated structured entities – NWF
+      NWF has £187 million of interests in the form of debt investments in structured entities
+      as at 31 March 2025 (2023–24: £58 million). For equity investments through limited
+      partnerships considered to be structured entities, NWF has £430 million (2023–24:
+      £416 million) of interests that were measured at fair value through profit and loss.
+
+      Maximum exposure to loss from interests in unconsolidated structured entities
+      represents the maximum loss NWF could incur as a result of its involvement with these
+      entities, regardless of the probability of the loss being incurred. For both debt and equity
+      investments in unconsolidated structured entities, the maximum exposure to loss is the
+      total carrying value of on-balance sheet positions and off-balance sheet arrangements,
+      being loan and capital commitments, at the reporting date.
+
+      NWF’s interests in, and the maximum exposure to, unconsolidated structured entities
+      are set out below.
+
+      £m                                                        2024-25                   2023-24
+      Nature of interest                                       Debt        Equity        Debt          Equity
+      Private Fund Partnerships                                   –          430             –            416
+      Assets held at amortised cost                             187             –          58               –
+      Total on-balance sheet exposures                          187          430           58             416
+      Total off-balance sheet exposures                          63          370           183           587
+      Maximum exposure to loss                                  250          800           241          1,003
+      Total assets of the structured entity                     954          1,124        907           1,030
+
+
+
+
+202   HM Treasury Annual Report & Accounts 2024–25

@@ -1,0 +1,63 @@
+                                                                         Accountability Report
+
+
+
+Performance Materiality
+I set performance materiality at a level lower than materiality to reduce the probability
+that, in aggregate, uncorrected and undetected misstatements exceed the materiality
+of the financial statements as a whole. Group performance materiality was set at 75%
+of Group materiality for the 2024-25 audit (2023-24: 75%), and 75% of residual group
+account materiality for the 2024-25 audit (2023-24: 75%). In determining performance
+materiality, I have also considered the uncorrected misstatements identified in the
+previous period.
+
+Other Materiality Considerations
+There were revisions to the materiality threshold as the audit progressed. The value
+of the BEAPFF derivative has moved from an opening liability value of £173.4bn to a
+liability of £171.9bn by the reporting date, with significant variations in intervening
+periods. This is reflected in the overall materiality level.
+
+Apart from matters that are material by value (quantitative materiality), there are certain
+matters that are material by their very nature and would influence the decisions of users
+if not corrected. Such an example is any errors reported in the Related Parties note in
+the financial statements. Assessment of such matters needs to have regard to the
+nature of the misstatement and the applicable legal and reporting framework, as
+well as the size of the misstatement.
+
+I applied the same concept of materiality to my audit of regularity. In planning
+and performing my audit work to support my opinion on regularity and in evaluating
+the impact of any irregular transactions, I considered both quantitative and qualitative
+aspects that would reasonably influence the decisions of users of the financial
+statements.
+
+Error Reporting Threshold
+I agreed with the Audit and Risk Committee that I would report to it all uncorrected
+misstatements identified through my audit in excess of £1 million, as well as uncorrected
+misstatements in aggregate whose individual values are between £300,000 and £1
+million. I undertook to report differences below this threshold that in my view warranted
+reporting on qualitative grounds. I also report to the Audit and Risk Committee on
+disclosure matters that I identified when assessing the overall presentation of the
+financial statements.
+
+Total unadjusted audit differences reported to the Audit and Risk Committee have
+decreased net expenditure and liabilities by £15 million.
+
+
+Audit scope
+The scope of my Group audit was determined by obtaining an understanding of HM
+Treasury and its Group and its environment, including Group-wide controls, and
+assessing the risks of material misstatement at the Group level.
+
+I identified seven components with risks of material misstatement for my audit of the
+Departmental Group: HM Treasury (Parent); Pool Reinsurance Company Ltd (Pool Re);
+National Wealth Fund (NWF), UK Sovereign Sukuk plc (Sukuk), UK Asset Resolution Ltd
+(UKAR); Reclaim Fund Ltd (RFL) and Royal Household (RH). Together these represent
+over 99% of the group’s gross liabilities excluding the BEAPFF derivative.
+
+I carried out a full audit of HM Treasury as part of my audit of the Departmental Group
+and had regular involvement in my statutory audits of Pool Re, RFL and RH, particularly
+in respect of the key audit matter that I identified in relation to the existence and
+valuation of Pool Re’s financial instruments. I have performed sufficient audit work on
+
+
+                                                      HM Treasury Annual Report & Accounts 2024–25   135

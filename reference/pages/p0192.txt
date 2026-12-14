@@ -1,0 +1,64 @@
+                                                                                Financial Statements
+
+
+financial instruments as outlined above. Such sensitivities would affect the price a
+hypothetical market participant would pay for such instruments, and as such create
+exposure to market risk. Sensitivities for market risk are set out on page 189.
+
+The EU is responsible for managing the financial risks associated with their exposures
+arising from the underlying instruments. This includes lending and guarantees in
+regions with heightened geopolitical tensions, and which determine the UK’s exposure
+to financial operations approved before the UK’s withdrawal. The EU is required
+to manage such risks in accordance with the requirements of the “EU’s Financial
+Regulation applicable to the general budget of the Union (2018)”.
+
+The fair value of financial instruments and the value of provisions relating to the EU
+Financial Settlement within the accounts are calculated based on discounting expected
+cashflows by discount rates which are set by HM Treasury, in accordance with the
+Financial Reporting Manual. Sensitivity to the discounts rates are shown below:
+
+                                                      Sensitivity Financial    Financial    Financial
+                                                     of output to impacts on   impacts on   impacts on
+                                          Degree of   change in receivables    payables     provision
+Assumption             Change            uncertainty     input    £m           £m           £m
+Discount rate – as       A decrease of      High      Moderate   An increase An increase An increase
+applied to future cash 0.1 percentage                            of £8m      of less than of £111m
+flows to account for the point                                               £1m
+time value of money
+
+
+The interest rate intrinsic for EUFS financial instruments is judged to be zero and
+therefore the HM Treasury financial instrument rate of 2.15% is applied to future cash
+flows. Changes to this discount rate do not affect the amount the UK pays under
+the financial settlement, only the valuation of the financial instruments for financial
+reporting purposes. Excluding discounting would result in a financial asset of £3.3bn
+and financial liability of £0.6bn.
+
+Provisions discount rates are based on the yields of gilts issued by the government;
+cash flows within 5 years (4.03%), between 6-10 years (4.07%), between 11-40 years
+(4.81%) and more than 40 years (4.55%). The 0.1% sensitivity decrease illustrated above is
+based on application to each of the spot rates set for different time horizons. Changes to
+this discount rate do not affect the amount the UK pays under the financial settlement,
+only the valuation of the liability for financial reporting purposes. Excluding discounting
+would result in a provision of £20.3bn.
+
+Currency risk
+Future cash flows arising from all financial instruments and provisions recognised are
+denominated in Euros. The sterling value of these instruments is sensitive to changes
+in the Sterling/Euro exchange rate. Cash outflows will be funded through Parliamentary
+Supply and inflows will be returned to the Exchequer.
+
+Sensitivity to exchange rate changes are set out below:
+
+                                                      Sensitivity Financial    Financial    Financial
+                                                     of output to impacts on   impacts on   impacts on
+                                          Degree of   change in receivables    payables     provision
+Assumption             Change            uncertainty     input    £m           £m           £m
+Exchange rate –        Sterling             High      Moderate A decrease      A decrease   A decrease
+The Sterling/Euro      appreciation                               of £31m      of £6m       of £95m
+exchange rate          of 1%
+
+
+
+
+                                                             HM Treasury Annual Report & Accounts 2024–25   191

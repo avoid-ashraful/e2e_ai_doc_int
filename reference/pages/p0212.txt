@@ -1,0 +1,65 @@
+                                                                            Financial Statements
+
+
+
+21. Contingent liabilities
+HM Treasury has recognised the following contingent liabilities, which meet the
+definition of contingent liabilities under IAS 37 Provisions, Contingent Liabilities
+and Contingent Assets.
+
+The core department and its agencies have the following contingent liabilities:
+
+Decommissioning As part of the terms of becoming a participator in a licence in the UK or UK
+Relief Deeds    Continental Shelf, companies have a statutory obligation to decommission
+                their operations properly once oil and gas production has ceased. The
+                government has agreed Deeds with oil and gas companies to guarantee
+                the basis on which tax relief for decommissioning is available.
+                The deeds have been signed by the government and eligible companies.
+                Any company that has carried on a ring-fenced trade, and the associates
+                of those companies, are eligible to be party to a Deed. The Deed provides
+                companies with greater certainty in respect of decommission tax relief and
+                allows them to adopt post-tax securitisation arrangements for the future
+                costs of decommissioning.
+                The Deeds support the government’s objective of maximising economic
+                recovery of oil and gas reserves in the UK Continental Shelf. The Deeds are
+                designed to free up capital that otherwise would have been held in reserve
+                against possible changes in tax rules. As at March 2025, Offshore Energies
+                UK estimate that around £14.7bn of capital has been unlocked for
+                reinvestment as a result of the Deeds.
+                As of 31 March 2025, 109 Deeds had been signed and were in force
+                (31 March 2024: 108). These Deeds indemnify the companies for changes
+                in tax legislation or the default of joint-venture partners in respect of their
+                decommissioning activities, allowing them to claim relief potentially
+                otherwise unavailable to them from HMRC.
+                The crystallisation of any liability is dependent on the financial health of the
+                companies (and their joint-venture partners) that are party to the Deeds.
+                HM Treasury recognise a provision relating to the Decommissioning Relief
+                Deeds when a claim is first admitted for an oil field and the amount can be
+                measured reliably. See Note 19 – Provisions for those recognised at the
+                reporting date.
+                HM Treasury has not disclosed the financial effect of the Decommissioning
+                Relief Deeds because it is unquantifiable, given that the likelihood of
+                economic conditions at the individual firm level required for the contingent
+                liability to crystallise cannot be accurately estimated in the absence of
+                comparable data to use in any calculation.
+Legal action       HM Treasury is currently engaged in litigation activity as the defendant.
+                   This may result in costs or damages being ordered against HM Treasury.
+                   HM Treasury has not disclosed all information that is ordinarily required
+                   under IAS 37 Provisions, Contingent Liabilities and Contingent Assets on
+                   the grounds that it may be prejudicial to legal privilege and the outcome
+                   of the litigation. This election is made in accordance with IAS 37.92.
+
+Whilst remote contingent liabilities do not require disclosure under IAS 37 Provisions,
+Contingent Liabilities and Contingent Assets, in accordance with Managing Public
+Money and the Government Financial Reporting Manual (FReM), they are required to
+be disclosed, where material and not disclosed elsewhere in the financial statements.
+They have been separately disclosed in the Parliamentary accountability report from
+page 118.
+
+For details of contingent liabilities arising from the EU Financial settlement see Note 15
+– EU Financial settlement.
+
+
+
+
+                                                         HM Treasury Annual Report & Accounts 2024–25   211

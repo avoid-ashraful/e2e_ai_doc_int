@@ -1,0 +1,71 @@
+                                                                                                   Financial Statements
+
+
+
+Consolidated Statement of Financial Position (SoFP)
+as at 31 March 2025
+
+
+                                           31 March 2025                 31 March 2024                   1 April 2023
+                                                                   Core                     Core
+                                           Core              Department Departmental Department Departmental
+                                     Department Departmental & Agencies        Group & Agencies        Group
+In £m                           Note & Agencies       Group   (Restated)  (Restated)73 (Restated)  (Restated)
+Non-current assets
+Property, plant and
+                                                9               38          10               41             11                 41
+equipment
+Intangible assets                               8                7           7                8             8                   9
+Right of use assets                            57               78          63               66            70                 77
+Trade and other receivables       7        2,389            2,650        2,885             3,159        4,250              4,542
+Net pension asset                10             –              351            –             331             –                399
+Equity investments                11        9,385           9,618        14,145           14,112       17,050             16,854
+Loans and investment             12          586            6,510           24            5,000            64              5,223
+securities
+Total non-current assets                  12,434           19,252        17,134          22,717        21,453             27,145
+Current assets
+Inventory                                      23               24          27               28            28                 28
+Trade and other receivables       7          1,421           1,356       2,385             2,451        1,424              1,450
+Loans and                        12          707             1,128          131           1,480             –                1,141
+investment securities
+Derivative financial assets      13             –              98             –              10             –                  53
+Cash and cash equivalents         8         6,129            7,015       2,545            3,483         1,396               1,979
+Total current assets                       8,280            9,621        5,088            7,452        2,848               4,651
+Total assets                              20,714           28,873       22,222           30,169       24,301              31,796
+Current liabilities
+Lease liabilities                             (10)            (10)          (6)              (7)           (7)                (9)
+Trade and other payables          9       (6,833)          (7,147)      (3,934)          (4,308)      (4,076)            (4,444)
+Provisions                       19        (1,597)         (1,934)      (1,869)          (2,186)      (6,342)             (6,603)
+Derivative                       13     (171,908)      (171,930)      (173,389)      (173,414)       (177,632)          (177,640)
+financial liabilities
+Commitments                      12.2       (753)            (753)            –                –            –                   –
+Financial guarantees             16           (13)            (10)         (19)             (19)          (21)               (21)
+Total current liabilities                (181,114)    (181,784)       (179,217)     (179,934)       (188,078)           (188,717)
+Non-current liabilities
+Lease liabilities                            (49)             (70)         (58)             (60)          (65)               (71)
+Trade and other payables          9         (518)           (1,182)      (430)           (1,080)        (404)             (1,029)
+Provisions                       19       (8,566)          (8,568)      (9,544)          (9,548)      (12,985)           (12,990)
+Commitments                      12.2       (525)            (525)            –                –            –                   –
+Financial Guarantees             16         (150)            (214)        (173)            (218)        (194)               (194)
+Total non-current
+                                         (9,808)       (10,559)        (10,205)      (10,906)        (13,648)           (14,284)
+liabilities
+Total assets less liabilities           (170,208)     (163,470)       (167,200)     (160,671)       (177,425)           (171,205)
+Taxpayers’ Equity
+General fund                    SoCTE    (172,513)    (164,863)       (162,289)     (154,783)       (168,226)           (161,039)
+Fair value reserve              SoCTE       2,303            1,391      (4,913)          (5,890)       (9,201)           (10,168)
+Revaluation Reserve             SoCTE           2                2           2                2             2                   2
+Total taxpayers' equity                 (170,208)     (163,470)       (167,200)     (160,671)       (177,425)           (171,205)
+
+The notes on pages 147 to 215 and Annex C form part of these accounts.
+
+James Bowler CB
+Permanent Secretary
+17 July 2025
+
+73 The figures for group loans and investment securities in 2023-24 has been restated to transfer an additional £248m
+    from non-current assets to current assets. Prior periods have been restated due to a change in the input data for the
+    valuation of our equity investments. See also Note 27 – Prior period restatements.
+
+
+                                                                           HM Treasury Annual Report & Accounts 2024–25              143

@@ -1,0 +1,53 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 193
+Where premiums are due over the life of the guarantee (either in addition to or
+instead of up-front premiums), these are recognised progressively as fee receivables
+and corresponding fee income in a pattern which materially reflects the benefit of
+the beneficiary’s continuing to enjoy credit as a consequence of that credit being
+under guarantee. This reflects the amount of credit risk to which the issuer is subject
+over time, as implied by the drawdown profile or outstanding loan balance on the
+guaranteed instrument. Depending on the fee terms and payment profile, this
+pattern may be approximated by recognition of income over the period of the
+guarantee on a cash basis, where this is not materially different from the pattern
+in which fees are earned.
+In relation to the respective portfolios of guarantees held by HM Treasury and
+the NWF:
+• Guarantees issued under the UK Guarantees Scheme92
+have been fully drawn
+down: all bonds which are subject to existing guarantees have been issued, and
+new guarantees are no longer being issued. The initial guarantee liability at fair
+value is measured at the amount of up-front arrangement fees, which represent
+the up-front premiums on the guarantees issued. Infrastructure project
+companies make regular payments as a fixed percentage of the outstanding loan
+balance. Fee receivables are progressively recognised as these fees are earned,
+and income correspondingly recognised to reflect the degree of credit risk held
+by HM Treasury at any particular time. For each of the remaining guarantees, total
+future expected claims exceed the initial guarantee liability, so the guarantee
+liabilities are subsequently measured at the value of the loss allowance.
+• Guarantees continue to be issued under the Mortgage Guarantee Scheme (MGS)
+2021. Lenders are invoiced for the full fee due upon HM Treasury’s issuing each
+batch of guarantees. These charges represent the up-front premium on the
+guarantees issued, so the initial guarantee liability at fair value is measured at the
+fee charged. The guarantee liability is then reduced by the cumulative amount
+of income recognised in accordance with the principles of IFRS 15 Revenue from
+Contracts with Customers. This fee income is recognised on a straight-line basis
+over the period of the guarantee (seven years). Total future expected claims are
+estimated to be immaterial and lower than the carrying value of MGS guarantee
+liabilities, so no loss allowance is recognised.
+• Guarantees issued by the NWF93
+are subject to ongoing variable fees
+covering both undrawn commitments and drawn guarantees. Since no up-front
+premium is received, the initial guarantee liability measured at fair value is £nil –
+consequently, the guarantee liabilities are all subsequently measured at the value
+of the loss allowance representing total future expected claims. The fees received
+over the period of the guarantee vary in proportion to the amount of the
+guarantee facility drawn down by the beneficiary. Fee receivables and income are
+progressively recognised on a cash basis, since this is not materially different from
+the pattern in which fees are earned by the NWF’s taking on the variable amount
+of credit risk over time.
+• No fee is charged on the Sovereign Infrastructure Guarantee (SIG) issued by
+HM Treasury to the NWF. Total future claims under the SIG are expected to be
+immaterial, so no loss allowance is recognised and the value of the guarantee
+liability is £nil.
+92 Issued by HM Treasury and managed by the NWF
+93 Not including UK Guarantee Scheme contracts the NWF manages on behalf of HM Treasury.

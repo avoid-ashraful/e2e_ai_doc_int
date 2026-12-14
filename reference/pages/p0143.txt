@@ -1,0 +1,61 @@
+      Consolidated Statement of Comprehensive Net Expenditure
+      (SoCNE) for the period ended 31 March 2025
+
+
+                                                                   2024-25                              2023-24
+                                                                                         Core
+                                                             Core               Department & Departmental
+                                                      Department & Departmental     Agencies        Group
+      In £m                                  Note         Agencies       Group    (Restated)72  (Restated)
+      Income from sales of goods
+                                               2                  (48)              (48)               (47)               (47)
+      and services
+      Other operating income                   3                (286)              (538)              (228)             (598)
+      Total operating income                                    (334)              (586)              (275)             (645)
+      Staff costs                              5                   211                313              209                297
+      Operating costs                          6                2,070              2,081                319                331
+      Movement in provisions                   19                 652                833              (820)              (651)
+      Total operating
+                                                                2,933              3,227              (292)               (23)
+      expenditure
+      Net operating costs/
+                                                                2,599              2,641              (567)             (668)
+      (income) before financing
+      Finance income                           4                (286)               (561)              (621)             (816)
+      Finance expense                          4                     8               100                (14)                    3
+      Revaluation of financial
+                                               14             34,456             34,297             40,061             39,831
+      assets and liabilities
+      Net expenditure before tax                              36,777             36,477            38,859             38,350
+      Taxation                                                       –                56                   –                95
+      Total net expenditure
+                                                              36,777             36,533            38,859             38,445
+      after tax
+      Other comprehensive net
+      (income)/expenditure
+      Items that will not
+      be reclassified to net
+      operating expenditure
+      Net (gain)/loss on assets
+                                            SoCTE              (3,175)           (3,240)               (89)               (80)
+      recognised in reserves
+      Actuarial (gain)/loss on
+                                            SoCTE                    –                (7)                  –                69
+      pension scheme liabilities
+      Total other comprehensive
+                                                               (3,175)           (3,247)               (89)                (11)
+      net (income)/expenditure
+      Net comprehensive
+                                                              33,602             33,286            38,770             38,434
+      expenditure for the year
+
+      The notes on pages 147 to 215 and Annex C form part of these accounts.
+
+
+
+
+      72 Prior periods have been restated due to a change in the input data for the valuation of our equity investments. See
+          also Note 27 – Prior period restatements.
+
+
+142   HM Treasury Annual Report & Accounts 2024–25

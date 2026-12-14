@@ -1,0 +1,55 @@
+      reporting date. Foreign exchange gains and losses resulting from the restatement and
+      settlement of such transactions are recognised in the Statement of Comprehensive Net
+      Expenditure (SoCNE).
+
+
+      Revenue
+       Accounting Policy: Revenue recognition
+       Revenue is measured based on the consideration specified in a contract with
+       a customer and excludes amounts collected on behalf of third parties.
+       Revenue from contracts with customers recognised under IFRS 15 is shown in Note 2
+       – Income from sale of goods and services. The HM Treasury Group recognises
+       revenue when it transfers control over a product or service to a customer.
+       Note 4 – Finance income and expenses shows income to which HM Treasury is
+       entitled from the financial assets held under IFRS 9 Financial Instruments, covered
+       by accounting policies set out on page 164.
+       Note 3 – Other operating income shows income recognised in line with other
+       standards or for which IAS 8 Accounting Policies, Changes in Accounting Estimates
+       and Errors has been used to determine the most appropriate accounting policy to
+       serve as the basis for recognition, as discussed below.
+       IFRS 15 Revenue from contracts with customers is not applicable to Dormant
+       account monies received by Reclaim Fund Ltd. In the absence of a standard or
+       an interpretation that specifically applies to a transaction, other event or condition,
+       management has used its judgement in developing and applying an accounting
+       policy that results in information that is relevant and reliable in accordance with IAS 8
+       Accounting Policies, Changes in Accounting Estimates and Errors. The HM Treasury
+       Group recognises receipts from participants of dormant account monies, when it is
+       virtually certain that future economic benefits will flow to the Group and these
+       benefits can be measured reliably.
+       Insurance premiums are related to Pool Re’s principal activity, which is
+       reinsurance in respect of losses arising from damage to, or destruction of,
+       commercial property resulting from Acts of Terrorism within England, Wales
+       and Scotland. The HM Treasury Group has reviewed the nature of the reinsurance
+       business it transacts through Pool Re. It is satisfied that all reinsurance business
+       transfers significant insurance risk to the Group and meet the definition of insurance
+       contracts, as defined by IFRS 4 Insurance Contracts. All premiums recognised in line
+       with IFRS 4 within the SoCNE relate to standard insurance contracts.
+       (i) Premiums written
+       Premiums written relate to insurance contracts that begin during the year, together
+       with any difference between booked premiums for prior years and those previously
+       accrued. This includes estimates of premiums due but not yet notified to the Group.
+       Where written premiums are subject to subsequent adjustment, reductions are
+       made as soon as they are foreseen; however, potential increases are not recognised
+       until the amount can be determined with reasonable certainty. Additional or return
+       premiums are treated as adjustments to gross written premiums.
+       (ii) Unearned premiums
+       Unearned premiums represent the proportion of premiums written in the year that
+       relate to unexpired terms of policies in force at the reporting date, calculated on a
+       time apportionment basis. The unearned premiums calculation has been carried out
+       using the most appropriate basis available. This is considered to be the eighths basis,
+       which is used by Pool Re and widely in the insurance sector. This basis assumes that
+       the premium received for a particular quarter represents policies which begin, on
+       average, at the mid-point of the quarter. Thus 1/8 of the premium for the first quarter,
+       3/8 of the premium for the second quarter, 5/8 of the premium for the third quarter
+
+154   HM Treasury Annual Report & Accounts 2024–25

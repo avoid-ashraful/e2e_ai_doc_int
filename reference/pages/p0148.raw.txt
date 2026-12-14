@@ -1,0 +1,38 @@
+HM Treasury Annual Report & Accounts 2024–25
+Financial Statements
+147
+Notes to the Resource Accounts
+1. Statement of accounting policies
+1.1 Basis of preparation
+These financial statements have been prepared in accordance with the Government
+Financial Reporting Manual 2024-25 (FReM) and the Government Resources and
+Accounts Act 2000. The accounting policies contained in the FReM apply International
+Financial Reporting Standards (IFRS) as adapted and interpreted for public sector
+context. Where the FReM permits a choice of accounting policy, for the purpose of
+giving a true and fair view, the accounting policy which is judged to be most appropriate
+to the circumstances of HM Treasury group has been selected. The policies adopted by
+HM Treasury are described below and are included throughout.
+Accounting Policy:
+We have included signposting which would be helpful in understanding the nature
+of the financial information in the accounts:
+Information which provides more detail about transactions and balances.
+Provides further information regarding the key contractual terms and/or
+underlying mechanism which influence transactions or balances.
+HM Treasury is a UK government department, domiciled in the United Kingdom and its
+principal place of business is at 1 Horse Guards Road, London. The presentational and
+functional currency is pound sterling.
+1.2 Accounting convention
+These accounts have been prepared on an accruals basis under the historical cost
+convention, modified to account for the revaluation of land and buildings and certain
+financial instruments to fair value, as determined by the relevant accounting standards
+and the bespoke accounts direction issued by HM Treasury. The bespoke accounts
+direction directs HM Treasury to account for income received from the financial
+settlement of the EU Withdrawal Agreement within the consolidated group accounts,
+rather than in a trust statement. It also allows HM Treasury to apply IFRS 9 as adapted
+by the FReM to its shareholding in NatWest Group plc.
+1.3 Basis of consolidation
+These accounts consolidate core treasury and agencies and those entities which fall
+within the departmental boundary as defined in the FReM and listed in the Designation
+Order 2024-25 issued by HM Treasury.
+Transactions between entities included in the reporting boundary are eliminated on
+consolidation. All entities have a 31 March reporting date.

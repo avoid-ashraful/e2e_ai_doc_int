@@ -1,0 +1,48 @@
+Accountability Report
+HM Treasury Annual Report & Accounts 2024–25 131
+Key audit matter 4 – Existence and Valuation of Pool Reinsurance Company Limited’s (Pool
+Re’s) Financial Instruments
+Description of risk
+Pool Re receives premiums and invests these in a managed portfolio to generate returns and
+expand its asset base. Where claims are subsequently made under the reinsurance contracts
+Pool Re has issued, Pool Re is able to pay against these claims out of its investment portfolio,
+reducing the risk that the Departmental Group will need to call upon taxpayer funding via
+Supply to meet its liabilities.
+Included within note 18 – Group financial instruments – fair value, Pool Re’s investment portfolio
+as at 31 March 2025 is valued at £7.0bn in financial instruments, in large part corporate bonds
+and gilts, and these are material to the group. These assets are actively traded, with £7.8 billion
+of sales and £7.9 billion of purchases recorded in the 2024-25 financial year. The trading values
+are also many times the materiality for the Departmental Group. There is an inherent risk of
+material misstatement in relation to the valuation and existence of these assets, given their
+scale in context of the group financial statements.
+There is also a risk of material misstatement that the related disclosures in the Departmental
+Group financial statements, including those on financial risk and classification in the fair value
+hierarchy, may be inadequate or inaccurately prepared.
+How the
+scope of
+my audit
+responded
+to the risk
+I issued group audit instructions to the Pool Re component audit team, and
+reviewed the work performed in response. I directed my Pool Re audit team
+to complete testing which included:
+• Evaluating the design and implementation of controls over the existence
+and valuation of financial instruments in Pool Re’s investment portfolio.
+This included assessing those controls operating at service organisations,
+via review of service auditor reports, and Pool Re’s complementary controls;
+• Obtaining independent custodian statements for financial assets and
+reconciling these to investment manager reports and the general ledger
+to confirm the existence and completeness of the portfolio;
+• Recalculation of valuation of financial instruments held by Pool Re
+utilising third party pricing data and evaluating whether Pool Re have made
+appropriate judgments regarding their classification in the fair value hierarchy;
+• Reviewing samples of sales and purchases of corporate bonds and gilts to
+confirm they have been accurately recorded; and
+• Confirming that the related disclosures have been prepared accurately based
+on the underlying records and are complete.
+Key observations
+I have reviewed my component auditor’s work over financial instruments and
+the investment portfolio held by Pool Re. Based upon the work I directed my
+component audit team to complete, I am satisfied that the amounts recognised
+within the financial statements relating to the investment portfolio held by Pool
+Re are not materially misstated.

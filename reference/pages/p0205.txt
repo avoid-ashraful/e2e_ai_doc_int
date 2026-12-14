@@ -1,0 +1,65 @@
+      • The Group holds trade and other payables at amortised cost and financial guarantees
+        with a carrying value of £8,152m (2023-24: £5,341m).
+
+      The carrying amount for financial instruments on the Statement of Financial Position,
+      which are classified and measured at amortised cost, is considered to be a reasonable
+      approximation of fair value, except for the items in the table below:
+
+                                                                        2024-25                            2023-24
+                                                                   Carrying                           Carrying
+      In £m                                                           Value Fair Value                   Value Fair Value
+                     Group
+      Financial      Trade and Other Receivables                       2,262              2,313          2,891      2,997
+      Asset          Loans and investment                              1,929              1,865           935        952
+                     Core Department and Agencies
+      Financial      Trade and Other Receivables                        2,167             2,242          2,595      2,701
+      Asset          Loans and investment                                   996            996             155        156
+
+      For amortised cost assets, valuation techniques used to derive fair value would be
+      classed as Level 2 and 3 in the Fair Value hierarchy. Investment securities are valued
+      using information from pricing providers. Where pricing information is not available,
+      fair value for amortised cost assets are estimated by discounting expected future cash
+      flows using market interest rates. Expected future cash flows take account of estimated
+      future losses.
+
+      All financial assets and liabilities which are measured at fair value in the Statement of
+      Financial Position, after initial recognition, are categorised within the fair value hierarchy,
+      described below. The categorisation is based on the lowest level input that is significant
+      to the fair value measurement as a whole. In the year, various assets held by NWF were
+      transferred from level 2 into level 3, due to the changes in valuation techniques used to
+      derive the fair value. The valuation technique for these assets in previous years, ‘Price of
+      Recent Investment’ did not include unobservable inputs.
+
+      There are other assets that cannot be classified within the fair value hierarchy below
+      because the Government Financial Reporting Manual (FReM) requires them to be held
+      at historical cost. These amounts, £6m in 2024-25 (2023-24: £6m), are not shown in the
+      table on the basis of materiality.
+
+      Group
+                                                                                                     Level 2    Level 3
+      In £m                         2024-25    Level 1   Level 2 Level 3 2023-24          Level 1 (Restated) (Restated)
+      Financial assets: fair
+      value through OCI
+      Equity Investments              7,327      1,316     6,011       –      12,244       6,788          5,456         –
+      Financial assets: fair
+      value through SoCNE
+      Equity Investments              2,285       748       785     752           1,863      527            817       519
+      Loans and
+                                      5,709       799     4,613     297           5,545     2,135         3,410         –
+      Investment securities
+      Trade and
+                                      1,633         –        36    1,597      2,660               –         73      2,587
+      other receivables
+      Derivative
+                                         98         5        93        –             10           –          10         –
+      Financial Assets
+      Financial liabilities: fair
+      value through SoCNE
+      Trade and
+                                       (101)        –         –     (101)          (10)           –           –       (10)
+      other payables
+
+
+
+
+204   HM Treasury Annual Report & Accounts 2024–25

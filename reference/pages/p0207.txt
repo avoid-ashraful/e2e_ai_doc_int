@@ -1,0 +1,62 @@
+      Level 2 The value is determined using inputs other than quoted prices included within Level 1
+              that are observable for the asset and liability, either directly or indirectly.
+              Unlisted entities use net assets as a proxy for their fair value. Derivatives are calculated
+              by reference to underlying net asset value. Loans and investment securities are
+              estimated by discounting expected future cash flows using market interest rates.
+              Investment securities are based on prices that providers cannot guarantee are based
+              on actual trades in the market.
+              Net assets are considered to be a good proxy for fair value for unlisted entities
+              because the underlying assets of each entity are held at fair value with reference
+              either to market value or, when this is not available, discounted cashflows. The fair
+              value of the BEAPFF derivative is calculated by reference to the underlying net assets
+              which are all in turn measured at fair value with reference to market information or
+              discounted cashflows.
+              Receivables held at fair value through profit and loss are recognised in respect of
+              Article 145 “European Coal and Steel Community in liquidation”, and Article 146 “Union
+              investment in the European Investment Fund” of the EU Withdrawal Agreement. These
+              are fixed tranches of payments of the UK’s share of EU assets as at 31 December 2020.
+              The fair value of the financial assets have been estimated on the basis of the value of
+              the instruments as reported in the EU’s annual accounts, discounted at the financial
+              instrument rate set by HM Treasury under the Government Financial Reporting Manual
+              (FReM) to account for the timing of the cash flows as specified under the articles.
+              For corporate bonds, emerging market government and semi-government bonds,
+              asset backed securities, loans, mutual funds and over the counter (OTC) derivatives
+              that have no active market, fair value is established using a valuation technique.
+              The techniques applied incorporate relevant information and reflect appropriate
+              adjustment for the risks of the instrument. These valuation techniques maximise the
+              use of observable market data where available and rely as little as possible on entity
+              specific estimates.
+      Level 3 Values are not based on observable market data or have significant unobservable
+              inputs.
+              Portfolio equity investments measured at fair value through profit and loss use
+              a variety of market standard valuation techniques including non-public net asset
+              valuation, earnings multiples with reference to comparable companies, discounted
+              cashflows, industry valuation benchmarks and scenario analysis. Further detail on
+              these valuation techniques will be published in Pool Re and NWF’s annual reports
+              and accounts.
+              Receivables and payables held at fair value through profit and loss are recognised in
+              respect of Article 136 “Provisions applicable after 31 December 2020 in relation to own
+              resources”, Article 140 “Outstanding Commitments”, Article 141 “Fines decided upon
+              before or on 31 December 2020”, Article 143 “Contingent financial liabilities related to
+              loans for financial assistance, European Fund for Strategic Investments (EFSI), European
+              Fund for Sustainable Development (EFSD) and the external lending mandate”, and
+              Article 144 “Financial Instruments under direct or indirect implementation financed by
+              the programmes of the 2014-20 Multiannual Financial Framework MFF or under earlier
+              financial perspectives” of the EU Withdrawal Agreement. The fair value of the financial
+              assets and liabilities have been estimated on the basis of the value of the instruments
+              in the reporting period received under the Withdrawal Agreement and other relevant
+              available information from the EU’s annual accounts and associated EU policy
+              documentation for the instruments. Forecast future cash flows are discounted at the
+              financial instrument rate set by HM Treasury under the Financial Reporting Manual to
+              account for the timing of the cash flows as specified under the articles. Sensitivity to
+              valuation inputs are outlined in Note 15 – EU Financial Settlement
+
+      The Group assesses the need for transfers between levels in the hierarchy by
+      considering whether a lack of observable information existed for factors relevant to
+      the value of its instruments. During the year, the Group transferred various assets from
+      level 2 into level 3, due to the changes in valuation techniques used to derive the fair
+      value. The valuation technique for these assets in previous years did not include
+      unobservable inputs.
+
+
+206   HM Treasury Annual Report & Accounts 2024–25

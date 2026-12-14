@@ -1,0 +1,85 @@
+HM Treasury Annual Report & Accounts 2024–25 114
+Q: Sale of Shares
+Due to potential market sensitivity, no
+estimate for NatWest share sale income
+is included in the HM Treasury Estimate
+in advance of it being earnt. The 2024-25
+budget figure is therefore income to 31
+October, as included at Supplementary,
+with the variance relating to sales in the
+remainder of the financial year.
+X: National Wealth Fund
+See above.
+66 The Consolidated Fund is where most public money is held and from where it is distributed, under the authority
+of Parliament, to fund government activities.
+Y: Pool Reinsurance Company
+Limited “Pool Re”
+Pool Re’s Capital AME budget provided
+for a net purchase of debt and equity
+securities of £86m. This was based on
+forecasted cash requirements, with
+variances arising from factors such as
+the performance of Pool Re’s investment
+fund. The final outturn was £33 million
+of income, reflecting a net sales position
+rather than a net purchase.
+SOPS2 Reconciliation of outturn to net operating
+expenditure (in £000’s)
+Item Note
+Outturn
+total
+2024-25
+Prior Year
+Outturn
+Total
+2023-24
+Total Resource outturn SOPS 1.1 34,945,999 38,547,157
+Add: Capital Provisions 117,734 111,908
+Non-budget Commitments 1,277,467 –
+Capital grants distributed 455,667
+Capital Research 190 467
+Call of Guarantees 1,059 12
+Total 1,852,317 112,387
+Less: Income payable to the Consolidated Fund (264,626) (214,641)
+Total (264,626) (214,641)
+Net Operating Expenditure in Consolidated
+Statement of Comprehensive Net Expenditure
+SoCNE 36,533,490 38,444,903
+HM Treasury uses one system to plan
+and track spending (the budgeting
+framework) and another system for
+official financial reporting (IFRS).
+These two systems work in similar ways,
+but there are some important differences
+between them, because of this, we
+provide a reconciliation that helps show
+how the spending figures in our budget
+reports match up with the numbers in
+our financial statements. This makes it
+clear how the money we plan to spend
+compares to what is reported in our
+annual accounts. Some examples of this
+are included below:
+Capital grants are accounted for as
+expenditure in the financial statements
+but are budgeted for as CDEL. The capital
+grants arising from provisions are Help
+to Buy ISA bonus payments which are
+charged against Capital AME within the
+SOPS capital outturn.
+When HM Treasury issues a financial
+guarantee (a promise to pay if certain
+events happen), the expected cost is
+included in the budget as Resource
+Annually Managed Expenditure (Resource
+AME) and shown as expenditure in the
+financial statement at that time. If the
+guarantee is actually needed and the
+government has to pay out (the guarantee
+is “called”), the earlier cost in Resource
+AME is cancelled, and the actual payment
+is recorded as Capital AME instead.
+Income payable to the Consolidated
+Fund66
+does not appear within the
+budgetary framework but is accounted

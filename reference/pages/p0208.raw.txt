@@ -1,0 +1,32 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 207
+Provisions, contingent liabilities
+and contingent assets
+The accounting policies set out in this section are applicable to balances included
+in Notes 15 – EU Financial Settlement 19 – Provisions 20 – Contingent assets
+21 – Contingent liabilities
+Accounting Policy: Provisions
+HM Treasury recognise a provision when there is:
+• a present obligation arising from past event
+• it is probable that a transfer of economic benefits will be required, and
+• a reliable estimate can be made.
+Where the future payment amount is unknown, provisions are set at a level which
+covers the best estimate of the number of future payments and the average
+payment amount. In calculating provisions, future payments may be subject to
+discount rates depending on the expected timing of cash flows and whether the
+impact of discounting is material. Provisions are calculated using the best available
+information, but the actual utilisations may differ from expectations.
+Accounting Policy: Contingent Liabilities
+HM Treasury disclose a contingent liability in the notes to the accounts when there is:
+• a possible obligation arising from a past event, the existence of which will be
+confirmed by the occurrence or non-occurrence of one or more uncertain future
+events, or;
+• a present obligation arising from a past event but it is not recognised because
+either an outflow of economic benefits is not probable to settle the obligation,
+or the amount of the obligation cannot be reliably estimated.
+Accounting Policy: Contingent Assets
+HM Treasury discloses a contingent asset in the notes to the accounts when there
+is a possible asset whose existence will be confirmed by the occurrence or non-
+occurrence of one or more uncertain future events, not wholly within the control
+of HM Treasury. Where the time value of money is material, contingent liabilities
+and assets are stated at discounted amounts.

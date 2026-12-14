@@ -1,0 +1,54 @@
+      included FReM alignment adjustments from IFRS 17 Insurance contracts to IFRS 4
+      Insurance contracts. As a result, the figures in this report will not directly align to Pool
+      Re’s Annual Report. In 2025-26 these adjustments will be removed.
+
+      The current retrocession agreement between HM Treasury and Pool Re83 in 2022 and
+      later amended in 2024 is under the scope of IFRS 4. The new retrocession agreement,
+      which comes into effect on the 1st April 2025, still makes funding available should Pool
+      Re’s own resources be insufficient to pay out on claims it receives. This will be in the
+      scope of IFRS 17 Insurance Contracts.
+
+      HM Treasury has reviewed this contract alongside the new Standard and has begun
+      an impact assessment exercise. HM Treasury has also completed a commission, across
+      the department and group and concluded that the majority of contracts were out of
+      the scope of IFRS 17. HM Treasury will conclude its full assessment over the next
+      financial year.
+
+      The HM Treasury Group has assessed the impact that the application of IFRS 17
+      Insurance contracts will have on the comprehensive net expenditure for the financial
+      year ending 31 March 2025 and on the statement of financial position at that date.
+      The figures below represent HM Treasury’s current best estimate of the IFRS 17 impact
+      for existing insurance contracts as at 31 March 2025. The full impact of IFRS 17 will be
+      known once the assessment is complete for all contracts.
+
+      The Standard would decrease total group assets 2024–25 by £100m and decrease total
+      group liabilities by £89m.
+
+      The standard will be applied retrospectively.
+
+      Comprehensive Net Expenditure (SoCNE) for the period ended 31 March 2025
+      Group
+                                                                        As stated                                As restated
+      In £m                                                          under IFRS 4        Adjustments           under IFRS 17
+      Insurance premiums                                                       (263)                     263               –
+      Insurance revenue                                                             –               (263)              (263)
+      Total operating income                                                   (263)                       –           (263)
+      Reinsurance expense                                                         49                       –             49
+      Other operating expenditure                                                   3                    (3)               –
+      Insurance service expenditure                                                 –                      3               3
+      Total operating expenditure                                                 52                       –              52
+      Net comprehensive expenditure for the year                                (211)                      –            (211)
+
+      £263m previously presented as other operating income (Insurance premiums)
+      reclassified as Insurance revenue.
+
+      Operating expenditure related to insurance activities (£3m) are reclassified as Insurance
+      service expenditure.
+
+
+
+
+      83 For further details of the retrocession agreement see Note 17 – Financial and Insurance risk.
+
+
+150   HM Treasury Annual Report & Accounts 2024–25

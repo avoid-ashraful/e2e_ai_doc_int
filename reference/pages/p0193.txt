@@ -1,0 +1,50 @@
+      An appreciation of Sterling against the Euro results in the value of the EU
+      financial settlement decreasing. A depreciation of Sterling has the opposite effect.
+      This models a depreciation of 1% from the 31 March 2025 exchange rate (GBP 1: EUR
+      1.20). The exchange rate exposure is unhedged and payment obligations will be met
+      through funds provided by Parliament, through the Supply process.
+
+      Liquidity risk and credit risk
+      The EU is the UK’s (HM Treasury’s) counterparty to the cash flows arising from all
+      financial instruments recognised in respect of the EU Withdrawal Agreement, and is
+      AAA rated. Liquidity and credit risks are immaterial. The timing of EU related provisions,
+      liabilities and assets are set out in the summary table included on page 182.
+
+
+      16. Financial guarantees
+       Accounting Policy: Financial guarantees
+       HM Treasury and the National Wealth Fund (NWF) issue financial guarantee
+       contracts to support significant infrastructure projects and individual homeowners.
+       Financial guarantee contracts (guarantees) require the issuer (HM Treasury or
+       the NWF) to make specified payments to reimburse lenders in the event that
+       beneficiaries (companies undertaking infrastructure projects or owners of
+       mortgaged properties) fail to make payment when due.
+       Upon issue of a guarantee, a financial liability is recognised at fair value. HM Treasury
+       and NWF guarantees are issued to unrelated parties in stand-alone arm’s-length
+       transactions, with the exception of the Sovereign Infrastructure Guarantee (SIG).
+       So the fair value of the liability at inception is measured at the amount of up-front
+       premium received, which in some cases is £nil. The initial guarantee liability is
+       subsequently measured at the amount initially recognised less, when appropriate,
+       the cumulative amount of income recognised in accordance with the principles
+       of IFRS 15 Revenue from Contracts with Customers, unless this carrying amount
+       is exceeded by total losses (see below).
+       Total losses on issued guarantees comprise the following (taking into account default
+       events and claims on the guarantee that are possible either within the 12-month
+       period after the reporting date or else within the expected lifetime of the guarantee,
+       depending on whether or not there has been a significant increase in credit risk in
+       the guarantee since initial recognition):
+
+       • the level of expected payments of future claims on guarantees issued to date;
+         plus fees due in accordance with issued guarantees which are not expected to
+           be received.
+       Where total losses are expected to exceed the value initially recognised for the
+       guarantee liability (or, for guarantees where the value initially recognised is £nil
+       and where total losses are expected to be material, or there are actual claims),
+       a probability-weighted estimate of such losses is recognised as a loss allowance
+       in expenditure and, as appropriate, a corresponding increase in the guarantee liability
+       or reduction in the fee receivable.
+
+
+
+
+192   HM Treasury Annual Report & Accounts 2024–25

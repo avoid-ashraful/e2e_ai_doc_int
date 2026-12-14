@@ -1,0 +1,43 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 213
+Financial Risk from commitments:
+Currency risk – Future cash flows relating to the EBRD share purchase is denominated
+in Euros. The sterling value will be sensitive to changes in the Sterling/Euro exchange rate.
+23. Third Party Assets
+The FCA collects the Economic Crime Levy from its regulated population under section
+59 of the Finance Act 2022, and is required to pay these receipts to the Consolidated
+fund after deduction of reasonable collection costs.
+In the prior year HM Treasury held these funds, on behalf of FCA, in advance of their
+transfer to the Consolidated Fund. Economic Crime Levies collected by HMRC and the
+Gambling Commission did not and will not pass through HM Treasury. They are passed
+to the Consolidated Fund by HMRC and the Department for Culture, Media and Sport
+respectively. These funds were excluded from the balance sheet in the prior year as they
+are not an assets of HM Treasury, and are held in trust on behalf of the FCA.
+In £m 2024-25 2023-24
+Balance at 1 April 7 –
+Economic Crime Levy received from FCA – 72
+Paid to the Consolidated Fund (7) (65)
+Balance at 31 March – 7
+24. Related party transactions
+The entities listed in Note 1.3 – Basis of Consolidation, are regarded as related parties to
+HM Treasury.
+In line with the Government Financial Reporting Manual (FReM), the Bank of England,
+the Royal Mint and Local Partnerships are not consolidated, though their share capital
+is either wholly owned or partially owned by HM Treasury. HM Treasury’s equity interests
+are shown within Note 11 – Equity investments. Dividends received from NatWest are
+material and are recorded in the Statement of Comprehensive Net Expenditure (SoCNE).
+NatWest participate in the ‘Help to Buy: ISA scheme’ on an arm’s length basis and
+pay fees which are also recognised as income in HM Treasury’s financial statements.
+NatWest also participates in the Dormant Assets Scheme on an arm’s length basis,
+which transfers dormant account funds to the Reclaim Fund Ltd and recognised as
+income in HM Treasury’s Group financial statements. NatWest also has agreed a £400m
+financial guarantee from the National Wealth Fund to cover a series of new loans
+provided by NatWest Group to registered providers for the retrofit of social housing
+stock in the UK, which is provided on an arms length basis with the fees recognised
+as income in HM Treasury’s Group financial statements.
+In addition, HM Treasury and its Group entities have transactions with other government
+departments and central government bodies.
+No minister, board member, key manager or other related party has undertaken any
+material transaction with HM Treasury during the year.
+Details of compensation for key management personnel can be found in the
+Remuneration Report on page 84.

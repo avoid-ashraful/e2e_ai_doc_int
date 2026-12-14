@@ -1,0 +1,67 @@
+                                                                                              Financial Statements
+
+
+
+  Financial assets at Fair Value Through Profit or Loss (FVTPL)
+  Financial assets are measured initially at fair value plus transaction costs unless
+  measured at fair value through profit or loss, in which case transaction costs are
+  charged to net expenditure for the year. Financial assets measured at FVTPL includes
+  derivatives and loans and debt instruments, which are not classified as amortised
+  cost. There are also some equity investments, where an irrevocable election has
+  not been made on initial recognition to recognise subsequent changes in FVOCI.
+  Judgements made regarding classification are discussed in Notes 11 – Equity
+  investments and 12 – Loans and investment securities.
+  Expected Credit Loss– Amortised cost assets
+  An allowance for estimated impairment on amortised cost assets is based on the
+  expected credit loss (ECL). The ECL is charged to the SoCNE and reduces the carrying
+  value in the Statement of Financial Position (SoFP). Each financial asset is categorised
+  as ‘stage 1’, ‘stage 2’ or ‘stage 3’ depending on whether there has been a default
+  event or a significant increase in credit risk since initial recognition. See the diagram
+  below for further information:
+
+                                                    Financial Asset
+
+
+
+
+                Stage 1                                  Stage 2                                Stage 3
+
+
+
+
+     Assets for which there                    Assets for which there
+     has been no significant                   has been a significant
+                                                                                         Assets which are in
+      increase in credit risk                  increase in credit risk
+                                                                                               default
+         since the asset's                        since the asset's
+            origination                              origination
+
+
+
+
+                                                                                         Impairment provision
+                                                                                          reflects full lifetime
+     Impairment provision                      Impairment provision                       expected losses and
+      reflects the next 12                      reflects full lifetime                     interest income is
+    months’ expected losses                       expected losses                          recognised only in
+                                                                                        respect of the balance,
+                                                                                           net of impairment
+
+
+  For trade receivables, contract receivables and lease receivables, the HM Treasury
+  Group recognises impairment losses using the simplified approach as required by
+  FReM. Under this approach, a lifetime ECL is recognised for all assets.
+  The amount of any impairment is measured as the difference between the asset’s
+  carrying amount and the present value of estimated future cash flows taking
+  account of potential defaults.87 The present value of estimated future cashflows is
+  based on a probability-weighted evaluation of a range of possible outcomes, based
+  on historic, current and forward-looking information.
+
+
+
+
+87 Discounted at the effective interest rate applicable at the inception of the loan.
+
+
+                                                                          HM Treasury Annual Report & Accounts 2024–25   165

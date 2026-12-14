@@ -1,0 +1,58 @@
+      Credit risk
+      There is minimal credit risk arising on the indemnity itself because BEAPFF is wholly
+      owned by the Bank of England and the value of the indemnity on wind up will be equal
+      to the cash held in the company.
+
+      Liquidity risk
+      Liquidity risk is the risk that the Group is unable to meet its payment obligations
+      associated with its financial liabilities as they fall due.
+
+      HM Treasury is required to make payments to the BEAPFF when the BEAPFF’s short-
+      term cash needs are greater than its cash reserves. This happens if losses arise from gilt
+      sales and redemptions below the initial purchase price funded by the bank loan or the
+      Bank Rate exceeds the coupon rate for the gilt holdings.91
+
+      Due to the magnitude of the financial stability interventions, liquidity requirements can
+      fluctuate significantly. HM Treasury’s liquidity management controls include monitoring
+      cash flows to ensure that daily cash requirements are met. Assessing the net cash
+      requirement on a regular basis and reporting this to Parliament through Estimates.
+      HM Treasury is not exposed to significant liquidity risk because it can apply for
+      Parliamentary approval for additional cover to pay for any liquidity gap.
+
+
+      14. Revaluation of financial assets and liabilities
+          in the SoCNE
+                                                    2024-25                   2023-24
+                                                   Core                      Core
+                                            Department & Departmental Department & Departmental
+      In £m                                     Agencies       Group      Agencies       Group
+      Fair value (gain)/loss
+                                                      34,842              34,699              40,306         40,212
+      on derivatives
+      Fair value (gain)/loss on
+      financial assets and liabilities
+                                                        (420)               (436)               (289)         (425)
+      held at fair value through
+      profit or loss (FVTPL)
+      FX movements on
+      financial instruments                                34                  34                  44           44
+      held at amortised cost
+      Total                                           34,456              34,297              40,061         39,831
+
+
+
+               For an explanation of the change in the fair value on derivatives refer to Note 13
+               – Derivatives.
+
+               The fair value gain in financial assets held at FVTPL primarily relates to
+               elements of the EU Financial Settlement. See also Note 15 – EU Financial
+               Settlement, Note 7 – Trade and other receivables, Note 11 – Equity
+               investments and Note 9 – Trade and other payables.
+
+
+
+
+      91 As the interest falling due on the APF loan exceeds the interest earned from the coupon payments.
+
+
+180   HM Treasury Annual Report & Accounts 2024–25

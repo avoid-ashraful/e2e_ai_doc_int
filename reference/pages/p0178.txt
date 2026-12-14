@@ -1,0 +1,63 @@
+                                                                           Financial Statements
+
+
+
+12.2 Below market rate loan commitments
+                                           2024-25                   2023-24
+                                          Core                      Core
+                                   Department & Departmental Department & Departmental
+In £m                                  Agencies       Group      Agencies       Group
+ERA loan commitments                       1,278        1,278                  –                   –
+Total                                      1,278        1,278                  –                   –
+Current                                      753          753                  –                   –
+Non-current                                  525          525                  –                   –
+
+
+13. Derivatives
+                                           2024-25                   2023-24
+                                          Core                      Core
+                                   Department & Departmental Department & Departmental
+In £m                                  Agencies       Group      Agencies       Group
+Balance at 1 April                     (173,389)    (173,404)          (177,632)         (177,587)
+Cash movements                            36,323       36,271           44,549             44,395
+Fair value gain/(loss) (Note 14)        (34,842)     (34,699)          (40,306)            (40,212)
+Balance at 31 March                    (171,908)     (171,832)        (173,389)         (173,404)
+Current derivative
+                                               –           98                  –                  10
+financial assets
+Current derivative
+                                        (171,908)    (171,930)         (173,389)          (173,414)
+financial liabilities
+
+
+        £171.9bn (2023-24: £173.4bn) is attributable to the Bank of England Asset
+        Purchase Facility Fund Ltd (BEAPFF) derivative liability. Pool Re holds derivative
+        assets of £98m (2023-24: £10m) and £22m of derivative liabilities (2023-24:
+        £25m).
+
+        The BEAPFF is a wholly owned subsidiary of the Bank of England that was
+        set up to implement quantitative easing in the UK at the direction of the
+        Bank’s Monetary Policy Committee (MPC) under its statutory responsibilities.
+        The BEAPFF purchased UK government gilts and corporate bonds from the
+        secondary market. This was financed by the creation of central bank reserves
+        which were loaned from the Bank of England to the BEAPFF – with a maximum
+        authorised size as of 31 March 2025 of £655bn. The Bank is currently unwinding
+        the BEAPFF, reducing the assets and liabilities held in the fund, through a
+        programme of gilt sales. As assets held in the APF mature, or are sold back to
+        the market, the proceeds are used to repay the Bank of England loan originally
+        used to purchase those assets. Further information can be found in BEAPFF’s
+        Annual Report and Accounts and the Asset Purchase Facility Quarterly Reports.
+ HM Treasury provides an indemnity to the Bank of England for any losses and entitles
+ HM Treasury to any profits, which arise from operating the BEAPFF.
+ The indemnity is a derivative, and it is valued based on the difference between
+ the fair value of the BEAPFF’s assets and liabilities (excluding the indemnity itself)
+ at 31 March prices. This represents the theoretical amount due from HM Treasury to
+ the BEAPFF at 31 March if all assets were sold at current prices on that date and the
+ current unrealised losses based on market valuations were therefore crystallised,
+ resulting in an immediate shortfall of cash that would be paid from HM Treasury
+ to BEAPFF to settle the Bank of England loan.
+
+
+
+
+                                                        HM Treasury Annual Report & Accounts 2024–25   177

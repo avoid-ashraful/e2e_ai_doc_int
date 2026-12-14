@@ -1,0 +1,19 @@
+{
+ "_about": "Manual review (by viewing every embedded raster image of the publisher PDF, and by comparing an independent Tesseract OCR of the SUPPLIED pages with the native text) of where visible text is NOT in the native text layer. Pages with raster images that are not listed under image_text=present were viewed and contain no legible text (portraits, building photos, pictogram icons, soft masks).",
+ "1": {"image_text": "none", "outlined_text": "present", "note": "Cover photo has no text. The 'HM Treasury' crest wordmark (top left) is vector artwork, not in the text layer."},
+ "12": {"image_text": "present", "note": "Photo: small lettering on a red backdrop banner behind the lectern; incidental, not document content."},
+ "27": {"image_text": "present", "note": "Photo of a museum interior with signage and display screens; incidental."},
+ "29": {"image_text": "present", "note": "Photo of banknotes ('Bank of England', '50', '10', 'Five Pounds'); incidental."},
+ "36": {"image_text": "present", "note": "Photo of the Budget red book cover ('AUTUMN BUDGET 2024 / FIXING THE FOUNDATIONS TO DELIVER CHANGE'); incidental."},
+ "38": {"image_text": "present", "note": "Photo with a partial 'MUSEUM' banner and a school-jumper crest; incidental."},
+ "46": {"image_text": "present", "note": "Photo of banknote sheets on a press (blurred print); incidental."},
+ "142": {"image_text": "present", "note": "Photo of a telephone box ('TELEPHONE'); incidental."},
+ "218": {"image_text": "present", "note": "Photo of the Budget box with small gold lettering; incidental."},
+ "238": {"image_text": "present", "note": "Photo of an open statute book (Exchequer and Audit Departments Act 1921) with legible printed text; Tesseract reads ~125 words here that are not in the native layer."},
+ "240": {"image_text": "none", "outlined_text": "present", "note": "Figure 14: the 'HM Treasury', 'HM Government' and 'Department for Work & Pensions' logo wordmarks are vector artwork, not in the text layer."},
+ "5": {"image_text": "none"}, "8": {"image_text": "none"}, "10": {"image_text": "none"}, "16": {"image_text": "none"},
+ "17": {"image_text": "none"}, "19": {"image_text": "none"}, "32": {"image_text": "none"}, "33": {"image_text": "none"},
+ "34": {"image_text": "none"}, "40": {"image_text": "none"}, "50": {"image_text": "none"}, "56": {"image_text": "none"},
+ "57": {"image_text": "none"}, "61": {"image_text": "none"}, "62": {"image_text": "none"}, "63": {"image_text": "none"},
+ "64": {"image_text": "none"}, "99": {"image_text": "none"}, "100": {"image_text": "none"}, "101": {"image_text": "none"}
+}

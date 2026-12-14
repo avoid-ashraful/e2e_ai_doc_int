@@ -1,0 +1,42 @@
+      8.      Cash and cash equivalents
+       Accounting Policy: Cash and cash equivalents
+       Cash and cash equivalents include cash in hand and deposits held with
+       financial institutions.
+       Highly liquid investments that are readily convertible to known amounts of cash
+       and which are subject to an insignificant risk of change in value are also included.
+       Such investments are normally those with less than 3 months’ maturity from the
+       date of acquisition.
+
+
+                                                   2024-25                   2023-24
+                                                  Core                      Core
+                                           Department & Departmental Department & Departmental
+      In £m                                    Agencies       Group      Agencies       Group
+      Balance at 1 April                             2,545     3,483         1,396            1,979
+      Net change in cash balance
+                                                     3,584     3,532         1,149            1,504
+      and cash equivalent balances
+      Total                                          6,129      7,015       2,545         3,483
+      The following balances were
+      held at 31 March
+      Government Banking Service                     6,129      6,215       2,545             2,658
+      Bank of England                                    –       427            –              471
+      Commercial banks, cash in
+                                                         –       373            –              354
+      hand and cash equivalents
+      Total                                          6,129      7,015       2,545         3,483
+
+
+
+              Cash and cash equivalents includes £62m (2023-24 (Restated): £4m)
+              of encumbered cash collateral positions in respect of foreign exchange
+              derivative contracts held by Pool Re at year end.
+
+
+      Detail on cash movements can be found in the Consolidated Statement
+      of Cashflows (SoCF)
+
+
+
+
+160   HM Treasury Annual Report & Accounts 2024–25

@@ -1,0 +1,37 @@
+HM Treasury Annual Report & Accounts 2024–25 112
+SOPS1.2 Analysis of capital outturn by Estimate line (in £000’s)
+Type of spend (Capital)
+Outturn Estimate Outturn vs
+Estimate,
+saving/(excess)
+Prior Year
+Outturn Total
+2023-24 Gross Income Net total Total Virements
+Total inc.
+virements
+Spending in Departmental Expenditure Limits (DEL)
+Voted expenditure
+A Core Treasury 753,698 (67) 753,631 756,332 – 756,332 2,701 823
+B Debt Management Office 332 – 332 610 – 610 278 323
+C Government Internal Audit Agency 26 – 26 30 – 30 4 44
+F IUK Investments Limited (net) – – – 1 – 1 1 –
+G IUK Investments Holdings Limited (net) – – – 1 – 1 1 –
+J National Infrastructure Commission 195 (3) 192 700 – 700 508 475
+K UK Government Investments Limited (Net) – – – – – – – 205
+L National Wealth Fund (net) 11,121 – 11,121 11,800 – 11,800 679 (775)
+Total voted DEL 765,372 (70) 765,302 769,474 – 769,474 4,172 1,095
+Total spending in DEL 765,372 (70) 765,302 769,474 – 769,474 4,172 1,095
+Spending in Annually Managed Expenditure (AME)
+Voted expenditure
+Q Sale of shares – (8,155,898) (8,155,898) (4,306,702) – (4,306,702) 3,849,196 (3,484,371)
+R Assistance to financial institutions, businesses and individuals 36,322,915 – 36,322,915 36,322,916 – 36,322,916 1 44,548,944
+– Loans to Ireland – – – – – – – –
+S Royal Household (net) 10,975 – 10,975 3,067 7,908 10,975 – 4,100
+U Help to Buy Schemes 117,734 – 117,734 128,000 (7,908) 120,092 2,358 111,908
+V EU Withdrawal Agreement Financial Settlement – (250,818) (250,818) (250,818) – (250,818) – (260,000)
+W Reclaim Fund Ltd (net) 136,104 – 136,104 148,266 – 148,266 12,162 (117,882)
+X National Wealth Fund (net) 1,147,503 – 1,147,503 1,939,000 – 1,939,000 791,497 603,837
+Y Pool Reinsurance Company (net) (32,354) – (32,354) 86,138 – 86,138 118,492 25,662
+Total voted AME 37,702,877 (8,406,716) 29,296,161 34,069,867 – 34,069,867 4,773,706 41,432,198
+Total spending in AME 37,702,877 (8,406,716) 29,296,161 34,069,867 – 34,069,867 4,773,706 41,432,198
+Total Capital 38,468,249 (8,406,786) 30,061,463 34,839,341 – 34,839,341 4,777,878 41,433,293

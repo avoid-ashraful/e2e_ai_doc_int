@@ -1,0 +1,54 @@
+                                                                                            Financial Statements
+
+
+
+10. Net pension asset
+Defined benefit schemes
+                                                                                         Departmental Group
+In £m                                                                                     2024-25     2023-24
+Reconciliation of fair value employer assets
+Balance at 1 April                                                                             1,424          1,515
+Interest income                                                                                   67               70
+Contributions paid by employer                                                                      1                11
+Introduction of insured pensioner liabilities                                                       –                –
+Remeasurements:
+–   Return on plan assets excluding interest income                                             (153)         (120)
+Administrative expenses                                                                           (6)              (6)
+Benefits paid from plan                                                                          (54)          (46)
+Balance at 31 March                                                                            1,279         1,424
+Reconciliation of defined benefit obligations
+Balance at 1 April                                                                            (1,093)        (1,116)
+Interest cost                                                                                    (51)              (51)
+Introduction of insured pensioner liabilities                                                       –                –
+Remeasurements:
+–   effect of GMP equalisation                                                                      –                –
+–   effect of changes in demographic assumptions                                                  29                 3
+–   effect of changes in financial assumptions                                                   124                22
+–   effect of experience adjustments                                                                9                3
+Transfer payments                                                                                   –                –
+Benefits paid from plan                                                                           54               46
+Balance at 31 March                                                                            (928)        (1,093)
+Closing net pension assets                                                                       351               331
+
+The above table shows a reconciliation of the net pension asset for the UKAR and
+Royal Household defined benefit pension schemes. Further details of these schemes,
+including valuation assumptions for the defined benefit schemes, are included in their
+respective annual report and accounts.86
+
+
+         The Royal Household operate funded defined benefit schemes. The amount
+         recognised in the Statement of Financial Position is a net asset of £0.5m
+         (2023‑24: net asset of £0.5m).
+         UKAR operate several retirement benefit plans for the former employees of
+         Northern Rock (NRAM) and Bradford & Bingley (B&B), including defined benefit
+         pension plans and post-retirement healthcare benefits. The current service cost
+         of the HM Treasury Group’s defined benefit schemes is £nil (2023-24: £nil), as
+         the UKAR schemes are now closed to future service accrual.
+
+
+
+
+86 https://www.ukar.co.uk/financial-reporting/ and https://www.royal.uk/media-centre/financial-reports
+
+
+                                                                       HM Treasury Annual Report & Accounts 2024–25       163

@@ -1,0 +1,48 @@
+Annexes
+HM Treasury Annual Report & Accounts 2024–25 219
+In £m
+Outturn Budget
+2020-21 2021-22 2022-23 2023-24 2024-25 2025-26
+Resource AME
+Core Treasury – 11 (9) (12) – 2
+Debt Management Office – – – 3 3 4
+Provisions 234 (516) (397) 237 (193) –
+UK Circulating Coinage 9 17 11 1 3 19
+Investment in the
+Royal Mint
+2 (6) (6) 1 – –
+Financial Stability 44,520 47,220 137,220 39,774 34,690 40,700
+Sovereign Grant 88 103 107 89 85 128
+Pool Reinsurance Company – – (65) (345) (276) (212)
+Reclaim Fund Ltd (17) (9) (50) (88) (14) (31)
+UK Asset Resolution 34 51 – 1 4 25
+Help to Buy Schemes 7 7 6 3 (15) (7)
+National Wealth Fund – (131) (23) 17 24 (5)
+EU Withdrawal Agreement
+Financial Settlement
+(2,385) 4,825 (4,322) (1,503) 290 –
+Non voted: Royal
+Household Pensions
+4 4 4 5 5 5
+Total Resource AME 42,496 51,576 132,476 38,183 34,606 40,628
+Total Resource DEL
+and AME (net)
+42,816 51,964 132,787 38,547 34,946 41,055
+of which:
+DEL Depreciation 4 4 9 8 8 –
+Note: data for years beyond 2024-25 is not held, so only 5 historic years and one future year is included.
+Resource DEL
+Resource DEL in Core Treasury peaked in 2021-22 predominantly due to a payment
+of £114.3m, in relation to the London Capital and Finance Compensation Scheme.
+The budget for 2025-26 incorporates the baseline costs associated with the expansion
+of the National Wealth Fund (NWF), as well as the transfer of the budget for the National
+Infrastructure and Service Transformation Authority (NISTA) to HM Treasury.
+Resource AME
+Financial stability comprises fair value movements in derivatives, changes to financial
+stability provisions, fees and interest arising from financial stability interventions and
+impairments of financial instruments.
+EU Withdrawal Agreement Financial Settlement includes the movements in provisions
+and receivables recognised for the UK’s share of EU’s assets and liabilities following the
+UK’s exit from the European Union.
+Provisions relate primarily to bonus payments under the Help to Buy ISA scheme, and
+the Equitable Life Payment Scheme.

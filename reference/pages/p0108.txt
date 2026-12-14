@@ -1,0 +1,54 @@
+                                                                         Accountability Report
+
+
+
+ Figure 13: The budgeting system
+
+                                    Total Managed
+                                   Expenditure (TME)
+
+
+
+          Annually Managed                                    Departmental
+          Expenditure (AME)                               Expenditure Limit (DEL)
+
+
+
+       Resource          Capital                         Resource             Capital
+         AME              AME                              DEL                 DEL
+
+
+
+                                                  Admin           Programme
+                                                  RDEL               RDEL
+
+
+
+The total amount a department spends is referred to as the Total Managed Expenditure
+(TME); which is split into:
+
+• Annually Managed Expenditure (AME)
+• Departmental Expenditure Limit (DEL)
+AME budgets are volatile or demand-led in a way the department cannot control.
+The department monitors AME forecasts closely and updates them annually.
+
+HM Treasury set firm limits for DEL budgets, as DEL budgets are understood and
+controllable. The limit is set at spending reviews which are usually reviewed every
+two years.
+
+Budgets are also split into resource and capital categories:
+
+• ‘Resource’ captures current expenditure.
+• ‘Capital’ captures new investment and financial transactions.
+Resource DEL includes a further split into:
+
+• ‘programme’ budgets for frontline service provision.
+• ‘admin’ budgets such as back-office functions, rent and IT.
+Further information on the Public Spending Framework and the reasons why budgeting
+rules are different to IFRS can also be found in Chapter 1 of the Consolidated Budgeting
+Guidance.
+
+
+
+
+                                                      HM Treasury Annual Report & Accounts 2024–25   107

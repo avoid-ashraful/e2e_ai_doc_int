@@ -1,0 +1,58 @@
+       • Development   of the Carbon Budget and Growth Delivery Plan, providing further
+         detail on how carbon budgets will be met and outlining decarbonisation plans
+           for industry.
+
+
+
+      Metrics and Targets
+      Currently the department tracks climate-related metrics in line with the HM Treasury
+      Sustainability Reporting Guidance, which includes:
+
+      • Greenhouse gas emissions (Scope 1, 2, and selected Scope 3 categories such as travel)
+      • Energy consumption, waste generation, and water use
+      • Performance against the Greening Government Commitments (GGCs)
+      As part of the CASE-Ops Strategy, the department is in the process of delivering a
+      Transition Plan, setting out the pathway to becoming a net-zero department, and an
+      Adaptation Plan, the department’s approach to working in a changed climate.
+
+      Taking a phased approach, these Plans clearly set out how the department and the
+      wider Treasury Group will meet public sector and legal obligations. Metrics, targets, and
+      actions are being structured around 5 principles and progress reporting will become
+      part of future TCFD-aligned disclosure reports. The department will aim to achieve the
+      best outcomes possible within its control.
+
+      Principle                 Target
+      Be future minded          Aiming for net zero, while adapting to work in a +2° and +4° climate
+      Be resource minded        Looking at what we use as we do our jobs and determinedly reducing it
+      Be asset minded           Exploiting opportunities arising from our estate and our equipment
+      Be skills minded          Thinking of every Treasury Group job as a green job
+      Be change minded          Seeking chances to be vocal about climate in work and at work
+
+      Recognising the importance of reliable data, in 2024-25 the department reviewed
+      all relevant data sources, data assurance processes and carbon accounting practices.
+      Aligned with the strategy’s principles and targets, the review recommendations
+      included:
+
+      • Establishing a continuous improvement programme for all sustainability related
+        data (Be future minded; Be skills minded). Covering collection, analysis and reporting
+         across the Treasury Group, this will align with cross-government standards and
+         best practice, drawing on guidance and input from the finance, data science, and
+         statistical professions. This approach aims to improve the accuracy, consistency, and
+         interpretability of sustainability data over time. Additionally, the department will look
+         to establish a mutual data quality assurance arrangement with another government
+         department to provide independent review and challenge
+
+      • Increasing  data transparency (Be future minded; Be change minded). This will exploit
+        existing internal data sources to expand reported metrics to all relevant Scope 3
+         greenhouse gas emissions, mirroring best practice in the financial services sector
+         and preparing for a net zero operational model
+
+      • Utilising sustainability data to improve decision making (Be resource minded;
+        Be asset minded) Sharing travel and procurement data at a business unit level will
+         assist financial management and planning and lay the groundwork for trialling
+         shadow carbon budgets from 2026-27.
+
+
+
+
+226   HM Treasury Annual Report & Accounts 2024–25

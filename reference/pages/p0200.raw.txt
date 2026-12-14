@@ -1,0 +1,50 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 199
+Pool Re uses certain derivatives to mitigate this interest rate risk. Investments in
+derivatives are governed by specific provisions within the investment mandates
+and can only be made for the purposes of efficient portfolio management.
+The table below shows the value of Pool Re’s holdings of financial assets and liabilities
+exposed to interest rate risk at the year end and shows the profit/loss impact of a
+50-basis point, parallel decrease/increase in interest rates assuming all other
+assumptions remain unchanged:
+In £m At 31 March 2025 At 31 March 2024
+Notional exposure of assets to interest rate risks 6,228 6,196
+Sensitivity to 0.5% movement in interest rates 81 79
+Average modified duration 2.59 years 2.54 years
+Currency risk – Pool Re
+Pool Re is exposed to currency risk in respect of investments denominated in a currency
+other than Sterling.
+Pool Re’s policy is to manage its exposure to non-Sterling currencies using
+forward contracts.
+The table below shows the value of assets denominated in currencies other than
+Sterling not covered by foreign exchange contracts at the year end. 52% of unhedged
+investments are denominated in 5 currencies. The table also shows the profit/loss if
+Sterling had weakened/strengthened by 25% against the mix of currencies within the
+uncovered portion of Pool Re’s investment fund, with all other variables held constant:
+In £m At 31 March 2025 At 31 March 2024
+Unhedged investments 576 446
+Sensitivity to 25% weakening in value of Sterling in
+unhedged investments
+197 150
+Sensitivity to 25% strengthening in value of Sterling in
+unhedged investments
+(112) (89)
+Credit risk – Pool Re
+Pool Re’s investment assets are held at fair value through P&L, as such credit risk is
+reflected within the fair value. Pool Re’s investment policies are designed to restrict
+the level of credit risk in the fund by setting limits on individual investments, groups
+of investments and amounts held at individual financial depositories. Such limits are set
+by reference to the credit ratings determined by established credit rating agencies and
+individual issuer limits. It also mitigates counterparty credit risk by concentrating debt
+and fixed income investments in a portfolio of high quality, investment grade, corporate
+and government bonds, which are considered to have low credit risk.
+Pool Re receives reports from its investment managers detailing any breaches of
+mandates including those resulting from defaults and past due items. No financial
+assets of material value were past due or impaired at the year end.
+The total exposure of the investment fund to credit risk at the reporting date was
+£6,583m (2023-24: £6,573m) Of this total, 35% (2023-24: 54%) was invested in UK
+government gilts and other AAA/AA rated securities. A full analysis is set out below:
+In £m At 31 March 2025 At 31 March 2024
+Equities and investment funds 633 608
+Debt and fixed income holdings 5,469 5,592
+Derivative financial instruments 98 10

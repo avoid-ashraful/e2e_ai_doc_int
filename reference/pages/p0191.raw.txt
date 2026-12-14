@@ -1,0 +1,47 @@
+HM Treasury Annual Report & Accounts 2024–25 190
+The future cash flows arising from the Article 143 and 144 instruments are sensitive
+to the likelihood of default in the underlying operations (probability of default) and
+the extent to which defaulted payments can be subsequently recovered (the rate of
+recovery). The table above applies significant changes in both assumptions. The 50%
+increase in the probability of default is based on analysis of economic growth and
+insolvencies, where changes in insolvencies are taken as a broad proxy for changes in
+the probability of default. A 50% increase was taken as illustrative of a permanent 1%
+reduction in long-term trend economic growth. The 15% reduction in recovery rates
+is based on historical corporate recovery data and represents the upper end in the
+distribution of historic movements.
+Article 145 “European Coal and Steel Community (ECSC)” and Article 146
+“Union Investment in the European Investment Fund (EIF)” known
+as ‘Assets’
+The UK receives its share of the net assets of the ECSC in liquidation as at 31 December
+2020. Alongside its share of the investment in paid-in capital of the EIF as at
+31 December 2020. The valuation is based on amounts notified by the EU of the UK’s
+share of the ECSC net assets and share of the EIF paid in capital. HM Treasury’s estimate
+of the fair value of the receipts under Article 145 and 146 is £36m (2023-24: £73m).
+Article 147 “Contingent liabilities related to legal cases” known as
+‘Legal Cases’
+The UK will pay a share of costs incurred by the EU in relation to certain legal cases
+around the EU Budget and financial interests where the facts forming the subject
+matter of those cases occurred before 31 December 2020. A provision of £87m (2023-24:
+£93m) is recognised in this regard.
+In addition to the provision above, the EU disclose contingent liabilities related to
+legal cases in the 2020 accounts. This includes cases where a reliable estimate cannot
+be made and instead the damages being sought are disclosed. If these contingent
+liabilities crystallised as obligations for the EU, which depends on future events, and
+were they to fall within the scope of this article they could give rise to a liability for
+HM Treasury in the future. The UK share of these disclosed items is estimated at £13m
+(2023-24: £15m).
+Article 150 – EIB known as ‘European Investment Bank’
+Under Article 150 “Continued liability of the United Kingdom and reimbursement
+of the paid-in capital”, the UK is entitled to receive an amount equal to the UK’s share
+of the paid-in subscribed capital of the European Investment Bank (EIB). HM Treasury’s
+estimate of the receipts under Article 150 is £1.5bn (2023-24: £1.7bn).
+Financial Risk from EU Financial Settlement
+Group
+All financial risks relating to the EU Financial Settlement (EUFS) arises in the Core
+Department and are present also at Group Level.
+HM Treasury Core Department and Agencies
+The financial risks for the Core Department are set out below.
+Market risk
+The fair value of financial instruments recognised in respect of Articles 143 and 144 of
+the EU Withdrawal Agreement is sensitive to changes in the probability of default, and
+the rate of recoveries, of the underlying operations within the scope of the relevant EU

@@ -1,0 +1,33 @@
+Financial Statements
+HM Treasury Annual Report & Accounts 2024–25 159
+Sukuk deposit HM Treasury Sovereign Sukuk PLC made an issuance of £500m
+of Sukuk certificates (Islamic financial certificates, similar to a bond, that is
+compliant with Sharia law). The certificates issued on 1 April 2021 are due to be
+redeemed on 22 July 2026. The issuer of the Sukuk is contractually bound to
+buy back the certificate at par value (disclosed in Note 9 – Trade and other
+payables). The certificates were sold to investors based in the UK and across
+major hubs for Islamic finance around the world and the money received was
+deposited with the National Loans Fund. For more information on the issuance
+please see the HM Treasury Sovereign Sukuk PLC Accounts which are available
+on Companies House.
+Pool Re accrued income HM Treasury and Pool Re have a retrocession
+agreement where, funding would be provided to Pool Re should it’s own
+resources be insufficient to pay out on claims it receives. In return HM Treasury
+receives retrocession payments from Pool Re equating to 50% of gross
+premiums written and 25% of surplus earnings reported.
+Income from the retrocession agreement is receivable 3 years in arrears every
+March. The receivable from Pool Re includes all income accrued since January
+2023 in relation to the retrocession agreement with HM Treasury. This eliminates
+at a departmental group level.
+The amounts received by HM Treasury from Pool Re are in turn payable, to the
+Consolidated Fund, 3 years in arrears of the related income being recognised
+(see Note 9 – Trade and other payables)
+A reconciliation of the current and non-current receivable balances from the
+retrocession agreement is as follows:
+Receivables from Pool Re (In £m) 2024-25 2023-24
+Opening balance 466 435
+Retrocession fee and interest earned 262 270
+Retrocession fee paid (171) (239)
+Closing balance 557 466
+For EU Financial Settlement receivables see Note 15 – EU Financial
+Settlement for details.

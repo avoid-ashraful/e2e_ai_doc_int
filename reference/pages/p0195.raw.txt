@@ -1,0 +1,50 @@
+HM Treasury Annual Report & Accounts 2024–25 194
+Significant judgements and estimates
+The allowance for expected credit losses (ECL) on guarantees is management’s
+estimate of losses expected at the reporting date, based on a probability-weighted
+evaluation of a range of possible outcomes, from historic, current and forward-
+looking information. Where the ECL calculated on a guarantee liability is higher
+than the amount recorded, the guarantee liability is valued at the ECL.
+In £m
+2024-25 2023-24
+Core
+Department &
+Agencies
+Departmental
+Group
+Core
+Department &
+Agencies
+Departmental
+Group
+UK guarantee scheme 102 102 137 137
+Mortgage guarantee scheme 61 61 55 55
+Guarantees issued by NWF – 60 – 45
+No interest loan
+scheme guarantees
+1 1 – –
+Total 164 224 192 237
+Current 14 10 19 19
+Non-current 150 214 173 218
+Details of HM Treasury’s obligations relating to these financial guarantees are
+discussed below.
+Financial Risk from Financial Guarantees
+Departmental Group and Core Department and Agencies
+Guarantees do not involve direct cash support, but they do expose HM Treasury Group
+to potential liabilities if the guarantees are called. As such HM Treasury Group are
+exposed to credit risk for guarantees provided to external counterparties by both
+the core department and the NWF.
+Credit Risk
+The credit risk of each guarantee and the consolidated entity who has issued the
+guarantee is outlined below:
+Mortgage Guarantee Schemes (Core Department)
+The mortgage guarantee scheme was launched in 2021 and closed to new applications
+in June 2025. The scheme has been designed to address the shortage of high loan-to-
+value mortgages, by offering lenders the option to purchase a guarantee on mortgages
+where a borrower had a deposit of between 5% and 20%.
+Under the mortgage guarantee scheme, a portion of the maximum liability set out
+below would crystallise if the following events occurred: 1) a borrower defaults on their
+mortgage 2) the sale proceeds from property are less than the outstanding principal
+and interest repayments owing; and 3) the lender makes a claim to HM Treasury for the
+difference. Under the scheme rules the maximum liability limit is set at £3.2bn, the
+current exposure is shown in the table below. There have been no claims to date.

@@ -1,0 +1,46 @@
+HM Treasury Annual Report & Accounts 2024–25 234
+The major categories of the defined benefit assets at the end of the year were as follows:
+£m
+2024-25 2023-24
+Quoted Unquoted Quoted Unquoted
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM Total
+Heritage
+B&B
+Heritage
+NRAM
+Heritage
+B&B
+Heritage
+NRAM Total
+Bulk annuity contacts – – 4.4 172.4 176.8 – – 6.1 198.1 204.2
+Liability-hedging
+investments
+688.1 212.9 – – 901.0 891.3 264.9 – – 1,156.2
+Repurchase agreements – – – (3.0) (3.0) – – – – –
+Cash flow management
+investments
+– – – 29.1 29.1 – – – – –
+Bonds (UK) 17.2 – – – 17.2 17.4 – – – 17.4
+Cash and cash equivalents – – 129.7 4.7 134.4 – – 15.1 4.3 19.4
+Total 705.3 212.9 134.1 203.2 1,255.5 908.7 264.9 21.2 202.4 1,397.2
+Heritage Bradford and Bingley (Heritage B&B)
+The credit or cost to the group of funding the Scheme guaranteed benefits varies over time, dependent on market conditions and life
+expectancies. The credit in the year was £7.6m (31 March 2024: credit of £10.1m) and the retirement benefit remeasurement gain
+recognised in other comprehensive income during the year was £8.9m (2024: loss of £60.3m).
+Heritage Northern Rock (Heritage NRAM)
+The credit or cost of funding the Scheme guaranteed benefits varies over time, dependent on market conditions and life
+expectancies. The credit in the year was £3.2m (2024: credit of £3.5m) and the retirement benefit remeasurement loss
+recognised in other comprehensive income during the year was £2.2m (2024: loss of £30.1m).
+B&B post-retirement medical (PMI) and NRAM Unfunded (Unfunded)
+The actuarial assumptions used in respect of discount rates and inflation for both the unfunded and PMI defined benefit obligations were
+consistent with those for the funded defined benefit schemes. The life expectancy assumptions for the B&B unfunded and PMI defined
+benefit obligations were consistent with those for the Heritage Bradford & Bingley schemes, and the life expectancy assumptions for the
+NRAM unfunded defined benefit obligations were consistent with those for the Heritage NRAM schemes. In addition, in respect of the
+PMI defined benefit obligations, medical inflation is assumed to be 5.5% (2024: 5.5%).

@@ -1,0 +1,64 @@
+                                                                           Financial Statements
+
+
+
+                                                                                 At           At
+                               Within      1 to 2     2 to 5     Over 5    31 March     31 March
+In £m                           1 year     years      years       years        2025         2024
+Creditors arising from
+                                  322        293           –           –          615             501
+reinsurance operations
+Other creditors,
+including investment              150           1          –           –          151         236
+and lease creditors
+Total                             493       334          24            –          851         822
+
+
+National Wealth Fund (NWF) financial risk
+Further information on the below financial risks of NWF will be published in the
+upcoming NWF annual report.
+
+Market risk – NWF
+Interest rate risk
+NWF’s investments comprise fixed and variable interest rate loans. NWF’s exposure to
+interest rate risk is not significant for the financial period 2024-25. NWF does not hedge
+interest rate risk.
+
+The impact of a 50 basis points (bps) increase/(decrease) in the effective interest rate
+applicable to loan investments would be an approximate increase/(decrease) in interest
+income for the period of +/−£1.2 million. This impact has been calculated by applying a
+50bps sensitivity to the interest rate applicable to each interest income-deriving
+investment. Investments based on a floating rate of interest only have been factored
+into the sensitivity calculation; the relationship between the basis points and interest
+income is linear. It is assumed that a fixed rate investment would not be impacted by
+a change in interest rate from a net interest income perspective.
+
+Price risk
+NWF is subject to certain risks associated with the ownership of infrastructure and
+infrastructure related assets. For example, local, national and economic conditions; the
+supply and demand for services from and access to infrastructure; availability of funds
+which may render the purchase, sale or refinancing of infrastructure assets difficult or
+impracticable. These risks could cause fluctuations in the valuation of the investments
+and negatively affect the returns. Price risk arises from NWF’s holdings of unlisted direct
+equity investments and convertible preference shares, but the sensitivity of these
+investments to unobservable inputs is not material to the HM Treasury Group.
+
+Liquidity risk – NWF
+NWF closely monitors its liquidity position through cash flow forecasting and reporting,
+taking into consideration all financial commitments.
+
+The table below provides detail on NWF’s liquidity position, evaluated by comparing its
+financial assets and liabilities on a stand-alone basis, including balances with
+HM Treasury, into relevant maturity groupings.
+
+                                                                                              At
+                                  On     Up to 3     3 to 12      1 to 5      Over 5    31 March
+In £m                         demand     months     months        years        years        2025
+Total financial assets             43        193          3         965         1,042       2,246
+Total financial liabilities       (64)         –         (8)       (593)        (395)      (1,060)
+Total                             (21)       193         (5)        372          647         1,186
+
+
+
+
+                                                       HM Treasury Annual Report & Accounts 2024–25     201

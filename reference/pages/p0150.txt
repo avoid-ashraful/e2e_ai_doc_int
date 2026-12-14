@@ -1,0 +1,62 @@
+                                                                          Financial Statements
+
+
+IFRS 17 Insurance contracts – key requirements and changes in
+accounting policy
+IFRS 17 Insurance contracts was issued in May 2017 and supersedes IFRS 4 Insurance
+contracts. The standard was effective for financial periods on or after 1 January 2023;
+however, adoption by the public sector is delayed to financial periods beginning on
+or after 1 April 2025.
+
+IFRS 17 Insurance contracts will increase the transparency of entities’ financial
+positions and performance and make financial statements across different entities
+more comparable. IFRS 4 Insurance contracts was an interim standard which was only
+intended to be in place until the International Accounting Standards Board completed
+its project on insurance contracts.
+
+IFRS 4 Insurance contracts allows for a variety of treatments depending on the type
+of contract and entity interpretation. Entities are free to derive their own interpretations
+of revenue recognition and calculation of reserves.
+
+IFRS 17 Insurance contracts addresses these limitations by introducing a more
+comprehensive and standardised approach to accounting for insurance contracts.
+It establishes principles for the recognition, measurement, presentation, and disclosure
+of insurance contracts issued. It also requires similar principles to be applied to
+reinsurance contracts held and sets strict criteria that should be met before unbundling
+can be done.
+
+Significant Considerations and Judgements
+The adoption of IFRS 17 introduced specific requirements that impact the recognition
+of the Group’s insurance contracts issued to Pool Re’s members, the commercial
+retrocession agreements held by Pool Re and the retrocession agreement between
+HM Treasury and Pool Re. Noticeably this included whether to use the General
+Measurement Model (GMM) or the Premium Allocation Approach (PAA). Following a
+review of Pool Re’s analysis, HM Treasury assessed that for insurance contracts that
+exceed 12 months, applying the PAA results in measurements not materially different
+from the GMM.
+
+A key judgement for the implementation of IFRS 17 is the contract’s significant financing
+component, as premiums paid from Pool Re to HM Treasury are paid in arrears with
+interest. The discount rate for measuring these cash flows is still under consideration,
+because HM Treasury are assessing the use of the PES rate, which is recommended by
+the FReM or using the same rate as Pool Re for consistency.
+
+In using the PAA, the HM Treasury Group assumes that no contracts are onerous at
+initial recognition unless facts and circumstances indicate otherwise. The HM Treasury
+Group has considered the contracts issued to Pool Re’s members, which require
+government support through the retrocession agreement, implying that they could
+be or could become onerous. These have been assessed against the key facts and
+circumstances relating to the insurance contracts issued, including historical
+profitability, expected loss and expense ratios and the current threat environment,
+and determined that is a reasonable assumption that the HM Treasury Group has no
+onerous contracts.
+
+Implementation progress and expected impact
+Due to contracts issued by Pool Re, the HM Treasury Group has a significant level
+of insurance contracts which are in scope of the new Standard. Pool Re first adopted
+IFRS 17 Insurance Contracts in its 2023-24 accounts, in line with the private sector
+implementation period. Nonetheless to reflect the public sector’s later adoption, the
+consolidated figures in HM Treasury Group financial statements for 2023-24 and 2024-25
+
+
+                                                       HM Treasury Annual Report & Accounts 2024–25   149

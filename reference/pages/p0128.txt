@@ -1,0 +1,67 @@
+                                                                              Accountability Report
+
+
+This is not a complete list of all risks identified through the course of my audit but only
+those areas that had the greatest effect on my overall audit strategy, allocation of
+resources and direction of effort. I have not, for example, included information relating
+to the work I have performed around management override of controls as these are
+areas where my work has not identified any matters to report.
+
+The key audit matters were discussed with the Audit and Risk Committee; their report
+on matters that they considered to be significant to the financial statements is set out
+in the Governance Statement.
+
+In this year’s report the following additions to the risks identified have been made
+compared to my prior year report:
+
+• Extraordinary Revenue Acceleration Loan (to Ukraine); and
+• National Wealth Fund – Loan Investments.
+Key audit matter 1 – EU Financial Settlement
+Description of risk
+The UK left the European Union (EU) on 31 January 2020 under terms defined by the
+Withdrawal Agreement. The Agreement includes a Financial Settlement and sets out the
+various rights and obligations of the UK and EU during the transition period and beyond.
+These include financial rights and obligations that fall to HM Treasury. The transition period
+ended on 31 December 2020. Key judgements and sensitivities are disclosed in note 15 – EU
+Financial Settlement. I have identified a significant risk of material misstatement in HM Treasury
+accounts because of the underlying complexity and sensitivity of judgements surrounding
+interpretation of the Withdrawal Agreement. I consider this area to be a key audit matter.
+The specific areas of risk identified by my audit are:
+
+•  Classification: HM Treasury receives invoices and reporting from the European Commission,
+   in accordance with the terms of the Withdrawal Agreement. If HM Treasury does not
+   sufficiently scrutinise EU data and understand the Commission’s process for classification,
+   or identify where changes in circumstances affect classification, and assess against
+   International Financial Reporting Standards (IFRS) requirements, there is a risk of subsequent
+   misclassification in HM Treasury’s accounts. Separately, there is a risk that balances in the
+   accounts are misclassified where invoiced amounts to be paid are known at year end or
+   subsequent to the reporting date;
+
+•  Valuation: the valuation of items arising from the Withdrawal Agreement requires the use
+   of different estimation techniques, with varying degrees of complexity, that utilise a range
+   of inputs and assumptions with differing degrees of sensitivity. For some of these estimates,
+   there is a high level of estimation uncertainty and input data has to be derived from limited
+   sources. Reports received from the European Commission, in accordance with the
+   requirements of the Withdrawal Agreement, may also provide additional information
+   over time that HM Treasury will need to consider when preparing these estimates. Due to
+   non-coterminous reporting periods, there is a risk HM Treasury will not obtain data from
+   the European Commission in time or obtain sufficient assurance over the completeness
+   and accuracy of these reports. Additionally, there is a risk that some of the data being relied
+   upon to derive assumptions will become outdated or may no longer be fit for purpose.
+
+•  Disclosures: there is a risk that the estimation uncertainty and other disclosures for fair value
+   measurements and other balances are not sufficient or accurate, due to the risks of using
+   inappropriate methodologies, assumptions or data sources. There is also a risk of insufficient
+   disclosure if information received after the reporting date, such as the publication of the
+   European Commission’s annual accounts, provides additional evidence in relation to events
+   or conditions in existence at 31 March; and
+
+•  Regularity: HM Treasury is making payments to the European Commission under the
+   Withdrawal Agreement with limited visibility over the underlying data underpinning the
+   transaction value. I have identified a risk that HM Treasury needs to obtain sufficient
+   assurance over the amounts to confirm these are in line with the framework of authorities.
+
+
+
+
+                                                           HM Treasury Annual Report & Accounts 2024–25   127
