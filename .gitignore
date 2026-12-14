@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# docintel runtime data and local inputs
+data/
+*.sqlite3*
+samples/*.eml
+# assessment brief supplied by a third party: kept local, not published
+docs/Requirements.pdf
