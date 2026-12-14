@@ -1,0 +1,38 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Retrieval - docintel{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Retrieval <span class="dim small">what the index returns for a query - no model involved</span></h1>
+  <form class="filters" method="get" action="{% url 'search' %}">
+    <label>Source <select name="source">
+      {% for s in sources %}<option value="{{ s.source_id }}"{% if s.source_id == selected %} selected{% endif %}>{{ s.subject|default:"(no subject)"|truncatechars:60 }} - {{ s.source_id }}</option>{% endfor %}
+      {% if sources|length > 1 %}<option value="all"{% if selected == "all" %} selected{% endif %}>All sources</option>{% endif %}
+    </select></label>
+    <label>Query <input type="text" name="q" value="{{ q }}" size="60" autofocus></label>
+    <label>k <input type="number" name="k" value="{{ k }}" min="1" max="100"></label>
+    <button class="btn primary" type="submit">Retrieve</button>
+  </form>
+  {% if error %}<div class="note bad">{{ error }}</div>{% endif %}
+  {% if not sources %}<div class="note muted">Nothing has been received yet.</div>{% endif %}
+  {% for g in groups %}
+  <section class="card">
+    <h2><a href="{% url 'source' g.source_id %}"><code>{{ g.source_id }}</code></a> <span class="dim small">{{ g.results|length }} result{{ g.results|length|pluralize }} · {{ g.chunks }} chunks stored for this source</span></h2>
+    {% if g.error %}<div class="note bad">{{ g.error }}</div>{% endif %}
+    {% if not g.chunks %}<div class="note muted">This source has no chunks yet - chunking and indexing have not run, so nothing can be retrieved.</div>{% endif %}
+    {% for e in g.results %}
+    <details class="ev" {% if forloop.counter <= 3 %}open{% endif %}><summary><span class="rank">#{{ e.rank|default_if_none:forloop.counter }}</span> <span class="chip plain">{{ e.kind|default:"?" }}</span>{% if e.origin and e.origin != "hit" %} <span class="chip info" title="added by expansion, not a ranked hit">{{ e.origin|label }}</span>{% endif %}
+      {% if e.page_start %}page{% if e.page_end and e.page_end != e.page_start %}s {{ e.page_start }}–{{ e.page_end }}{% else %} {{ e.page_start }}{% endif %}{% else %}email{% endif %}
+      {% for k, v in e.scores|pairs %}<span class="kv">{{ k }} <b>{{ v|compact }}</b></span>{% endfor %}
+      {% if e.chunk_id %}<a href="{% url 'chunks' g.source_id %}?{% qs chunk=e.chunk_id %}#chunk"><code class="small">{{ e.chunk_id|short:16 }}</code></a>{% endif %}</summary>
+      {% if e.section %}<div class="section">{{ e.section|join:" › " }}</div>{% endif %}
+      {% if e.context_text %}<div class="dim small">context: {{ e.context_text }}</div>{% endif %}
+      <pre class="src">{{ e.text|default_if_none:"(no text)" }}</pre>
+      {% if e.document_id and e.page_start %}<a href="{% url 'source' g.source_id %}?{% qs doc=e.document_id page=e.page_start %}">open page {{ e.page_start }} in the admin view</a>{% endif %}
+      {% if e.extra %}<details><summary>other fields returned ({{ e.extra|length }})</summary><pre class="src">{{ e.extra|pretty }}</pre></details>{% endif %}
+    </details>
+    {% empty %}{% if not g.error and g.chunks %}<div class="note muted">The index returned nothing for this query.</div>{% endif %}
+    {% endfor %}
+  </section>
+  {% endfor %}
+</main>
+{% endblock %}

@@ -1,0 +1,3 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Not found - docintel{% endblock %}
+{% block content %}<main class="page"><h1>Not found</h1><p class="note bad">{{ exception|default:"Nothing is stored at this address." }}</p><p><a href="{% url 'inbox' %}">Back to the inbox</a></p></main>{% endblock %}

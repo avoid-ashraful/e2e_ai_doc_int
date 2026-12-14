@@ -1,0 +1,22 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}docintel{% endblock %}</title>
+<link rel="stylesheet" href="{% static 'docintel_web/app.css' %}">
+<script src="{% static 'docintel_web/app.js' %}" defer></script>
+</head>
+<body class="{% block bodyclass %}{% endblock %}">
+<header class="top">
+  <a class="brand" href="{% url 'inbox' %}">docintel</a>
+  <nav>
+    <a href="{% url 'inbox' %}"{% if nav == "inbox" %} class="on"{% endif %}>Inbox</a>
+    <a href="{% url 'ask' %}"{% if nav == "ask" %} class="on"{% endif %}>Ask</a>
+    <a href="{% url 'search' %}"{% if nav == "search" %} class="on"{% endif %}>Retrieval</a>
+  </nav>
+  {% block subnav %}{% endblock %}
+</header>
+{% block content %}{% endblock %}
+</body>
+</html>

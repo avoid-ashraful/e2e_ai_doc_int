@@ -1,0 +1,78 @@
+{# a = normalised answer (data.normalise_answer); source_id = a.source_id #}
+<article class="answer st-{{ a.status|status_class }}" id="{{ a.anchor }}">
+  <header class="answerhead">
+    <span class="badge big {{ a.status|status_class }}">{{ a.status|label }}</span>
+    <span class="dim small">stored {{ a.created_at|ts }} · {{ a.provider|default:"provider not recorded" }}{% if a.model %} / {{ a.model }}{% endif %} · {{ a.duration_ms|ms }}</span>
+    {% if a.verification.status %}<span class="chip {{ a.verification.status|status_class }}">verification: {{ a.verification.status|label }}</span>{% endif %}
+  </header>
+  {% if a.raw_json_error %}<div class="note bad">Stored JSON could not be parsed for: {{ a.raw_json_error|join:", " }}. Those parts are not shown.</div>{% endif %}
+  <div class="atext">{% if a.answer_text %}{{ a.answer_text }}{% else %}<span class="dim">(no answer text stored)</span>{% endif %}</div>
+  {% if a.verification.summary %}<div class="dim">{{ a.verification.summary|compact }}</div>{% endif %}
+  {% if a.verification.checks %}<details class="checks"><summary>answer-level checks ({{ a.verification.checks|length }})</summary><ul>{% for k in a.verification.checks %}<li class="{% if k.ok %}ok{% elif k.ok is None %}dim{% else %}bad{% endif %}">{% if k.ok %}✓{% elif k.ok is None %}·{% else %}✗{% endif %} <b>{{ k.name|default:"check" }}</b> {{ k.detail|default_if_none:""|compact }}</li>{% endfor %}</ul></details>{% endif %}
+
+  <h4>Claims <span class="dim small">{{ a.claims|length }}</span></h4>
+  {% for c in a.claims %}
+  <div class="claim v-{{ c.verification.status|status_class }}">
+    <div class="claimhead">
+      <span class="badge {{ c.kind|status_class }}">{% if c.kind == "reported" %}reported in document{% elif c.kind == "calculated" %}calculated{% elif c.kind == "email" %}from the email{% elif c.kind == "abstention" %}abstention{% else %}{{ c.kind|default:"kind not stated" }}{% endif %}</span>
+      <span class="badge {{ c.verification.status|status_class }}">{{ c.verification.status|default:"verification not recorded"|label }}</span>
+      <code class="dim small">{{ c.claim_id }}</code>
+    </div>
+    <div class="claimtext">{{ c.text|default_if_none:"(no claim text)" }}</div>
+    {% if c.value is not None or c.unit or c.period or c.scope %}
+    <div class="facts">
+      {% if c.value is not None %}<span class="kv">value <b>{{ c.value|compact }}</b></span>{% endif %}
+      {% if c.unit %}<span class="kv">unit <b>{{ c.unit|compact }}</b></span>{% endif %}
+      {% if c.period %}<span class="kv">period <b>{{ c.period|compact }}</b></span>{% endif %}
+      {% if c.scope %}<span class="kv">scope <b>{{ c.scope|compact }}</b></span>{% endif %}
+    </div>
+    {% endif %}
+    {% if c.calculation %}
+    <div class="calcbox">
+      <div><span class="dim small">formula</span> <code>{{ c.calculation.formula|default_if_none:"(not stated)"|compact }}</code> <span class="dim small">result</span> <b>{{ c.calculation.result|compact }}</b></div>
+      {% if c.calculation.operands %}<table class="grid tight"><tr><th>operand</th><th>value</th><th>taken from cell</th></tr>
+        {% for o in c.calculation.operands %}<tr><td>{{ o.label|default_if_none:"—"|compact }}</td><td class="num">{{ o.value|compact }}</td><td>{% if o.cell_id %}<a href="{% url 'logical_table' a.source_id %}?{% qs id=o.cell_id|cell_table cell=o.cell_id %}#c-{{ o.cell_id|slug }}"><code class="small">{{ o.cell_id|compact }}</code></a>{% else %}<span class="dim">no cell given</span>{% endif %}</td></tr>{% endfor %}</table>{% endif %}
+    </div>
+    {% endif %}
+    {% if c.verification.checks %}<ul class="checklist">{% for k in c.verification.checks %}<li class="{% if k.ok %}ok{% elif k.ok is None %}dim{% else %}bad{% endif %}">{% if k.ok %}✓{% elif k.ok is None %}·{% else %}✗{% endif %} <b>{{ k.name|default:"check" }}</b> {{ k.detail|default_if_none:""|compact }}</li>{% endfor %}</ul>{% endif %}
+    <div class="cites">
+      {% for x in c.citations %}
+      <div class="cite src-{{ x.source|status_class }}">
+        {% if x.source == "email" %}
+          <div><span class="badge mail">email</span> message #{{ x.message_seq|default_if_none:"?" }}{% if x.message %} · <b>{{ x.message.sender|default_if_none:"(sender not stated)" }}</b> · {{ x.message.sent_raw|default_if_none:"" }}{% if x.message.sent_utc %} ({{ x.message.sent_utc|ts }}){% endif %}{% if x.message.is_latest %} · latest{% endif %} · <a href="{% url 'source' a.source_id %}#m-{{ x.message.seq }}">open</a>{% else %}{% if x.message_date %} · {{ x.message_date|compact }}{% endif %} <span class="bad">no such message is stored</span>{% endif %}</div>
+        {% else %}
+          <div><span class="badge info">pdf</span>
+            {% if x.view_qs %}<a href="{% url 'source' a.source_id %}?{{ x.view_qs }}">physical page {{ x.page }}</a>{% else %}physical page {{ x.page|default_if_none:"not stated" }}{% endif %}
+            {% if x.printed_label %}(printed label {{ x.printed_label|compact }}){% endif %}
+            {% if x.table_id or x.cell_id %} · table <code class="small">{{ x.table_id|default:x.cell_id|tail }}</code>{% if x.row_label %} · row “{{ x.row_label|compact }}”{% endif %}{% if x.col_label %} · column “{{ x.col_label|compact }}”{% endif %}{% else %} · region{% if x.unit_id %} <code class="small">{{ x.unit_id|tail }}</code>{% endif %}{% endif %}
+            {% if x.stored_text is not None %}<span class="kv">stored cell text <b>{{ x.stored_text }}</b></span>{% endif %}
+            {% if x.stored_uncertain %}<span class="badge warn">cited content is flagged uncertain</span>{% endif %}
+            {% if x.page_mismatch %}<span class="badge bad">cited page {{ x.page_no }} differs from the stored row's page {{ x.page }}</span>{% endif %}
+            {% if not x.resolved %}<span class="badge bad" title="none of cell_id / unit_id / table_id / chunk_id matched a stored row of this source">citation does not resolve to a stored row</span>{% endif %}
+          </div>
+          {% if x.crop_qs %}<a class="thumb" href="{% url 'source' a.source_id %}?{{ x.view_qs }}"><img loading="lazy" src="{% url 'crop' a.source_id %}?{{ x.crop_qs }}" alt="Cited region on physical page {{ x.page }}"></a>{% else %}<div class="dim small">no stored location for this citation - no crop</div>{% endif %}
+        {% endif %}
+        {% if x.quote %}<blockquote>{{ x.quote|compact }}</blockquote>{% endif %}
+      </div>
+      {% empty %}<div class="{% if c.kind == 'abstention' %}dim{% else %}bad{% endif %} small">no citations stored for this claim</div>
+      {% endfor %}
+    </div>
+  </div>
+  {% empty %}<div class="note {% if a.status == 'answered' %}bad{% else %}muted{% endif %}">No claims are stored with this answer.</div>
+  {% endfor %}
+
+  <details class="evidence"><summary>Retrieved evidence - the {{ a.evidence|length }} chunk{{ a.evidence|length|pluralize }} given to the model</summary>
+    {% for e in a.evidence %}
+    <details class="ev"><summary><span class="rank">#{{ e.rank|default_if_none:forloop.counter }}</span> <span class="chip plain">{{ e.kind|default:"?" }}</span>
+        {% if e.page_start %}page{% if e.page_end and e.page_end != e.page_start %}s {{ e.page_start }}–{{ e.page_end }}{% else %} {{ e.page_start }}{% endif %}{% else %}email{% endif %}
+        {% for k, v in e.scores|pairs %}<span class="kv">{{ k }} <b>{{ v|compact }}</b></span>{% endfor %}
+        {% if e.known %}<a href="{% url 'chunks' a.source_id %}?{% qs chunk=e.chunk_id %}#chunk"><code class="small">{{ e.chunk_id|short:16 }}</code></a>{% else %}<code class="small bad" title="this chunk id is not in the chunks table now">{{ e.chunk_id|default:"no chunk id"|short:16 }}</code>{% endif %}
+        <span class="dim small">{{ e.text|default:""|truncatechars:110 }}</span></summary>
+      {% if e.context_text %}<div class="dim small">context: {{ e.context_text }}</div>{% endif %}
+      <pre class="src">{{ e.text|default_if_none:"(no text stored)" }}</pre>
+    </details>
+    {% empty %}<div class="dim">No retrieved evidence is stored with this answer.</div>
+    {% endfor %}
+  </details>
+  <div class="usage dim small">provider <b>{{ a.provider|default:"—" }}</b> · model <b>{{ a.model|default:"—" }}</b> · duration <b>{{ a.duration_ms|ms }}</b>{% for k, v in a.usage|pairs %} · {{ k|label }} <b>{{ v|compact }}</b>{% endfor %} · answer id <code>{{ a.answer_id }}</code></div>
+</article>

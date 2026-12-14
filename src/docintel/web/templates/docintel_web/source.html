@@ -1,0 +1,216 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}{{ email.subject|default:source_id }} - admin - docintel{% endblock %}
+{% block bodyclass %}fixed{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<section class="overview">
+  <div class="timeline">
+    {% for st in timeline %}
+    <div class="stage {{ st.status|status_class }}">
+      <div class="stagehead"><b>{{ st.stage|label }}</b> <span class="badge {{ st.status|status_class }}">{% if st.status == "not_run" %}no receipt{% else %}{{ st.status }}{% endif %}</span></div>
+      {% for ln in st.lines %}
+        <div class="stageline">
+          {% if ln.label %}<span class="dim small">{{ ln.label|truncatechars:24 }}</span> {% if st.lines|length > 1 %}<span class="badge {{ ln.status|status_class }}">{{ ln.status|label }}</span>{% endif %}{% endif %}
+          {% if ln.effective %}
+            <span class="dim small" title="finished {{ ln.effective.finished_at|ts }} · run {{ ln.effective.run_id|default_if_none:'(no run id)' }}">{{ ln.effective.duration_ms|ms }}</span>
+            <details class="pop"><summary>counts{% if ln.runs > 1 %} · {{ ln.runs }} receipts{% endif %}</summary>
+              <div class="popbody">
+                <div class="dim small">receipt #{{ ln.effective.receipt_id }} · finished {{ ln.effective.finished_at|ts }}</div>
+                {% for k, v in ln.effective.counts|pairs %}<div class="kvrow"><span>{{ k|label }}</span><b>{{ v|compact }}</b></div>{% empty %}<div class="dim">no counts in the receipt</div>{% endfor %}
+                {% if ln.latest.status == "skipped" %}<div class="dim small">latest receipt #{{ ln.latest.receipt_id }} is <b>skipped</b>: {{ ln.latest.detail.reason|default:"no reason recorded" }}</div>{% endif %}
+              </div>
+            </details>
+            {% if ln.effective.error %}<div class="bad small">{{ ln.effective.error|truncatechars:220 }}</div>{% endif %}
+          {% elif ln.latest %}
+            <span class="dim small">skipped: {{ ln.latest.detail.reason|default:"no reason recorded" }}</span>
+          {% else %}
+            <span class="dim small">not run yet</span>
+          {% endif %}
+        </div>
+      {% empty %}<div class="stageline dim small">{% if st.stage == "scan" or st.stage == "extract" %}no attachment{% else %}not run yet{% endif %}</div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+    <div class="stage runbox">
+      <div class="stagehead"><b>latest run</b> {% if run %}<span class="badge {{ run.status|status_class }}">{{ run.status }}</span>{% else %}<span class="badge muted">none recorded</span>{% endif %}</div>
+      {% if run %}<div class="dim small">{{ run.started_at|ts }}</div><div class="dim small"><code>{{ run.run_id }}</code></div>
+        {% if run.outcome.stopped_after %}<div class="small">stopped after <b>{{ run.outcome.stopped_after }}</b></div>{% endif %}
+        {% for r in run.outcome.reasons %}<div class="bad small">{{ r }}</div>{% endfor %}{% endif %}
+    </div>
+  </div>
+
+  <div class="banner">
+    <b>Conservation</b>
+    {% for d in conservation.documents %}
+      <span class="chip {% if d.pages_ok %}good{% elif d.pages_stored %}bad{% else %}muted{% endif %}" title="{{ d.filename }}: pages with status extracted or blank / physical pages">pages accounted <b>{{ d.pages_accounted }} / {{ d.page_count|default_if_none:"not counted yet" }}</b>{% if d.pages_blank %} ({{ d.pages_blank }} blank){% endif %}</span>
+      {% if d.pages_failed %}<span class="chip bad">pages failed <b>{{ d.pages_failed }}</b></span>{% endif %}
+      {% if d.pages_missing and d.pages_stored %}<span class="chip bad">pages with no row <b>{{ d.pages_missing }}</b></span>{% endif %}
+    {% empty %}<span class="chip muted">no attachment</span>
+    {% endfor %}
+    <span class="chip">units <b>{{ conservation.units }}</b> <span class="dim">({{ conservation.units_email }} email)</span></span>
+    {% if conservation.chunked %}
+      <span class="chip {% if conservation.chunk_ok %}good{% else %}bad{% endif %}">units mapped to a primary chunk <b>{{ conservation.units_primary }} / {{ conservation.units }}</b></span>
+      <span class="chip">chunks <b>{{ conservation.chunks }}</b></span>
+      {% if conservation.indexed %}
+        <span class="chip {% if conservation.chunks_fts == conservation.chunks %}good{% else %}bad{% endif %}">lexical index <b>{{ conservation.chunks_fts }} / {{ conservation.chunks }}</b></span>
+        <span class="chip {% if conservation.chunks_vector == conservation.chunks and not conservation.chunks_stale %}good{% else %}bad{% endif %}">vector index <b>{{ conservation.chunks_vector }} / {{ conservation.chunks }}</b>{% if conservation.chunks_stale %} · {{ conservation.chunks_stale }} stale{% endif %}</span>
+      {% else %}<span class="chip muted">index: not run yet (0 of {{ conservation.chunks }} chunks indexed)</span>{% endif %}
+    {% else %}
+      <span class="chip muted">chunks: not run yet</span><span class="chip muted">index: not run yet</span>
+    {% endif %}
+    <a class="chip {% if conservation.failures %}bad{% else %}good{% endif %}" href="{% url 'failures' source_id %}">failures recorded <b>{{ conservation.failures }}</b></a>
+    {% if census_raw.eligible is not None and conservation.chunked %}
+      <span class="chip {% if census_raw.eligible_fts_entries == census_raw.eligible and census_raw.eligible_vector_entries == census_raw.eligible %}good{% else %}bad{% endif %}" title="from docintel.index.census: chunks eligible for retrieval vs entries in each index">eligible chunks <b>{{ census_raw.eligible }}</b> · indexed lexical <b>{{ census_raw.eligible_fts_entries|default_if_none:"?" }}</b> · vector <b>{{ census_raw.eligible_vector_entries|default_if_none:"?" }}</b>{% if census_raw.ineligible %} · {{ census_raw.ineligible }} ineligible{% endif %}</span>
+    {% endif %}
+    {% if census and conservation.chunked %}
+      <details class="pop"><summary>index.census{% if census_raw.ok is False %} <span class="bad">reports problems</span>{% endif %}</summary><div class="popbody">{% for k, v, bad in census %}<div class="kvrow{% if bad %} bad{% endif %}"><span>{{ k|label }}</span><b>{{ v|compact }}</b></div>{% endfor %}</div></details>
+    {% elif census_error %}<span class="dim small" title="{{ census_error }}">index.census unavailable - counts above are re-counted from the tables</span>{% endif %}
+    <button type="button" class="btn small right" id="toggleleft">hide email pane</button>
+  </div>
+</section>
+
+<div class="panes" id="panes">
+  <aside class="pane left" id="emailpane">
+    <h2>Email as received</h2>
+    {% if email %}
+    <table class="kvt">
+      <tr><th>Subject</th><td><b>{{ email.subject|default_if_none:"(none)" }}</b></td></tr>
+      <tr><th>From</th><td>{{ email.from_addr|default_if_none:"(none)" }}</td></tr>
+      <tr><th>To</th><td>{% for a in email.to_list %}<div>{{ a }}</div>{% empty %}<span class="dim">(none)</span>{% endfor %}</td></tr>
+      <tr><th>Cc</th><td>{% for a in email.cc_list %}<div>{{ a }}</div>{% empty %}<span class="dim">(none)</span>{% endfor %}</td></tr>
+      <tr><th>Date (raw)</th><td>{{ email.date_raw|default_if_none:"(none)" }}</td></tr>
+      <tr><th>Date (UTC)</th><td>{{ email.date_utc|ts }}</td></tr>
+      <tr><th>Message-ID</th><td class="wrapany">{{ email.message_id|default_if_none:"(none)" }}</td></tr>
+      {% if email.in_reply_to %}<tr><th>In-Reply-To</th><td class="wrapany">{{ email.in_reply_to }}</td></tr>{% endif %}
+    </table>
+    {% else %}<div class="note bad">No parsed email row is stored for this source.</div>{% endif %}
+
+    <h3>Original message (stored byte for byte)</h3>
+    <table class="kvt">
+      <tr><th>SHA-256</th><td><code class="hash">{{ source.sha256 }}</code></td></tr>
+      <tr><th>Size</th><td>{{ source.size_bytes|nbytes }}</td></tr>
+      <tr><th>Received</th><td>{{ source.received_at|ts }} via <b>{{ source.channel }}</b></td></tr>
+      <tr><th>Deliveries</th><td>{{ source.delivery_count }}{% if source.delivery_count > 1 %} (identical bytes delivered again; last {{ source.last_delivered_at|ts }}; no rows duplicated){% endif %}</td></tr>
+    </table>
+    <div class="actions">
+      <a class="btn" href="{% url 'raw_eml' source_id %}">Download original .eml</a>
+      <button type="button" class="btn" id="readbackbtn" data-url="{% url 'readback' source_id %}">Verify readback</button>
+    </div>
+    <div id="readbackout" class="readback"></div>
+
+    <h3>Conversation <span class="dim small">{{ messages|length }} message{{ messages|length|pluralize }}, oldest first</span></h3>
+    {% for m in messages %}
+    <article class="msg{% if m.is_latest %} latest{% endif %}" id="m-{{ m.seq }}">
+      <header><span class="seq">#{{ m.seq }}</span> <b>{{ m.sender|default_if_none:"(sender not stated)" }}</b>{% if m.is_latest %} <span class="badge info">latest</span>{% else %} <span class="badge muted">quoted</span>{% endif %}</header>
+      <div class="dim small">sent {{ m.sent_raw|default_if_none:"(date not stated)" }}{% if m.sent_utc %} · {{ m.sent_utc|ts }}{% endif %}</div>
+      {% if m.recipients %}<div class="dim small">to {{ m.recipients }}</div>{% endif %}
+      {% if m.subject %}<div class="dim small">subject: {{ m.subject }}</div>{% endif %}
+      <div class="msgbody">{{ m.body }}</div>
+      <div class="storedas">
+        <span class="dim small">stored as:</span>
+        {% for uid, links in m.stored|pairs %}
+          <code class="small" title="{{ uid }}">unit {{ uid|tail }}</code>
+          {% for c in links %}<span class="chunkref role-{{ c.role }}"><a href="{% url 'chunks' source_id %}?{% qs chunk=c.chunk_id %}">{{ c.chunk_id|short:14 }}</a> {{ c.role }}{% if conservation.indexed %} · <span class="{% if c.index.fts %}ok{% else %}bad{% endif %}">lexical {% if c.index.fts %}✓{% else %}✗{% endif %}</span> · <span class="{% if c.index.vector and not c.index.stale %}ok{% else %}bad{% endif %}">vector {% if c.index.stale %}✗ stale{% elif c.index.vector %}✓{% else %}✗{% endif %}</span>{% endif %}</span>
+          {% empty %}{% if conservation.chunked %}<span class="bad">no chunk holds this unit</span>{% else %}<span class="dim small">not chunked yet</span>{% endif %}{% endfor %}
+        {% empty %}<span class="bad">no unit row for this message</span>{% endfor %}
+      </div>
+    </article>
+    {% empty %}<div class="note {% if email %}bad{% else %}muted{% endif %}">No conversation messages are stored.</div>
+    {% endfor %}
+
+    <h3>Attachments <span class="dim small">{{ documents|length }}</span></h3>
+    {% for d in documents %}
+    <article class="attcard">
+      <header><b>{{ d.filename|default_if_none:"(unnamed)" }}</b> <span class="badge {{ d.status|status_class }}">{{ d.status }}</span></header>
+      {% if d.status_reason %}<div class="note {{ d.status|status_class }}">{{ d.status_reason }}</div>{% endif %}
+      <table class="kvt">
+        <tr><th>Type</th><td>{{ d.content_type|default_if_none:"(not declared)" }} · {{ d.transfer_encoding|default_if_none:"" }} · MIME part {{ d.part_index }}</td></tr>
+        <tr><th>Size</th><td>{{ d.size_bytes|nbytes }}</td></tr>
+        <tr><th>SHA-256</th><td><code class="hash">{{ d.sha256 }}</code></td></tr>
+        <tr><th>Pages</th><td>{% if d.page_count is not None %}{{ d.page_count }} physical pages · {{ d.pages_stored }} page rows stored{% else %}not enumerated yet{% endif %}</td></tr>
+      </table>
+      {% for s in d.scans %}
+      <table class="kvt scan{% if not forloop.first %} older{% endif %}">
+        <tr><th>Scan{% if d.scans|length > 1 %} #{{ s.scan_id }}{% endif %}</th><td><span class="badge {{ s.result|status_class }}">{{ s.result }}</span>{% if s.signature_name %} <b class="bad">{{ s.signature_name }}</b>{% endif %}{% if not forloop.first %} <span class="dim small">(earlier scan)</span>{% endif %}</td></tr>
+        <tr><th>Scanner</th><td>{{ s.scanner }} {{ s.scanner_version|default_if_none:"(version not recorded)" }}</td></tr>
+        <tr><th>Signature DB</th><td>{{ s.signature_db|default_if_none:"(not recorded)" }}</td></tr>
+        <tr><th>Scanned</th><td>{{ s.started_at|ts }} → {{ s.finished_at|ts }}</td></tr>
+        <tr><th>Bytes scanned</th><td><code class="hash">{{ s.sha256 }}</code> {% if s.sha256 == d.sha256 %}<span class="badge good">same as stored attachment</span>{% else %}<span class="badge bad">differs from stored attachment</span>{% endif %}</td></tr>
+        {% if s.findings %}<tr><th>Pre-check</th><td>{% for f in s.findings %}<div class="small">{{ f.code }}: {{ f.message }}</div>{% endfor %}</td></tr>{% endif %}
+        {% if s.detail_obj.reason %}<tr><th>Reason</th><td>{{ s.detail_obj.reason }}</td></tr>{% endif %}
+        {% if s.detail_text %}<tr><th>Detail</th><td>{{ s.detail_text }}</td></tr>{% endif %}
+      </table>
+      {% if s.detail_obj %}<details><summary>scan detail and limits as stored</summary><pre class="src">{{ s.detail_obj|pretty }}
+limits: {{ s.limits|pretty }}</pre></details>{% endif %}
+      {% empty %}<div class="note warn">No scan is recorded for this attachment - it has not passed the malware gate.</div>
+      {% endfor %}
+      <div class="actions"><a class="btn" href="{% url 'document_bytes' source_id d.document_id %}">Download stored attachment bytes</a>
+        {% if d.pages_stored %}<a class="btn" href="{% url 'source' source_id %}?{% qs doc=d.document_id %}">View pages</a>{% endif %}</div>
+    </article>
+    {% empty %}<div class="note muted">This message has no attachments.</div>
+    {% endfor %}
+
+    {% if email %}
+    <h3>MIME structure</h3>
+    <div class="mime">
+      {% for p in email.mime %}
+      <div class="mimeline d{{ p.depth|default:0 }}"><span class="dim">{{ p.index|default_if_none:"" }}</span> <b>{{ p.content_type|default_if_none:"?" }}</b>
+        {% if p.role %}<span class="chip plain small">{{ p.role|label }}</span>{% endif %}
+        {% if p.filename %}<span class="small">{{ p.filename }}</span>{% endif %}
+        <span class="dim small">{% if p.charset %}{{ p.charset }} · {% endif %}{% if p.transfer_encoding %}{{ p.transfer_encoding }} · {% endif %}{% if p.size is not None %}{{ p.size }} bytes{% endif %}</span>
+        {% if p.sha256 %}<div class="dim small"><code class="hash">{{ p.sha256 }}</code></div>{% endif %}
+        {% for x in p.defects %}<div class="bad small">{{ x|compact }}</div>{% endfor %}
+      </div>
+      {% empty %}<div class="dim">No MIME tree stored.</div>
+      {% endfor %}
+      {% for k, v in email.mime_meta|pairs %}<div class="dim small">{{ k|label }}: {{ v|compact }}</div>{% endfor %}
+    </div>
+    <details><summary>All headers as received ({{ email.headers|length }})</summary>
+      <table class="kvt hdrs">{% for h in email.headers %}<tr><th>{{ h.0 }}</th><td class="wrapany">{{ h.1 }}</td></tr>{% endfor %}</table></details>
+    <details><summary>Plain-text body as stored ({{ email.body_text|default:""|length }} characters)</summary><pre class="src">{{ email.body_text|default_if_none:"(no text body)" }}</pre></details>
+    {% if email.body_html %}
+    <details><summary>HTML body - shown as escaped source, never rendered ({{ email.body_html|length }} characters)</summary>
+      <pre class="src" id="htmlsource">{{ email.body_html }}</pre>
+      <a class="btn small" href="{% url 'body_html' source_id %}">Download HTML source as text</a></details>
+    {% else %}<div class="dim small">This message has no HTML body.</div>{% endif %}
+    {% endif %}
+  </aside>
+
+  <section class="pane right" id="docpane">
+    {% if not doc %}
+      <div class="note muted">This message has no attachment, so there are no pages to show. The email itself is on the left; its messages are stored as units and can still be answered from.</div>
+    {% else %}
+    <div class="dochead">
+      {% if documents|length > 1 %}<div class="doctabs">{% for d in documents %}<a href="{% url 'source' source_id %}?{% qs doc=d.document_id %}"{% if d.document_id == doc.document_id %} class="on"{% endif %}>{{ d.filename|default:d.document_id|truncatechars:40 }}</a>{% endfor %}</div>{% endif %}
+      <div class="docline">
+        <b>{{ doc.filename|default_if_none:"(unnamed)" }}</b> <span class="badge {{ doc.status|status_class }}">{{ doc.status }}</span>
+        {% if doc_cons %}<span class="dim">{{ doc_cons.units }} units ({{ doc_cons.uncertain_units }} uncertain) · {{ doc_cons.tables }} tables · {{ doc_cons.cells }} cells ({{ doc_cons.uncertain_cells }} uncertain)</span>{% endif %}
+        {% if doc.revision_id %}<code class="dim small">{{ doc.revision_id }}</code>{% endif %}
+        <a href="{% url 'tables' source_id %}">all tables</a>
+      </div>
+      {% if not pages %}
+        <div class="note muted">Extraction has not run yet for this attachment (status <b>{{ doc.status }}</b>): no page rows are stored. Nothing is shown as extracted.</div>
+      {% else %}
+      <div class="pagebar">
+        <button type="button" class="btn small" id="prevpage" title="previous page (←)">← prev</button>
+        <form id="jumpform" class="inline"><label>page <input type="number" id="jump" min="1" max="{{ pages|length }}" value="{{ pg.page_no }}"></label> <span class="dim">of {{ pages|length }}</span> <button class="btn small" type="submit">go</button></form>
+        <button type="button" class="btn small" id="nextpage" title="next page (→)">next →</button>
+        <label class="toggle"><input type="checkbox" id="toggleboxes" checked> boxes</label>
+        <button type="button" class="btn small" id="togglenav">page grid</button>
+        <span class="legend">
+          <span class="lg extracted">extracted</span><span class="lg blank">blank</span><span class="lg failed">failed</span><span class="lg missing">no row</span><span class="lg hasunc">has uncertain units</span><span class="lg hasfail">failure recorded</span>
+        </span>
+      </div>
+      <div class="pagenav" id="pagenav" data-base="{% url 'source' source_id %}" data-doc="{{ doc.document_id }}" data-fragment="{% url 'page_fragment' source_id doc.document_id 0 %}">
+        {% for p in pages %}<a href="{% url 'source' source_id %}?{% qs doc=doc.document_id page=p.page_no %}" data-page="{{ p.page_no }}" class="pn {{ p.status }}{% if p.uncertain %} hasunc{% endif %}{% if p.failures %} hasfail{% endif %}{% if p.rotated %} rot{% endif %}{% if p.page_no == pg.page_no %} cur{% endif %}" title="page {{ p.page_no }}{% if p.printed_label %} (printed {{ p.printed_label }}){% endif %}: {{ p.status }}, {{ p.units }} units, {{ p.uncertain }} uncertain, {{ p.tables }} tables{% if p.failures %}, {{ p.failures }} failure(s){% endif %}{% if p.rotated %}, rotated content{% endif %}">{{ p.page_no }}</a>{% endfor %}
+      </div>
+      <div class="kindlegend">{% for k in unit_kinds %}<span class="kindtag k-{{ k }}">{{ k|label }}</span>{% endfor %}</div>
+      {% endif %}
+    </div>
+    <div id="pageslot" data-highlight-unit="{{ highlight_unit }}" data-highlight-cell="{{ highlight_cell }}">
+      {% if pages %}{% include "docintel_web/_page.html" %}{% endif %}
+    </div>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

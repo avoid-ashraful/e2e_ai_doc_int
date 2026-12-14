@@ -1,0 +1,124 @@
+<div class="pageview" id="pageview" data-page="{{ pg.page_no }}" data-doc="{{ pg.doc.document_id }}" data-last="{{ pg.last_page }}">
+  <div class="pagehead">
+    <b>Physical page {{ pg.page_no }}</b> <span class="dim">of {{ pg.doc.page_count|default_if_none:"?" }}</span>
+    {% if pg.page %}
+      <span class="badge {{ pg.page.status|status_class }}">{{ pg.page.status }}</span>
+      <span class="kv">printed label <b>{{ pg.page.printed_label|default_if_none:"not read" }}</b></span>
+      <span class="kv">size <b>{{ pg.page.width_pt|floatformat:0 }} × {{ pg.page.height_pt|floatformat:0 }} pt</b></span>
+      <span class="kv">PDF /Rotate <b>{{ pg.page.pdf_rotation|default_if_none:"—" }}°</b></span>
+      <span class="kv{% if pg.page.content_rotation %} warnkv{% endif %}" title="clockwise degrees needed to make the content upright; the image below is shown as stored">content rotation detected <b>{{ pg.page.content_rotation|default_if_none:"—" }}°</b></span>
+      <span class="kv">rendered at <b>{{ pg.page.dpi|default_if_none:"?" }} dpi</b></span>
+      {% if pg.image.available %}<a href="{% url 'page_image' source_id pg.doc.document_id pg.page_no %}?full=1" target="_blank" rel="noopener">stored PNG ({{ pg.image.width_px }}×{{ pg.image.height_px }})</a>{% endif %}
+      {% if pg.page.failure_reason %}<div class="note bad">Page failure: {{ pg.page.failure_reason }}</div>{% endif %}
+    {% endif %}
+  </div>
+
+  {% if not pg.page %}
+    {% if pg.doc.status == "extracted" %}
+      <div class="note bad">No row is stored in <code>pages</code> for physical page {{ pg.page_no }}, although the document is marked extracted.</div>
+    {% else %}
+      <div class="note muted">Extraction has not produced physical page {{ pg.page_no }} yet (document status: <b>{{ pg.doc.status }}</b>). Not run yet - nothing is shown as extracted.</div>
+    {% endif %}
+  {% else %}
+  {% if pg.page.content_rotation %}<div class="note warn">This page's content is rotated: the extractor detected that {{ pg.page.content_rotation }}° clockwise makes it upright. The image is shown exactly as stored, and boxes are drawn in the stored page's coordinates.</div>{% endif %}
+  {% for f in pg.failures %}<div class="note bad"><b>Failure recorded ({{ f.stage }} / {{ f.code }}):</b> {{ f.message }} <span class="dim small">{{ f.created_at|ts }}</span></div>{% endfor %}
+
+  <div class="pagecols">
+    <div class="imgcol">
+      {% if pg.image.available %}
+      <div class="imgwrap">
+        <img src="{% url 'page_image' source_id pg.doc.document_id pg.page_no %}?w=1400" alt="Rendered image of physical page {{ pg.page_no }}" width="{{ pg.image.width_px }}" height="{{ pg.image.height_px }}">
+        <svg class="overlay" viewBox="0 0 {{ pg.vb_w }} {{ pg.vb_h }}" preserveAspectRatio="none" aria-label="unit bounding boxes">
+          {% for u in pg.units %}{% if u.bbox_list %}<rect class="ub k-{{ u.kind }}{% if u.uncertain %} unc{% endif %}" data-unit="{{ u.unit_id }}" x="{{ u.bbox_list.0 }}" y="{{ u.bbox_list.1 }}" width="{{ u.bbox_list|bw }}" height="{{ u.bbox_list|bh }}"><title>#{{ u.seq }} {{ u.kind }}{% if u.uncertain %} (uncertain){% endif %}</title></rect>{% endif %}{% endfor %}
+          <rect class="cellhl" id="cellhl" x="0" y="0" width="0" height="0"></rect>
+        </svg>
+      </div>
+      {% elif pg.image.recorded %}
+        <div class="note bad">The page image recorded for this page (<code>{{ pg.page.image_path }}</code>) is not in the data directory.</div>
+      {% else %}
+        <div class="note muted">No page image is recorded for this page.</div>
+      {% endif %}
+    </div>
+
+    <div class="unitcol">
+      <div class="stored">
+        <h4>Stored as - conservation for page {{ pg.page_no }}</h4>
+        <div class="chips">
+          <span class="chip {% if pg.summary.unit_count_recorded is not None and pg.summary.unit_count_recorded != pg.summary.units %}bad{% endif %}">units on page <b>{{ pg.summary.units }}</b>{% if pg.summary.unit_count_recorded is not None and pg.summary.unit_count_recorded != pg.summary.units %} (pages.unit_count says {{ pg.summary.unit_count_recorded }}){% endif %}</span>
+          {% if pg.summary.uncertain %}<span class="chip warn">uncertain units <b>{{ pg.summary.uncertain }}</b></span>{% endif %}
+          {% if pg.summary.no_bbox %}<span class="chip warn" title="units with no location on the page (no box can be drawn)">units without a location <b>{{ pg.summary.no_bbox }}</b></span>{% endif %}
+          {% if pg.summary.tables %}<span class="chip">tables <b>{{ pg.summary.tables }}</b> · cells <b>{{ pg.summary.cells }}</b>{% if pg.summary.cells_uncertain %} · uncertain cells <b>{{ pg.summary.cells_uncertain }}</b>{% endif %}</span>{% endif %}
+          {% if not pg.chunked %}
+            <span class="chip muted">chunking not run yet - no unit is mapped to a chunk</span>
+          {% else %}
+            <span class="chip {% if pg.summary.unmapped or pg.summary.multi_primary %}bad{% else %}good{% endif %}">units with exactly one primary chunk <b>{{ pg.summary.with_primary }} / {{ pg.summary.units }}</b></span>
+            {% if pg.summary.unmapped %}<span class="chip bad">units with NO primary chunk <b>{{ pg.summary.unmapped }}</b></span>{% endif %}
+            {% if pg.summary.multi_primary %}<span class="chip bad">units with several primary chunks <b>{{ pg.summary.multi_primary }}</b></span>{% endif %}
+            <span class="chip">owning chunks <b>{{ pg.summary.primary_chunks }}</b></span>
+            {% if not pg.indexed %}
+              <span class="chip muted">index not built yet</span>
+            {% else %}
+              <span class="chip {% if pg.summary.chunks_fts == pg.summary.primary_chunks %}good{% else %}bad{% endif %}">in lexical index <b>{{ pg.summary.chunks_fts }} / {{ pg.summary.primary_chunks }}</b></span>
+              <span class="chip {% if pg.summary.chunks_vector == pg.summary.primary_chunks %}good{% else %}bad{% endif %}">in vector index <b>{{ pg.summary.chunks_vector }} / {{ pg.summary.primary_chunks }}</b></span>
+              {% if pg.summary.chunks_stale %}<span class="chip bad">stale vectors <b>{{ pg.summary.chunks_stale }}</b></span>{% endif %}
+            {% endif %}
+          {% endif %}
+          <span class="chip {% if pg.summary.failures %}bad{% endif %}">failures recorded for page <b>{{ pg.summary.failures }}</b></span>
+        </div>
+        <div class="chips">
+          <span class="chip plain">engines <b>{{ pg.meta_view.engines|join:", "|default:"not recorded" }}</b></span>
+          {% if pg.meta_view.vlm_used is not None %}<span class="chip plain">vision LLM reading <b>{{ pg.meta_view.vlm_used|yesno:"used,not used" }}</b>{% if pg.meta_view.vlm_reasons %} ({{ pg.meta_view.vlm_reasons|join:", " }}){% endif %}</span>{% endif %}
+          <span class="chip plain">OCR agreement <b>{% if pg.meta_view.agreement_rate is not None %}{{ pg.meta_view.agreement_rate|pct }}{% else %}not recorded{% endif %}</b></span>
+          <span class="chip plain">words {% for k, v in pg.meta_view.word_counts|pairs %}{{ k }} <b>{{ v }}</b>{% if not forloop.last %}, {% endif %}{% endfor %}</span>
+          <span class="chip {% if pg.meta_view.words_unassigned %}bad{% else %}plain{% endif %}">words assigned to units <b>{{ pg.meta_view.words_assigned|default_if_none:"?" }}</b> · unassigned <b>{{ pg.meta_view.words_unassigned|default_if_none:"not recorded" }}</b>{% if pg.meta_view.words_duplicated %} · duplicated <b>{{ pg.meta_view.words_duplicated }}</b>{% endif %}</span>
+        </div>
+        <details><summary>extraction meta as stored (pages.meta_json)</summary><pre class="src">{{ pg.meta|pretty }}</pre></details>
+      </div>
+
+      {% for u in pg.units %}
+      <article class="unit k-{{ u.kind }}{% if u.uncertain %} unc{% endif %}" id="u-{{ u.unit_id|slug }}" data-unit="{{ u.unit_id }}">
+        <header>
+          <span class="seq">#{{ u.seq }}</span>
+          <span class="kindtag k-{{ u.kind }}">{{ u.kind|label }}{% if u.heading_level %} h{{ u.heading_level }}{% endif %}</span>
+          {% if u.uncertain %}<span class="badge warn">uncertain</span>{% endif %}
+          <span class="dim small">confidence {{ u.confidence|conf }}</span>
+          {% if u.reading_meta.support %}<span class="dim small" title="engines that agree with the stored text">support {{ u.reading_meta.support }}</span>{% endif %}
+          {% if not u.bbox_list %}<span class="chip warn small">no location on page</span>{% endif %}
+          <code class="dim small uid" title="{{ u.unit_id }}">{{ u.unit_id|tail }}</code>
+        </header>
+        {% if u.section %}<div class="section">{{ u.section|join:" › " }}</div>{% endif %}
+        {% if u.uncertain %}<div class="uncnote">{{ u.uncertainty_note|default:"flagged uncertain (no note stored)" }}</div>{% endif %}
+        {% if u.table %}
+          {% include "docintel_web/_table.html" with t=u.table whole=False %}
+          <details><summary>table text as stored in units.text (markdown)</summary><pre class="src">{{ u.text }}</pre></details>
+        {% else %}
+          {% if u.kind == "table" %}<div class="note bad">This unit is a table but no <code>tables</code> row is linked to it.</div>{% endif %}
+          <div class="utext">{{ u.text }}</div>
+        {% endif %}
+        <div class="storedas">
+          <span class="dim small">stored as:</span>
+          {% for c in u.chunks %}
+            <span class="chunkref role-{{ c.role }}"><a href="{% url 'chunks' source_id %}?{% qs chunk=c.chunk_id %}" title="{{ c.chunk_id }}">{{ c.chunk_id|short:14 }}</a> {{ c.kind }} · <b>{{ c.role }}</b>
+              {% if pg.indexed %}· <span class="{% if c.index.fts %}ok{% else %}bad{% endif %}">lexical {% if c.index.fts %}✓{% else %}✗ missing{% endif %}</span> · <span class="{% if c.index.vector and not c.index.stale %}ok{% else %}bad{% endif %}">vector {% if c.index.stale %}✗ stale{% elif c.index.vector %}✓{% else %}✗ missing{% endif %}</span>{% else %}· <span class="dim">not indexed yet</span>{% endif %}</span>
+          {% empty %}
+            {% if pg.chunked %}<span class="bad">no chunk holds this unit</span>{% else %}<span class="dim small">not chunked yet</span>{% endif %}
+          {% endfor %}
+          {% if u.chunks and not u.primary %}<span class="bad">no PRIMARY chunk (context only)</span>{% endif %}
+        </div>
+        <details class="readings"><summary>raw readings ({{ u.engine_readings|length }} engine{{ u.engine_readings|length|pluralize }})</summary>
+          {% if u.engine_readings %}<dl>{% for k, v in u.engine_readings|pairs %}<dt>{{ k }}</dt><dd>{{ v|compact }}</dd>{% endfor %}</dl>{% else %}<div class="dim">No per-engine readings are stored for this unit.</div>{% endif %}
+          {% if u.reading_meta %}<div class="dim small">{% for k, v in u.reading_meta|pairs %}{{ k|label }}: {{ v|compact }}{% if not forloop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+          <div class="dim small">bbox (pt): {{ u.bbox_list|compact }} · unit id <code>{{ u.unit_id }}</code>{% if u.parent_unit_id %} · parent <code>{{ u.parent_unit_id|tail }}</code>{% endif %}</div>
+        </details>
+      </article>
+      {% empty %}
+        <div class="note {% if pg.page.status == 'blank' %}muted{% else %}warn{% endif %}">No units are stored for this page{% if pg.page.status == "blank" %} (the page is recorded as blank){% endif %}.</div>
+      {% endfor %}
+      {% for t in pg.orphan_tables %}
+        <div class="note bad">Table <code>{{ t.table_id }}</code> is stored for this page but no unit on the page points at it.</div>
+        {% include "docintel_web/_table.html" with t=t whole=False %}
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</div>

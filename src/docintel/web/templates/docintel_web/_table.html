@@ -1,0 +1,33 @@
+{# t = table dict from data.load_table; source_id; whole = True on the logical-table page #}
+<div class="tablebox" id="t-{{ t.table_id|slug }}">
+  <div class="tablehead">
+    <b>{{ t.title|default:"(no title read)" }}</b>
+    {% if t.meta.title_inherited %}<span class="chip" title="title carried over from the first fragment">title inherited</span>{% endif %}
+    {% if t.unit_scale %}<span class="chip scale" title="unit scale as printed">{{ t.unit_scale }}</span>{% else %}<span class="chip muted">no unit scale read</span>{% endif %}
+    <span class="dim">{{ t.n_rows }} × {{ t.n_cols }} · {{ t.header_rows }} header row{{ t.header_rows|pluralize }} · {{ t.cells_stored }} cells stored</span>
+    {% if t.cells_uncertain %}<span class="chip warn">{{ t.cells_uncertain }} uncertain cell{{ t.cells_uncertain|pluralize }}</span>{% endif %}
+    {% if t.cells_missing %}<span class="chip bad" title="grid positions that no stored cell covers">{{ t.cells_missing }} position{{ t.cells_missing|pluralize }} without a cell</span>{% endif %}
+    <code class="dim small">{{ t.table_id|tail }}</code>
+  </div>
+  {% if not whole %}
+  {% if t.continues_from or t.continues_to or t.fragments > 1 %}
+  <div class="contlinks">
+    <span class="chip info">fragment of a table split across pages ({{ t.fragments }} fragments)</span>
+    {% if t.continues_from %}{% if t.continues_from_row %}<a class="pagelink" data-page="{{ t.continues_from_row.page_no }}" href="{% url 'source' source_id %}?{% qs doc=t.continues_from_row.document_id page=t.continues_from_row.page_no %}">← continues from page {{ t.continues_from_row.page_no }}</a>{% else %}<span class="bad">continues from <code>{{ t.continues_from }}</code>, which is not stored</span>{% endif %}{% endif %}
+    {% if t.continues_to %}{% if t.continues_to_row %}<a class="pagelink" data-page="{{ t.continues_to_row.page_no }}" href="{% url 'source' source_id %}?{% qs doc=t.continues_to_row.document_id page=t.continues_to_row.page_no %}">continues on page {{ t.continues_to_row.page_no }} →</a>{% else %}<span class="bad">continues on <code>{{ t.continues_to }}</code>, which is not stored</span>{% endif %}{% endif %}
+    <a href="{% url 'logical_table' source_id %}?{% qs id=t.table_id %}">view whole logical table</a>
+    {% if t.meta.continuation_reason %}<span class="dim small">linked because: {{ t.meta.continuation_reason }}</span>{% endif %}
+  </div>
+  {% endif %}
+  {% endif %}
+  <div class="tablescroll">
+    <table class="xt">
+      {% for row in t.grid %}
+      <tr{% if forloop.counter0 < t.header_rows %} class="hdr"{% endif %}>
+        {% for c in row %}{% if c.missing %}<td class="miss" title="no cell is stored for row {{ c.row_idx }}, column {{ c.col_idx }}">∅</td>{% else %}<{% if c.is_col_header %}th{% else %}td{% endif %} id="c-{{ c.cell_id|slug }}" data-cell="{{ c.cell_id }}"{% if c.bbox %} data-bbox="{{ c.bbox }}"{% endif %}{% if c.row_span > 1 %} rowspan="{{ c.row_span }}"{% endif %}{% if c.col_span > 1 %} colspan="{{ c.col_span }}"{% endif %} class="{% if c.numeric_value is not None %}num {% endif %}{% if c.uncertain %}unc {% endif %}{% if c.is_row_header %}rh {% endif %}{% if c.overlap %}overlap{% endif %}" title="{{ c.cell_id|tail }}&#10;row: {{ c.row_label|default_if_none:'—' }}&#10;column: {{ c.col_label|default_if_none:'—' }}&#10;numeric value: {{ c.numeric_value|default_if_none:'(not numeric)' }}{% if c.uncertain %}&#10;UNCERTAIN - readings: {{ c.readings_obj|compact }}{% endif %}{% if c.overlap %}&#10;stored under another cell's span{% endif %}">{{ c.text }}{% if c.uncertain %}<sup class="uncmark">?</sup>{% endif %}</{% if c.is_col_header %}th{% else %}td{% endif %}>{% endif %}{% endfor %}
+      </tr>
+      {% empty %}<tr><td class="miss">no cells stored for this table</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+</div>

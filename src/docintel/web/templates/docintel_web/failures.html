@@ -1,0 +1,22 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Failures - {{ email.subject|default:source_id }}{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Failures recorded <span class="dim small">{{ failures|length }}</span></h1>
+  <p class="dim">Everything a stage could not read, verify or complete is written to the <code>failures</code> table instead of being dropped. This is that table for this source.</p>
+  {% if failures %}
+  <div class="scrollx"><table class="grid">
+    <thead><tr><th>Stage</th><th>Code</th><th>Document</th><th>Page</th><th>Unit</th><th>Message</th><th>Recorded</th><th>Run</th></tr></thead>
+    {% for f in failures %}
+    <tr>
+      <td>{{ f.stage }}</td><td><code>{{ f.code }}</code></td><td>{{ f.filename|default:f.document_id|default:"—" }}</td>
+      <td class="num">{% if f.page_no and f.document_id %}<a href="{% url 'source' source_id %}?{% qs doc=f.document_id page=f.page_no unit=f.unit_id %}">{{ f.page_no }}</a>{% else %}—{% endif %}</td>
+      <td>{% if f.unit_id %}<code class="small">{{ f.unit_id|tail }}</code>{% else %}—{% endif %}</td>
+      <td class="wrap">{{ f.message }}</td><td class="nowrap">{{ f.created_at|ts }}</td><td><code class="small">{{ f.run_id|default:"—" }}</code></td>
+    </tr>
+    {% endfor %}
+  </table></div>
+  {% else %}<div class="note good">No failures are recorded for this source.</div>{% endif %}
+</main>
+{% endblock %}

@@ -1,0 +1,43 @@
+<div class="job state-{{ job.state }}">
+  <div class="jobhead">
+    <span class="badge {{ job.state|status_class }}">{{ job.state }}</span>
+    <b>{{ job.title }}</b>
+    <span class="dim">started {{ job.started_at|ts }} · {{ job.elapsed_s }} s{% if job.state == "running" %} elapsed{% endif %}</span>
+  </div>
+  {% if job.error %}<div class="note bad"><b>Failed:</b> {{ job.error }}</div>{% endif %}
+  {% if trace %}<details><summary>traceback</summary><pre class="src">{{ trace }}</pre></details>{% endif %}
+  {% if job.kind == "pipeline" %}
+    <div class="dim">run <code>{{ job.run_id }}</code>{% if run %} · run status in database: <span class="badge {{ run.status|status_class }}">{{ run.status }}</span>{% else %} · no run row yet{% endif %}</div>
+    <ol class="stages">
+      {% for r in receipts %}
+      <li class="{{ r.status|status_class }}"><span class="badge {{ r.status|status_class }}">{{ r.status }}</span> <b>{{ r.stage }}</b>
+        {% if r.document_id %}<code>{{ r.document_id|short:20 }}</code>{% endif %} <span class="dim">{{ r.duration_ms|ms }}</span>
+        {% for k, v in r.counts|pairs %}<span class="kv">{{ k|label }} <b>{{ v|compact }}</b></span>{% endfor %}
+        {% if r.error %}<div class="bad">{{ r.error }}</div>{% endif %}
+        {% if r.status == "skipped" and r.detail.reason %}<div class="dim">{{ r.detail.reason }}</div>{% endif %}
+      </li>
+      {% endfor %}
+      {% for s in pending %}<li class="pending"><span class="badge {% if forloop.first %}run{% else %}muted{% endif %}">{% if forloop.first %}running / waiting{% else %}pending{% endif %}</span> <b>{{ s }}</b> <span class="dim">no receipt yet</span></li>{% endfor %}
+      {% for s in not_reached %}<li class="pending"><span class="badge muted">no receipt</span> <b>{{ s }}</b> <span class="dim">this run did not write a receipt for this stage</span></li>{% endfor %}
+    </ol>
+    {% if pages and pages.expected %}<div class="dim">page rows in the database for this source: {{ pages.stored }} of {{ pages.expected }} physical pages</div>{% endif %}
+    {% if job.state == "done" %}
+      <div class="note {{ job.result.status|status_class }}">Pipeline returned status <b>{{ job.result.status|label }}</b>{% if job.result.duplicate %} (repeat delivery of a message already stored){% endif %}{% if job.result.stopped_after %}, stopped after {{ job.result.stopped_after }}{% endif %}.
+        {% for r in job.result.reasons %}<div>{{ r }}</div>{% endfor %}</div>
+    {% endif %}
+    {% if source_id %}<a class="btn" href="{% url 'source' source_id %}">Open admin screen</a> <a class="btn" href="{% url 'answers' source_id %}">Open answers</a>{% endif %}
+  {% else %}
+    {% if job.state == "running" %}<div class="dim">Working… the model call can take a minute or more per question.</div>{% endif %}
+    {% if answers_written is not None %}<div class="dim">answers written to the database since this job started: <b>{{ answers_written }}</b>{% if questions_total %} (questions from the email: {{ questions_total }}){% endif %}</div>{% endif %}
+    {% if job.state == "done" %}
+      {% for s in job.result.sources %}
+        <div><code>{{ s.source_id }}</code>
+          {% if s.questions is not None %}questions found: <b>{{ s.questions }}</b>{% endif %}
+          {% if s.answers is not None %}answers returned: <b>{{ s.answers }}</b> {% for st in s.statuses %}<span class="badge {{ st|status_class }}">{{ st|label }}</span> {% endfor %}{% endif %}
+          {% if s.status %}<span class="badge {{ s.status|status_class }}">{{ s.status|label }}</span>{% endif %}
+          <a href="{% url 'answers' s.source_id %}{% if s.answer_id %}#ans-{{ s.answer_id|slug }}{% endif %}">open answers</a>
+        </div>
+      {% endfor %}
+    {% endif %}
+  {% endif %}
+</div>

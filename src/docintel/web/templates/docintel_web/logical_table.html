@@ -1,0 +1,42 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Logical table - {{ lt.title|default:lt.logical_table_id }}{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<main class="page" id="logicaltable" data-highlight-cell="{{ highlight_cell }}">
+  <h1>{{ lt.title|default:"(no title read)" }} {% if lt.unit_scale %}<span class="chip scale">{{ lt.unit_scale }}</span>{% endif %}</h1>
+  <div class="chips">
+    <span class="chip {% if lt.fragments|length > 1 %}info{% endif %}">{{ lt.fragments|length }} fragment{{ lt.fragments|length|pluralize }} on page{{ lt.fragments|length|pluralize }}
+      {% for t in lt.fragments %}<a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.page_no unit=t.unit_id %}">{{ t.page_no }}</a>{% if not forloop.last %}, {% endif %}{% endfor %}</span>
+    <span class="chip">rows <b>{{ lt.rows }}</b></span><span class="chip">cells stored <b>{{ lt.cells }}</b></span>
+    {% if lt.cells_uncertain %}<span class="chip warn">uncertain cells <b>{{ lt.cells_uncertain }}</b></span>{% endif %}
+    <code class="dim small">logical id {{ lt.logical_table_id }}</code>
+  </div>
+  {% if lt.linked_outside_logical_id %}<div class="note bad">Fragments reached through continues_from / continues_to that do not carry the same logical_table_id: {{ lt.linked_outside_logical_id|join:", " }}</div>{% endif %}
+  {% if lt.fragments|length > 1 %}
+    {% if lt.same_columns %}
+    <h2>Stitched view <span class="dim small">every fragment in page order, in one grid; nothing is merged or dropped - repeated header rows are kept</span></h2>
+    <div class="tablescroll tall">
+      <table class="xt">
+        {% for t in lt.fragments %}
+        <tbody>
+          <tr class="fragsep"><td colspan="{{ lt.n_cols }}">fragment {{ forloop.counter }} of {{ lt.fragments|length }} · <a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.page_no unit=t.unit_id %}">physical page {{ t.page_no }}</a> · <code>{{ t.table_id|tail }}</code> · {{ t.n_rows }} rows{% if t.cells_uncertain %} · {{ t.cells_uncertain }} uncertain cells{% endif %}{% if t.cells_missing %} · <span class="bad">{{ t.cells_missing }} positions without a cell</span>{% endif %}</td></tr>
+          {% for row in t.grid %}
+          <tr class="{% if forloop.counter0 < t.header_rows %}hdr{% if not forloop.parentloop.first %} rep{% endif %}{% endif %}">
+            {% for c in row %}{% if c.missing %}<td class="miss" title="no cell stored">∅</td>{% else %}<{% if c.is_col_header %}th{% else %}td{% endif %} id="c-{{ c.cell_id|slug }}" data-cell="{{ c.cell_id }}"{% if c.row_span > 1 %} rowspan="{{ c.row_span }}"{% endif %}{% if c.col_span > 1 %} colspan="{{ c.col_span }}"{% endif %} class="{% if c.numeric_value is not None %}num {% endif %}{% if c.uncertain %}unc {% endif %}{% if c.is_row_header %}rh{% endif %}" title="page {{ t.page_no }} · {{ c.cell_id|tail }}&#10;row: {{ c.row_label|default_if_none:'—' }}&#10;column: {{ c.col_label|default_if_none:'—' }}&#10;numeric value: {{ c.numeric_value|default_if_none:'(not numeric)' }}{% if c.uncertain %}&#10;UNCERTAIN - readings: {{ c.readings_obj|compact }}{% endif %}">{{ c.text }}{% if c.uncertain %}<sup class="uncmark">?</sup>{% endif %}</{% if c.is_col_header %}th{% else %}td{% endif %}>{% endif %}{% endfor %}
+          </tr>
+          {% endfor %}
+        </tbody>
+        {% endfor %}
+      </table>
+    </div>
+    {% else %}
+    <div class="note warn">The fragments do not have the same number of columns, so they are not laid into one grid. They are shown below in page order, each exactly as stored.</div>
+    {% endif %}
+  {% endif %}
+  <h2>{% if lt.fragments|length > 1 %}Fragments as stored{% else %}Table as stored{% endif %}</h2>
+  {% for t in lt.fragments %}
+    <h3>Physical page <a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.page_no unit=t.unit_id %}">{{ t.page_no }}</a></h3>
+    {% include "docintel_web/_table.html" with t=t whole=True %}
+  {% endfor %}
+</main>
+{% endblock %}

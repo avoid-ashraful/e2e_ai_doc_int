@@ -1,0 +1,60 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Answers - {{ email.subject|default:source_id }}{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<main class="page" id="answerspage">
+  <h1>Answers <span class="dim small">{{ view.answers_total }} stored for this source</span></h1>
+  {% if component_error %}<div class="note bad">{{ component_error }}. Stored answers are still shown; new answers cannot be produced until the component is present.</div>{% endif %}
+  {% if not conservation.chunked %}<div class="note warn">This source has no chunks yet (chunking / indexing not run), so there is nothing to retrieve from. Answering will report that honestly rather than guess.</div>
+  {% elif not conservation.index_ok %}<div class="note warn">The index does not cover every chunk ({{ conservation.chunks_fts }} lexical / {{ conservation.chunks_vector }} vector of {{ conservation.chunks }} chunks). Retrieval may miss content.</div>{% endif %}
+
+  <section class="card">
+    <div class="rowbetween">
+      <h2>Questions found in the email <span class="dim small">{{ view.email_questions|length }}</span></h2>
+      <div class="actions">
+        <form class="jobform inline" method="post" action="{% url 'answers_run' source_id %}" data-target="jobs" data-reload="1">{% csrf_token %}<input type="hidden" name="mode" value="extract"><button class="btn" type="submit">{% if view.email_questions %}Re-read questions from the email{% else %}Find questions in the email{% endif %}</button></form>
+        <form class="jobform inline" method="post" action="{% url 'answers_run' source_id %}" data-target="jobs" data-reload="1">{% csrf_token %}<input type="hidden" name="mode" value="all"><button class="btn primary" type="submit">Answer all</button></form>
+      </div>
+    </div>
+    <div id="jobs">{% for j in jobs %}<div class="jobbox" data-job-url="{% url 'job' j.job_id %}"{% if j.state == "running" %} data-reload="1"{% endif %}></div>{% endfor %}</div>
+
+    {% for q in view.email_questions %}
+    <div class="question" id="q-{{ q.question_id|slug }}">
+      <div class="qhead">
+        <span class="qlabel">{{ q.label|default:"Q" }}</span>
+        <div class="qtext">{{ q.text }}</div>
+        <form class="jobform inline" method="post" action="{% url 'answers_run' source_id %}" data-target="jobs" data-reload="1">{% csrf_token %}<input type="hidden" name="mode" value="question"><input type="hidden" name="question_id" value="{{ q.question_id }}"><button class="btn small" type="submit">{% if q.answer %}Re-run{% else %}Answer{% endif %}</button></form>
+      </div>
+      {% if q.answer %}{% include "docintel_web/_answer.html" with a=q.answer %}{% if q.earlier %}<div class="dim small">{{ q.earlier }} earlier answer{{ q.earlier|pluralize }} to this question {{ q.earlier|pluralize:"is,are" }} also stored; the latest is shown.</div>{% endif %}
+      {% else %}<div class="note muted">Not answered yet.</div>{% endif %}
+    </div>
+    {% empty %}
+    <div class="note muted">No questions have been extracted from this email yet. Use “Find questions in the email”, or ask your own question below.</div>
+    {% endfor %}
+  </section>
+
+  <section class="card">
+    <h2>Ask a new question about this email and its attachment</h2>
+    <form class="jobform askform" method="post" action="{% url 'answers_run' source_id %}" data-target="jobs" data-reload="1">{% csrf_token %}
+      <input type="hidden" name="mode" value="free">
+      <textarea name="text" rows="2" maxlength="4000" required placeholder="Type any question. It is answered only from the stored email and document, with citations, or declined if the evidence is not there."></textarea>
+      <button class="btn primary" type="submit">Ask</button>
+      <a href="{% url 'search' %}?{% qs source=source_id %}">or inspect raw retrieval</a>
+    </form>
+    {% for q in view.user_questions %}
+    <div class="question" id="q-{{ q.question_id|slug }}">
+      <div class="qhead"><span class="qlabel user">{{ q.label|default:"asked" }}</span><div class="qtext">{{ q.text }}</div>
+        <form class="jobform inline" method="post" action="{% url 'answers_run' source_id %}" data-target="jobs" data-reload="1">{% csrf_token %}<input type="hidden" name="mode" value="question"><input type="hidden" name="question_id" value="{{ q.question_id }}"><button class="btn small" type="submit">{% if q.answer %}Re-run{% else %}Answer{% endif %}</button></form></div>
+      {% if q.answer %}{% include "docintel_web/_answer.html" with a=q.answer %}{% else %}<div class="note muted">Not answered yet.</div>{% endif %}
+    </div>
+    {% endfor %}
+    {% for o in view.others %}
+    <div class="question">
+      <div class="qhead"><span class="qlabel user">asked</span><div class="qtext">{{ o.text }}</div></div>
+      {% include "docintel_web/_answer.html" with a=o.answer %}
+      {% if o.earlier %}<div class="dim small">{{ o.earlier }} earlier answer{{ o.earlier|pluralize }} to the same text {{ o.earlier|pluralize:"is,are" }} also stored.</div>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+</main>
+{% endblock %}

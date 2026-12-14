@@ -1,0 +1,31 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Ask - docintel{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Ask</h1>
+  {% if component_error %}<div class="note bad">{{ component_error }}. Stored answers are still shown below.</div>{% endif %}
+  <section class="card">
+    {% if sources %}
+    <form class="jobform askform" method="post" action="{% url 'ask' %}" data-target="jobs" data-reload="1">{% csrf_token %}
+      <label>Source <select name="source">
+        {% for s in sources %}<option value="{{ s.source_id }}"{% if s.source_id == selected %} selected{% endif %}>{{ s.subject|default:"(no subject)"|truncatechars:70 }} - {{ s.source_id }}</option>{% endfor %}
+        {% if sources|length > 1 %}<option value="all"{% if selected == "all" %} selected{% endif %}>All sources (one answer per source)</option>{% endif %}
+      </select></label>
+      <textarea name="text" rows="2" maxlength="4000" required placeholder="Type any question about the chosen email and its attachment."></textarea>
+      <button class="btn primary" type="submit">Ask</button>
+    </form>
+    {% else %}<div class="note muted">Nothing has been received yet. <a href="{% url 'inbox' %}">Upload an .eml file first.</a></div>{% endif %}
+    <div id="jobs">{% for j in jobs %}<div class="jobbox" data-job-url="{% url 'job' j.job_id %}"{% if j.state == "running" %} data-reload="1"{% endif %}></div>{% endfor %}</div>
+  </section>
+  <section class="card">
+    <h2>Most recent stored answers <span class="dim small">{{ recent|length }}</span></h2>
+    {% for a in recent %}
+    <div class="question">
+      <div class="qhead"><span class="qlabel user">asked</span><div class="qtext">{{ a.question_text }}<div class="dim small">about <a href="{% url 'answers' a.source_id %}#{{ a.anchor }}">{{ a.subject|default:a.source_id }}</a></div></div></div>
+      {% include "docintel_web/_answer.html" with a=a %}
+    </div>
+    {% empty %}<div class="note muted">No answers are stored yet.</div>
+    {% endfor %}
+  </section>
+</main>
+{% endblock %}

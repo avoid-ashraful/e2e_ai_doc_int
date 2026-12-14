@@ -1,0 +1,74 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Chunks - {{ email.subject|default:source_id }}{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Chunks <span class="dim small">{{ listing.total }} match{{ listing.total|pluralize:"es" }}{% for k in listing.kinds %} · {{ k.kind }} {{ k.n }}{% endfor %}</span></h1>
+  {% if not listing.kinds %}<div class="note muted">Chunking has not run yet for this source: no rows in <code>chunks</code>.</div>{% endif %}
+  <form class="filters" method="get" action="{% url 'chunks' source_id %}">
+    <label>kind <select name="kind"><option value="">any</option>{% for k in listing.kinds %}<option value="{{ k.kind }}"{% if k.kind == filters.kind %} selected{% endif %}>{{ k.kind }} ({{ k.n }})</option>{% endfor %}</select></label>
+    <label>page <input type="number" name="page" min="1" value="{{ page_filter }}"></label>
+    <label>text contains <input type="text" name="q" value="{{ filters.q }}" size="28"></label>
+    <label>index <select name="state"><option value="">any</option><option value="no_fts"{% if filters.state == "no_fts" %} selected{% endif %}>not in lexical index</option><option value="no_vector"{% if filters.state == "no_vector" %} selected{% endif %}>not in vector index</option></select></label>
+    <button class="btn" type="submit">Filter</button> <a href="{% url 'chunks' source_id %}">reset</a>
+  </form>
+
+  {% if missing_chunk %}<div class="note bad">Chunk <code>{{ missing_chunk }}</code> is not stored for this source.</div>{% endif %}
+  {% if selected %}
+  <section class="card chunkdetail" id="chunk">
+    <h2><code>{{ selected.chunk_id }}</code> <span class="chip">{{ selected.kind }}</span> <span class="dim small">seq {{ selected.seq }} · pages {{ selected.page_start|default_if_none:"—" }}{% if selected.page_end and selected.page_end != selected.page_start %}–{{ selected.page_end }}{% endif %} · revision {{ selected.revision_id }}</span></h2>
+    <div class="chips">
+      <span class="chip {% if selected.index.fts %}good{% else %}bad{% endif %}">lexical index {% if selected.index.fts %}✓{% if selected.index.fts > 1 %} ({{ selected.index.fts }} entries - duplicate){% endif %}{% else %}✗ not indexed{% endif %}</span>
+      <span class="chip {% if selected.index.vector and not selected.index.stale %}good{% else %}bad{% endif %}">vector index {% if selected.index.stale %}✗ stale (content hash differs){% elif selected.index.vector %}✓ {{ selected.index.model }}{% else %}✗ not indexed{% endif %}</span>
+      {% if selected.table_id %}<a class="chip" href="{% url 'logical_table' source_id %}?{% qs id=selected.table_id %}">table {{ selected.table_id|tail }}</a>{% endif %}
+      <span class="chip plain">content sha256 <code>{{ selected.content_sha256|short:16 }}</code></span>
+    </div>
+    {% if selected.section %}<div class="section">{{ selected.section|join:" › " }}</div>{% endif %}
+    <div class="neighbours">
+      {% if selected.prev %}{% if selected.prev.dangling %}<span class="bad">previous chunk <code>{{ selected.prev.chunk_id }}</code> is not stored</span>{% else %}<a href="{% url 'chunks' source_id %}?{% qs chunk=selected.prev.chunk_id %}#chunk" title="{{ selected.prev.preview }}">← previous: {{ selected.prev.kind }} · {{ selected.prev.chunk_id|short:14 }}</a>{% endif %}{% else %}<span class="dim">no previous chunk</span>{% endif %}
+      {% if selected.next %}{% if selected.next.dangling %}<span class="bad">next chunk <code>{{ selected.next.chunk_id }}</code> is not stored</span>{% else %}<a href="{% url 'chunks' source_id %}?{% qs chunk=selected.next.chunk_id %}#chunk" title="{{ selected.next.preview }}">next: {{ selected.next.kind }} · {{ selected.next.chunk_id|short:14 }} →</a>{% endif %}{% else %}<span class="dim">no next chunk</span>{% endif %}
+    </div>
+    <div class="cols2">
+      <div><h3>Owned text <span class="dim small">chunks.text - {{ selected.text|length }} characters</span></h3><pre class="src tall">{{ selected.text }}</pre></div>
+      <div><h3>Context text <span class="dim small">not owned; repeated headings / titles</span></h3><pre class="src tall">{{ selected.context_text|default_if_none:"(none)" }}</pre></div>
+    </div>
+    <h3>Units in this chunk <span class="dim small">{{ selected.units|length }}</span></h3>
+    {% if selected.units %}
+    <table class="grid">
+      <thead><tr><th>Role</th><th>Unit</th><th>Kind</th><th>Where</th><th>Text (first 400 characters)</th></tr></thead>
+      {% for u in selected.units %}
+      <tr><td><span class="badge {% if u.role == 'primary' %}info{% else %}muted{% endif %}">{{ u.role }}</span></td>
+        <td><code class="small" title="{{ u.unit_id }}">{{ u.unit_id|tail }}</code>{% if u.uncertain %} <span class="badge warn">uncertain</span>{% endif %}</td><td>{{ u.kind|label }}</td>
+        <td class="nowrap">{% if u.document_id and u.page_no %}<a href="{% url 'source' source_id %}?{% qs doc=u.document_id page=u.page_no unit=u.unit_id %}">page {{ u.page_no }}</a>{% elif u.message_pk %}<a href="{% url 'source' source_id %}#m-{{ u.message_pk|tail|slice:'1:'|add:'0' }}">email message {{ u.message_pk|tail }}</a>{% else %}—{% endif %}</td>
+        <td class="wrap">{{ u.preview }}{% if u.chars > 400 %}…{% endif %}</td></tr>
+      {% endfor %}
+    </table>
+    {% else %}<div class="note bad">No unit is linked to this chunk.</div>{% endif %}
+    {% if selected.meta %}<details><summary>chunk meta as stored</summary><pre class="src">{{ selected.meta|pretty }}</pre></details>{% endif %}
+  </section>
+  {% endif %}
+
+  {% if listing.items %}
+  <div class="scrollx"><table class="grid">
+    <thead><tr><th>Seq</th><th>Chunk</th><th>Kind</th><th>Pages</th><th>Units (primary / context)</th><th>Lexical</th><th>Vector</th><th>Text</th></tr></thead>
+    {% for c in listing.items %}
+    <tr{% if selected and selected.chunk_id == c.chunk_id %} class="sel"{% endif %}>
+      <td class="num">{{ c.seq }}</td>
+      <td><a href="{% url 'chunks' source_id %}?{% qs chunk=c.chunk_id kind=filters.kind page=page_filter q=filters.q state=filters.state offset=listing.offset %}#chunk"><code class="small">{{ c.chunk_id|short:16 }}</code></a></td>
+      <td>{{ c.kind }}</td>
+      <td class="nowrap">{{ c.page_start|default_if_none:"email" }}{% if c.page_end and c.page_end != c.page_start %}–{{ c.page_end }}{% endif %}</td>
+      <td class="num{% if not c.primary_units %} bad{% endif %}">{{ c.primary_units }} / {{ c.context_units }}</td>
+      <td class="{% if c.index.fts %}ok{% else %}bad{% endif %}">{% if c.index.fts %}✓{% else %}✗{% endif %}</td>
+      <td class="{% if c.index.vector and not c.index.stale %}ok{% else %}bad{% endif %}">{% if c.index.stale %}stale{% elif c.index.vector %}✓{% else %}✗{% endif %}</td>
+      <td class="wrap">{% if c.section %}<div class="dim small">{{ c.section|join:" › " }}</div>{% endif %}{{ c.preview }}{% if c.chars > 260 %}… <span class="dim small">({{ c.chars }} characters)</span>{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </table></div>
+  <div class="pager">
+    {% if prev_offset is not None %}<a class="btn small" href="?{% qs kind=filters.kind page=page_filter q=filters.q state=filters.state offset=prev_offset %}">← previous 100</a>{% endif %}
+    <span class="dim">{{ listing.offset|add:1 }}–{{ shown_to }} of {{ listing.total }}</span>
+    {% if next_offset is not None %}<a class="btn small" href="?{% qs kind=filters.kind page=page_filter q=filters.q state=filters.state offset=next_offset %}">next 100 →</a>{% endif %}
+  </div>
+  {% elif listing.kinds %}<div class="note muted">No chunk matches the filter.</div>{% endif %}
+</main>
+{% endblock %}

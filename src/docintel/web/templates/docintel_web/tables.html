@@ -1,0 +1,31 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Tables - {{ email.subject|default:source_id }}{% endblock %}
+{% block subnav %}{% include "docintel_web/_source_nav.html" %}{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Tables <span class="dim small">{{ total }} stored · {{ multipage }} are fragments of {{ logical_multipage }} table{{ logical_multipage|pluralize }} split across pages</span></h1>
+  <div class="filters"><a class="btn small{% if not only %} on{% endif %}" href="{% url 'tables' source_id %}">all</a> <a class="btn small{% if only == 'multipage' %} on{% endif %}" href="{% url 'tables' source_id %}?only=multipage">split across pages only</a></div>
+  {% if tables %}
+  <div class="scrollx"><table class="grid">
+    <thead><tr><th>Page</th><th>Table</th><th>Title</th><th>Unit scale</th><th>Rows × cols</th><th>Cells</th><th>Uncertain cells</th><th>Continuation</th><th></th></tr></thead>
+    <tbody>
+    {% for t in tables %}
+    <tr>
+      <td class="num"><a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.page_no %}">{{ t.page_no }}</a></td>
+      <td><code class="small">{{ t.table_id|tail }}</code></td>
+      <td>{{ t.title|default:"—" }}</td>
+      <td>{{ t.unit_scale|default:"—" }}</td>
+      <td class="num">{{ t.n_rows }} × {{ t.n_cols }}</td>
+      <td class="num">{{ t.cells }}</td>
+      <td class="num{% if t.uncertain_cells %} warn{% endif %}">{{ t.uncertain_cells }}</td>
+      <td>{% if t.continues_from %}{% if t.from_page %}<a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.from_page %}">← from page {{ t.from_page }}</a>{% else %}<span class="bad">from a table that is not stored</span>{% endif %}{% endif %}
+          {% if t.continues_to %}{% if t.to_page %}<a href="{% url 'source' source_id %}?{% qs doc=t.document_id page=t.to_page %}">on to page {{ t.to_page }} →</a>{% else %}<span class="bad">on to a table that is not stored</span>{% endif %}{% endif %}
+          {% if t.fragments > 1 %}<span class="dim small">{{ t.fragments }} fragments</span>{% endif %}</td>
+      <td class="nowrap"><a href="{% url 'logical_table' source_id %}?{% qs id=t.table_id %}">{% if t.fragments > 1 %}whole logical table{% else %}open{% endif %}</a></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% else %}<div class="note muted">No tables are stored for this source{% if total %} that match the filter{% else %} - extraction has not run yet, or the documents contain no tables{% endif %}.</div>{% endif %}
+</main>
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends "docintel_web/base.html" %}
+{% block title %}Inbox - docintel{% endblock %}
+{% block content %}
+<main class="page">
+  <h1>Inbox <span class="dim small">database <code>{{ db_path }}</code></span></h1>
+
+  <section class="card">
+    <h2>Intake</h2>
+    <div class="cols2">
+      <div>
+        <h3>Upload an .eml file (authorised EML intake)</h3>
+        {% if pipeline_error %}<div class="note bad">{{ pipeline_error }}</div>{% endif %}
+        <form id="uploadform" class="jobform" method="post" action="{% url 'upload' %}" enctype="multipart/form-data" data-target="uploadjob">
+          {% csrf_token %}
+          <input type="file" name="eml" accept=".eml,message/rfc822" required>
+          <button type="submit" class="btn primary">Upload and run pipeline</button>
+          <div class="dim small">Up to {{ max_upload_mb }} MB. The bytes are stored unchanged, then: intake → scan → extract → chunk → store-verify → index. The run continues on the server if you leave this page.</div>
+        </form>
+      </div>
+      <div>
+        <h3>Or deliver by SMTP (controlled incoming mailbox)</h3>
+        <pre class="cmd">uv run docintel intake smtp --port 8025</pre>
+        <div class="dim small">Any message sent to <code>127.0.0.1:8025</code> is stored and run through the same pipeline. Command line intake: <code>uv run docintel run &lt;file.eml&gt;</code>.</div>
+      </div>
+    </div>
+    <div id="uploadjob" class="jobbox" {% if focus_job %}data-job-url="{% url 'job' focus_job %}"{% endif %}></div>
+    {% for j in jobs %}{% if j.job_id != focus_job %}
+      <div class="jobbox" data-job-url="{% url 'job' j.job_id %}"></div>
+    {% endif %}{% endfor %}
+  </section>
+
+  <section class="card">
+    <h2>Received messages <span class="dim small">{{ sources|length }}</span></h2>
+    {% if sources %}
+    <div class="scrollx">
+    <table class="grid">
+      <thead><tr><th>Received (UTC)</th><th>Channel</th><th>Subject / sender</th><th>Attachments</th><th>Deliveries</th><th>Latest pipeline run</th><th></th></tr></thead>
+      <tbody>
+      {% for s in sources %}
+      <tr>
+        <td class="nowrap">{{ s.received_at|ts }}</td>
+        <td>{{ s.channel }}</td>
+        <td><a href="{% url 'source' s.source_id %}"><b>{{ s.subject|default:"(no subject)" }}</b></a>
+          <div class="dim">{{ s.from_addr|default:"(no sender)" }} · sent {{ s.date_utc|ts }}</div>
+          <div class="dim small"><code>{{ s.source_id }}</code> · {{ s.size_bytes|nbytes }} · {{ s.messages }} message{{ s.messages|pluralize }} in the conversation</div></td>
+        <td>
+          {% for d in s.documents %}
+            <div class="att"><span class="badge {{ d.status|status_class }}" {% if d.status_reason %}title="{{ d.status_reason }}"{% endif %}>{{ d.status }}</span>
+              {{ d.filename|default:"(unnamed)" }} <span class="dim small">{{ d.content_type }} · {{ d.size_bytes|nbytes }}{% if d.page_count %} · {{ d.page_count }} pages{% endif %}</span>
+              {% if d.status_reason %}<div class="dim small">{{ d.status_reason }}</div>{% endif %}</div>
+          {% empty %}<span class="dim">no attachments</span>{% endfor %}
+        </td>
+        <td class="num">{{ s.delivery_count }}{% if s.delivery_count > 1 %}<div class="dim small">last {{ s.last_delivered_at|ts }}</div>{% endif %}</td>
+        <td>{% if s.run %}<span class="badge {{ s.run.status|status_class }}">{{ s.run.status }}</span>
+            <div class="dim small">{{ s.run.started_at|ts }}{% if s.run.outcome.stopped_after %} · stopped after {{ s.run.outcome.stopped_after }}{% endif %}</div>
+            {% for r in s.run.outcome.reasons %}<div class="bad small">{{ r }}</div>{% endfor %}
+          {% else %}<span class="badge muted">no run recorded</span>{% endif %}
+          {% if s.failures %}<div><a class="bad small" href="{% url 'failures' s.source_id %}">{{ s.failures }} failure{{ s.failures|pluralize }} recorded</a></div>{% endif %}</td>
+        <td class="nowrap"><a class="btn" href="{% url 'source' s.source_id %}">Admin</a> <a class="btn" href="{% url 'answers' s.source_id %}">Answers{% if s.answers %} ({{ s.answers }}){% endif %}</a></td>
+      </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    {% else %}<p class="dim">Nothing has been received yet. Upload an .eml file above or deliver one by SMTP.</p>{% endif %}
+  </section>
+
+  {% if orphan_runs %}
+  <section class="card">
+    <h2>Runs that stored no message</h2>
+    <table class="grid">
+      <thead><tr><th>Started</th><th>Run</th><th>Status</th><th>Channel</th><th>Why</th></tr></thead>
+      {% for r in orphan_runs %}
+      <tr><td class="nowrap">{{ r.started_at|ts }}</td><td><code>{{ r.run_id }}</code></td>
+        <td><span class="badge {{ r.status|status_class }}">{{ r.status }}</span></td><td>{{ r.config.channel }}</td>
+        <td>{% for x in r.config.outcome.reasons %}<div>{{ x }}</div>{% endfor %}{% for c in r.receipts %}{% if c.error %}<div class="bad">{{ c.stage }}: {{ c.error }}</div>{% endif %}{% endfor %}</td></tr>
+      {% endfor %}
+    </table>
+  </section>
+  {% endif %}
+</main>
+{% endblock %}

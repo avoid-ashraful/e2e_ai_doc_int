@@ -1,0 +1,9 @@
+<div class="subnav">
+  <span class="subject" title="{{ email.subject|default_if_none:'' }}">{{ email.subject|default:"(no subject)"|truncatechars:70 }}</span>
+  <code class="sid">{{ source_id }}</code>
+  <a href="{% url 'source' source_id %}"{% if nav == "admin" %} class="on"{% endif %}>Admin</a>
+  <a href="{% url 'tables' source_id %}"{% if nav == "tables" %} class="on"{% endif %}>Tables</a>
+  <a href="{% url 'chunks' source_id %}"{% if nav == "chunks" %} class="on"{% endif %}>Chunks</a>
+  <a href="{% url 'failures' source_id %}"{% if nav == "failures" %} class="on"{% endif %}>Failures</a>
+  <a href="{% url 'answers' source_id %}"{% if nav == "answers" %} class="on"{% endif %}>Answers</a>
+</div>
