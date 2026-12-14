@@ -140,6 +140,8 @@ details.pop .popbody { position: absolute; z-index: 30; top: 18px; left: 0; back
 .mimeline.d1 { margin-left: 14px; } .mimeline.d2 { margin-left: 28px; } .mimeline.d3 { margin-left: 42px; }
 .mimeline.d4 { margin-left: 56px; } .mimeline.d5, .mimeline.d6, .mimeline.d7 { margin-left: 70px; }
 .readback { margin: 4px 0; overflow-x: auto; }
+.rbitem { padding: 6px 0; border-bottom: 1px solid var(--line2); }
+.rbitem code.hash { display: block; word-break: break-all; }
 
 /* document viewer */
 .dochead { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 8px 0 6px; border-bottom: 1px solid var(--line); }

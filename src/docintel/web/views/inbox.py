@@ -5,6 +5,7 @@ from __future__ import annotations
 import sqlite3
 import uuid
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Any
 
 from django.conf import settings
@@ -37,11 +38,20 @@ def inbox(request: HttpRequest, conn: sqlite3.Connection) -> HttpResponse:
         "orphan_runs": data.orphan_runs(conn),
         "jobs": [j.to_dict() for j in REGISTRY.recent(kinds=("pipeline",), limit=5)],
         "focus_job": request.GET.get("job", ""),
-        "db_path": str(s.db_path),
+        "db_path": _display_path(s.db_path),
         "max_upload_mb": settings.MAX_EML_BYTES // (1024 * 1024),
         "pipeline_error": pipeline_err,
         "nav": "inbox",
     })  # fmt: skip
+
+
+def _display_path(path: Path) -> str:
+    """Relative to the working directory when the file is under it, so the page does not show the
+    operator's home directory; the full path otherwise."""
+    try:
+        return str(path.relative_to(Path.cwd()))
+    except ValueError:
+        return str(path)
 
 
 def _run_id() -> str:

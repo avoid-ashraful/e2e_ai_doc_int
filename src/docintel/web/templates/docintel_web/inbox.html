@@ -10,7 +10,7 @@
       <div>
         <h3>Upload an .eml file (authorised EML intake)</h3>
         {% if pipeline_error %}<div class="note bad">{{ pipeline_error }}</div>{% endif %}
-        <form id="uploadform" class="jobform" method="post" action="{% url 'upload' %}" enctype="multipart/form-data" data-target="uploadjob">
+        <form id="uploadform" class="jobform" method="post" action="{% url 'upload' %}" enctype="multipart/form-data" data-target="uploadjob" data-reload="1">
           {% csrf_token %}
           <input type="file" name="eml" accept=".eml,message/rfc822" required>
           <button type="submit" class="btn primary">Upload and run pipeline</button>

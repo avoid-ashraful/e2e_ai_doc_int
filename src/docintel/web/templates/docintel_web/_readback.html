@@ -5,18 +5,22 @@
   <span class="dim">re-hashed {{ checked_at|ts }}{% if rb.separate_connection %} through a separate read-only connection{% endif %}</span>
   {% for m in rb.mismatches %}<div class="bad">{{ m }}</div>{% endfor %}
 </div>
-<table class="grid tight">
-  <tr><th>item</th><th>recorded SHA-256</th><th>SHA-256 of bytes read back</th><th>size</th><th></th></tr>
-  {% if rb.source %}
-  <tr><td>original .eml</td><td><code class="hash">{{ rb.source.recorded_sha256 }}</code></td><td><code class="hash">{{ rb.source.readback_sha256 }}</code></td>
-    <td>{{ rb.source.recorded_size }} / {{ rb.source.readback_size }}</td>
-    <td><span class="badge {% if rb.source.match %}good{% else %}bad{% endif %}">{% if rb.source.match %}match{% else %}mismatch{% endif %}</span></td></tr>
-  {% endif %}
-  {% for d in rb.documents %}
-  <tr><td>{{ d.filename|default:d.document_id }}</td><td><code class="hash">{{ d.recorded_sha256 }}</code></td><td><code class="hash">{{ d.readback_sha256 }}</code></td>
-    <td>{{ d.recorded_size }} / {{ d.readback_size }}</td>
-    <td><span class="badge {% if d.match %}good{% else %}bad{% endif %}">{% if d.match %}match{% else %}mismatch{% endif %}</span>
-      {% if d.mime_part_match is not None %}<span class="badge {% if d.mime_part_match %}good{% else %}bad{% endif %}" title="attachment re-decoded from the stored message">MIME part {% if d.mime_part_match %}match{% else %}mismatch{% endif %}</span>{% endif %}</td></tr>
-  {% endfor %}
-</table>
+{# one block per stored item: the left pane is too narrow for two 64-character hashes side by side #}
+{% if rb.source %}
+<div class="rbitem">
+  <div><b>original .eml</b> <span class="badge {% if rb.source.match %}good{% else %}bad{% endif %}">{% if rb.source.match %}match{% else %}mismatch{% endif %}</span>
+    <span class="dim small">{{ rb.source.recorded_size }} bytes recorded · {{ rb.source.readback_size }} read back</span></div>
+  <div class="dim small">recorded SHA-256 <code class="hash">{{ rb.source.recorded_sha256 }}</code></div>
+  <div class="dim small">SHA-256 of bytes read back <code class="hash">{{ rb.source.readback_sha256 }}</code></div>
+</div>
+{% endif %}
+{% for d in rb.documents %}
+<div class="rbitem">
+  <div><b>{{ d.filename|default:d.document_id }}</b> <span class="badge {% if d.match %}good{% else %}bad{% endif %}">{% if d.match %}match{% else %}mismatch{% endif %}</span>
+    {% if d.mime_part_match is not None %}<span class="badge {% if d.mime_part_match %}good{% else %}bad{% endif %}" title="attachment re-decoded from the stored message">MIME part {% if d.mime_part_match %}match{% else %}mismatch{% endif %}</span>{% endif %}
+    <span class="dim small">{{ d.recorded_size }} bytes recorded · {{ d.readback_size }} read back</span></div>
+  <div class="dim small">recorded SHA-256 <code class="hash">{{ d.recorded_sha256 }}</code></div>
+  <div class="dim small">SHA-256 of bytes read back <code class="hash">{{ d.readback_sha256 }}</code></div>
+</div>
+{% endfor %}
 {% endif %}

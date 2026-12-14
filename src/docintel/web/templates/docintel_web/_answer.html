@@ -45,7 +45,7 @@
             {% if x.view_qs %}<a href="{% url 'source' a.source_id %}?{{ x.view_qs }}">physical page {{ x.page }}</a>{% else %}physical page {{ x.page|default_if_none:"not stated" }}{% endif %}
             {% if x.printed_label %}(printed label {{ x.printed_label|compact }}){% endif %}
             {% if x.table_id or x.cell_id %} · table <code class="small">{{ x.table_id|default:x.cell_id|tail }}</code>{% if x.row_label %} · row “{{ x.row_label|compact }}”{% endif %}{% if x.col_label %} · column “{{ x.col_label|compact }}”{% endif %}{% else %} · region{% if x.unit_id %} <code class="small">{{ x.unit_id|tail }}</code>{% endif %}{% endif %}
-            {% if x.stored_text is not None %}<span class="kv">stored cell text <b>{{ x.stored_text }}</b></span>{% endif %}
+            {% if x.stored_text is not None %}<span class="kv">stored {% if x.cell_id %}cell {% endif %}text <b>{{ x.stored_text }}</b></span>{% endif %}
             {% if x.stored_uncertain %}<span class="badge warn">cited content is flagged uncertain</span>{% endif %}
             {% if x.page_mismatch %}<span class="badge bad">cited page {{ x.page_no }} differs from the stored row's page {{ x.page }}</span>{% endif %}
             {% if not x.resolved %}<span class="badge bad" title="none of cell_id / unit_id / table_id / chunk_id matched a stored row of this source">citation does not resolve to a stored row</span>{% endif %}
@@ -74,5 +74,6 @@
     {% empty %}<div class="dim">No retrieved evidence is stored with this answer.</div>
     {% endfor %}
   </details>
-  <div class="usage dim small">provider <b>{{ a.provider|default:"—" }}</b> · model <b>{{ a.model|default:"—" }}</b> · duration <b>{{ a.duration_ms|ms }}</b>{% for k, v in a.usage|pairs %} · {{ k|label }} <b>{{ v|compact }}</b>{% endfor %} · answer id <code>{{ a.answer_id }}</code></div>
+  <div class="usage dim small">provider <b>{{ a.provider|default:"—" }}</b> · model <b>{{ a.model|default:"—" }}</b> · duration <b>{{ a.duration_ms|ms }}</b>{% for k, v in a.usage|pairs %}{% if k != "steps" %} · {{ k|label }} <b>{{ v|compact }}</b>{% endif %}{% endfor %} · answer id <code>{{ a.answer_id }}</code>
+    {% if a.usage.steps %}<details><summary>model calls ({{ a.usage.steps|length }})</summary>{% for st in a.usage.steps %}<div>{% for k, v in st|pairs %}<span class="kv">{{ k|label }} <b>{{ v|compact }}</b></span> {% endfor %}</div>{% endfor %}</details>{% endif %}</div>
 </article>
