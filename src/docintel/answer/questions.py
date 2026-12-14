@@ -97,7 +97,10 @@ def llm_questions(llm: LLM, messages: list[Message]) -> list[dict[str, Any]] | N
             system=QUESTIONS_SYSTEM,
             prompt="EMAIL CONVERSATION\n" + render_conversation(messages)
             + "\n\nList every explicit question or request for the recipient to answer, with its printed label. "
-            "Mark as withdrawn any question that a later message withdrew or already answered.",
+            "Mark as withdrawn any question that a later message withdrew or already answered. "
+            "When the conversation contains specific questions, a general request that only introduces or "
+            "commissions them (for example 'please prepare the review' or 'could your team look at this') is "
+            "an instruction for how to answer, not a question: do not list it.",
             json_schema=QUESTIONS_SCHEMA,
             max_tokens=4000,
         )
